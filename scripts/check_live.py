@@ -33,7 +33,9 @@ for _ in range(24):  # a new address can take some minutes to get its certificat
     time.sleep(10)
 else:
     sys.exit(f"the live front page is not this build (status {status})")
-bad = [f"{p}: {s}" for p in ["/theory/", "/steps/q10/", "/robots.txt", "/sitemap.xml", "/llms.txt", "/data/theory.json", "/card.png"] if (s := get(p)[0]) != 200]
+bad = [f"{p}: {s}" for p in ["/theory/", "/steps/q10/", "/robots.txt", "/sitemap.xml", "/llms.txt", "/paper/", "/ar/paper/", "/paper/theory-of-islam.en.pdf", "/paper/theory-of-islam.ar.pdf", "/data/theory.json", "/card.png"] if (s := get(p)[0]) != 200]
+if get("/sitemap.xml")[1] != (dist / "sitemap.xml").read_bytes():
+    bad.append("the live sitemap is not this build's")
 if get("/no-such-page/")[0] != 404:
     bad.append("a missing page does not answer 404")
 blocked = [n for n, a in AGENTS.items() if get("/steps/q10/", a)[0] != 200]

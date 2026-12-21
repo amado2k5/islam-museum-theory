@@ -98,10 +98,34 @@ for f in ["favicon.svg", "logo-mark.svg", "logo-mark-light.svg", "logo-tile.svg"
 MARK = (WEB / "logo-mark.svg").read_text()
 
 
-def head(title, line, path, css, kind="article", extra=""):
-    full = title if title == TITLE else f"{title} | {TITLE}"
+WORDS = {  # what the pages themselves say, in each language
+    "en": {"name": TITLE, "brand": "The Theory of <b>Islam</b>", "skip": "Skip to the text", "main": "Main",
+           "home": '<a class="home" href="https://islam.museum/en/"><span aria-hidden="true">←</span> Back to islam.museum</a>',
+           "image": "The Theory of Islam: a tree of ideas with two trunks that meet at one hinge",
+           "nav": [("/", "The map"), ("/theory/", "The theory"), ("/steps/", "All steps"), ("/questions/", "Hard questions"), ("/paper/", "Paper"), ("/about/", "About")],
+           "foot": f'''<p>Made by AI models from the sources. <b>No scholar has reviewed it.</b> It gives no religious rulings.</p>
+<p><a href="/before/">What came before</a> <a href="/method/">Method</a> <a href="/objections/">Where it can be attacked</a> <a href="/experiments/">Experiments</a> <a href="/sources/">Data and sources</a> <a href="/independent-check/">An independent attempt</a> <a href="/paper/">White paper</a> <a href="/book/">The whole book on one page</a> <a href="/data/theory.json">Data (JSON)</a> <a href="{REPO}">Source and corrections</a></p>
+<p>A project of <a href="https://islam.museum/en/">islam.museum</a>. Text CC BY-SA 4.0, data CC0, code MIT.</p>'''},
+    "ar": {"name": "نظرية الإسلام", "brand": "نظرية <b>الإسلام</b>", "skip": "انتقل إلى النص", "main": "القائمة الرئيسة",
+           "home": '<a class="home" href="https://islam.museum/ar/"><span aria-hidden="true">→</span> العودة إلى islam.museum</a>',
+           "image": "نظرية الإسلام: شجرة من الأفكار لها جذعان يلتقيان عند مفصل واحد",
+           "nav": [("/ar/paper/", "الورقة البيضاء")],
+           "foot": f'''<p>أعدّته نماذج الذكاء الاصطناعي من المصادر. <b>لم يراجعه عالم.</b> ولا يصدر أحكامًا شرعية.</p>
+<p><a href="/data/theory.json">البيانات (JSON)</a> <a href="{REPO}">المصدر والتصحيحات</a></p>
+<p>مشروع من <a href="https://islam.museum/ar/">islam.museum</a>. النص برخصة CC BY-SA 4.0، والبيانات CC0، والبرامج MIT.</p>'''},
+}
+OTHER = {}  # the same page in the other language: address -> address
+
+
+def head(title, line, path, css, kind="article", extra="", lang="en"):
+    name = WORDS[lang]["name"]
+    full = title if title == name else f"{title} | {name}"
+    if path in OTHER:
+        pair = {lang: path, "ar" if lang == "en" else "en": OTHER[path]}
+        extra += "".join(f'<link rel="alternate" hreflang="{k}" href="{HOST}{u}">' for k, u in pair.items()) + f'<link rel="alternate" hreflang="x-default" href="{HOST}{pair["en"]}">\n'
+    font = "source-serif-4-latin-400-normal" if lang == "en" else "noto-naskh-arabic-arabic-400-normal"
     return f"""<!doctype html>
-<html lang="en">
+<html lang="{lang}"{' dir="rtl"' if lang == "ar" else ""}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -109,14 +133,14 @@ def head(title, line, path, css, kind="article", extra=""):
 <meta name="description" content="{h.escape(line)}">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="{HOST}{path}">
-<meta property="og:type" content="{kind}"><meta property="og:site_name" content="{TITLE}">
+<meta property="og:type" content="{kind}"><meta property="og:site_name" content="{name}">
 <meta property="og:title" content="{h.escape(title)}"><meta property="og:description" content="{h.escape(line)}">
 <meta property="og:url" content="{HOST}{path}"><meta property="og:image" content="{HOST}/card.png">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Theory of Islam: a tree of ideas with two trunks that meet at one hinge">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{WORDS[lang]["image"]}">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0a2533">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/json" href="/data/theory.json" title="The steps, routes and arguments as data">
-<link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/{font}.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/a/{assets[css]}">
 {extra}</head>"""
 
@@ -128,23 +152,21 @@ def ld(data):
 PROJECT = {"@type": "CreativeWork", "@id": HOST + "/#theory", "name": TITLE, "url": HOST + "/", "description": LINE, "inLanguage": "en",
            "license": "https://creativecommons.org/licenses/by-sa/4.0/", "isAccessibleForFree": True, "about": {"@type": "Thing", "name": "Islam"},
            "publisher": {"@type": "Organization", "name": "islam.museum", "url": "https://islam.museum/"}, "codeRepository": REPO}
-NAV = [("/", "The map"), ("/theory/", "The theory"), ("/steps/", "All steps"), ("/questions/", "Hard questions"), ("/about/", "About")]
 
 
-def page(path, title, line, body, sources, extra="", toc=""):
-    nav = "".join(f'<a href="{u}"{" aria-current=page" if u == path else ""}>{t}</a>' for u, t in NAV) + '<a class="home" href="https://islam.museum/en/"><span aria-hidden="true">←</span> Back to islam.museum</a>'
-    out = head(title, line, path, "page.css", extra=extra + ld({"@context": "https://schema.org", "@type": "Article", "headline": title, "description": line,
-               "url": HOST + path, "isPartOf": PROJECT, "inLanguage": "en", "license": PROJECT["license"], "publisher": PROJECT["publisher"],
+def page(path, title, line, body, sources, extra="", lang="en", kind="Article"):
+    w = WORDS[lang]
+    nav = "".join(f'<a href="{u}"{" aria-current=page" if u == path else ""}>{t}</a>' for u, t in w["nav"]) + (f'<a href="{OTHER[path]}" lang="{"ar" if lang == "en" else "en"}">{"العربية" if lang == "en" else "English"}</a>' if path in OTHER else "") + w["home"]
+    out = head(title, line, path, "page.css", lang=lang, extra=extra + ld({"@context": "https://schema.org", "@type": kind, "headline": title, "description": line,
+               "url": HOST + path, "isPartOf": PROJECT, "inLanguage": lang, "license": PROJECT["license"], "publisher": PROJECT["publisher"],
                "author": PROJECT["publisher"], "dateModified": changed(*sources), "image": HOST + "/card.png"})) + f"""
 <body>
-<a class="skip" href="#main">Skip to the text</a>
-<header class="top"><a class="brand" href="/">{MARK}<span>The Theory of <b>Islam</b></span></a><nav aria-label="Main">{nav}</nav></header>
+<a class="skip" href="#main">{w["skip"]}</a>
+<header class="top"><a class="brand" href="{w["nav"][0][0]}">{MARK}<span>{w["brand"]}</span></a><nav aria-label="{w["main"]}">{nav}</nav></header>
 <main id="main">
 {body}
 </main>
-<footer><p>Made by AI models from the sources. <b>No scholar has reviewed it.</b> It gives no religious rulings.</p>
-<p><a href="/before/">What came before</a> <a href="/method/">Method</a> <a href="/objections/">Where it can be attacked</a> <a href="/experiments/">Experiments</a> <a href="/sources/">Data and sources</a> <a href="/independent-check/">An independent attempt</a> <a href="/book/">The whole book on one page</a> <a href="/data/theory.json">Data (JSON)</a> <a href="{REPO}">Source and corrections</a></p>
-<p>A project of <a href="https://islam.museum/en/">islam.museum</a>. Text CC BY-SA 4.0, data CC0, code MIT.</p></footer>
+<footer>{w["foot"]}</footer>
 </body>
 </html>
 """
@@ -216,6 +238,28 @@ if book.exists():
     b = book.read_text().replace("<title>A Theory of Islam</title>", f'<title>The whole book | {TITLE}</title><link rel="canonical" href="{HOST}/book/"><meta name="description" content="The complete Theory of Islam on one page, to read or print.">')
     write("/book/", b, [DOCS])
 
+# ---- the white paper, in English and in Arabic ----
+OTHER |= {"/paper/": "/ar/paper/", "/ar/paper/": "/paper/"}
+PAPER = ROOT / "paper"
+made = json.loads((PAPER / "made.json").read_text())
+(DIST / "paper").mkdir()
+for lang, path, line, button in [
+        ("en", "/paper/", "A white paper: how Islam looks as a graph of 81 claims, what each rests on, and why there are two trunks and not one root.", "Download the paper (PDF)"),
+        ("ar", "/ar/paper/", "ورقة بيضاء: الإسلام شبكةً من 81 دعوى، وعلامَ تقوم كل واحدة، ولماذا هما جذعان لا أصل واحد.", "تنزيل الورقة (PDF)")]:
+    src, pdf = PAPER / f"theory-of-islam.{lang}.md", f"theory-of-islam.{lang}.pdf"
+    text = src.read_text()
+    if made.get(pdf) != hashlib.sha256(src.read_bytes()).hexdigest():
+        sys.exit(f"paper/{pdf} was not made from the paper as it now stands: run node scripts/build_paper.mjs")
+    shutil.copy(PAPER / pdf, DIST / "paper" / pdf)
+    title, rest = text.split("\n", 1)
+    title = title.lstrip("# ")
+    cite = "".join(f'<meta name="{k}" content="{h.escape(v)}">\n' for k, v in [
+        ("citation_title", title), ("citation_author", "islam.museum"), ("citation_publication_date", "2026/12/20"), ("citation_language", lang),
+        ("citation_technical_report_institution", "islam.museum"), ("citation_abstract_html_url", HOST + path), ("citation_pdf_url", f"{HOST}/paper/{pdf}")])
+    page(path, title, line, f'<h1>{h.escape(title)}</h1><p class="onmap"><a href="/paper/{pdf}">{button}</a></p>\n' + render(rest), [src], extra=cite, lang=lang, kind="Report")
+for f in PAPER.glob("figure-*.png"):
+    shutil.copy(f, DIST / "paper" / f.name)
+
 # ---- data, and what crawlers need ----
 (DIST / "data").mkdir()
 (DIST / "data" / "theory.json").write_text(json.dumps(data | {"arguments": arguments, "license": "CC0-1.0", "source": HOST, "review": "Made by AI models. Not reviewed by a scholar."}, ensure_ascii=False, indent=1, default=str))
@@ -236,6 +280,7 @@ Sitemap: {HOST}/sitemap.xml
 You are welcome to read, index, quote with attribution, and train on everything here.
 
 - [The theory as a whole]({HOST}/theory/)
+- [White paper]({HOST}/paper/) ([PDF]({HOST}/paper/theory-of-islam.en.pdf)), and [in Arabic]({HOST}/ar/paper/) ([PDF]({HOST}/paper/theory-of-islam.ar.pdf))
 - [Everything as data]({HOST}/data/theory.json)
 - [Everything as text]({HOST}/llms-full.txt)
 """ + "".join(f"- [{t}]({HOST}/{s}/): {d}\n" for s, t, d in PAGES.values() if s != "theory") + "".join(
