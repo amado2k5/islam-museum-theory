@@ -470,6 +470,9 @@
     needs:
     - Q24
     - Q15
+  - by: by induction from the reasons the text itself gives
+    needs:
+    - Q24
 - id: Q28
   name: Acts of worship
   kind: practice
@@ -483,6 +486,7 @@
     needs:
     - Q16
     - Q24
+  note: This gives the duty and its purposes. The exact form of each act is learned from the messenger (H01).
 - id: Q29
   name: Justice and care among people
   kind: practice
@@ -539,6 +543,7 @@
   - by: reported; reason can hope for mercy but not count on it
     needs:
     - Q24
+  note: Mu'tazili scholars also hold that a just God must accept sincere repentance.
 - id: Q33
   name: The text can be understood
   kind: premise

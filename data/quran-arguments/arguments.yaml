@@ -3444,7 +3444,7 @@
   root: oneness_of_creator
   needs_independent_premise: false
 - id: QA170
-  node: Q40
+  node: Q23
   name: Challenge to do your worst
   claim: Messengers invite opponents to plot without respite, relying on God who holds every creature.
   premises:
@@ -5827,7 +5827,7 @@
   root: moral_order
   needs_independent_premise: false
 - id: QA278
-  node: Q40
+  node: Q24
   name: Prudent choice under uncertainty
   claim: If the claim is true the rejecter is ruined, while the claimant alone bears a falsehood, so hostility is
     unwise.

@@ -25,10 +25,10 @@ How many of the other steps are lost if one step is rejected, in each reading:
 | Q14 The Maker is wise: nothing is aimless | 37 | 0 | 37 | 37 |
 | Q24 The Qur'an is from God, so he is His messenger | 28 | 37 | 28 | 28 |
 | O01 Three channels of knowledge | 2 | 2 | 2 | 34 |
-| Q15 The Maker is just and merciful | 33 | 4 | 33 | 33 |
+| Q15 The Maker is just and merciful | 33 | 0 | 33 | 33 |
 | O02 A report passed on by too many to have colluded is knowledge | 1 | 1 | 1 | 33 |
 | O08 The text we have is the text he recited | 0 | 0 | 0 | 30 |
-| H15 How a report is accepted | 18 | 18 | 18 | 18 |
+| H15 How a report is accepted | 19 | 19 | 19 | 19 |
 
 ## What cannot be missing for Q10 (There is a Maker)
 
@@ -111,7 +111,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **Q13 The Maker knows all and can do all** (quran, conclusion, known by reason, 16 arguments). Whoever made the world knows it wholly and nothing is beyond the Maker.
   - from making and ordering the world: Q10, Q03
   - Note: The step from making this world to being able to do all things is wider than the evidence of the world alone.
-- **Q23 The text is not his own work** (quran, conclusion, known by history, 54 arguments). The unmatched text, its coherence, its agreement with earlier scripture, and what was known of him and his lack of self-interest show that he did not invent it.
+- **Q23 The text is not his own work** (quran, conclusion, known by history, 55 arguments). The unmatched text, its coherence, its agreement with earlier scripture, and what was known of him and his lack of self-interest show that he did not invent it.
   - from the evidence, judged by those who understand the text: Q08, Q01, Q33 _(The Qur'an's own arguments; Ash'ari ordering; Athari ordering)_
   - from the evidence, judged on the text as it has reached us: Q08, Q01, Q33, O08 _(A reader today)_
   - Note: Rests on evidence only. It does not need the Maker, and by itself says only what the text is not.
@@ -173,7 +173,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - guidance is due before judgment: Q18 _(The Qur'an's own arguments; Athari ordering; A reader today)_
   - by report: Q24
   - Note: The hinge does not need this step, only that sending is possible (Q13). Expecting guidance makes the hinge more plausible.
-- **Q24 The Qur'an is from God, so he is His messenger** (quran, conclusion, known by history, 7 arguments). The text is revelation, which makes the one who brought it a truthful messenger, to be followed.
+- **Q24 The Qur'an is from God, so he is His messenger** (quran, conclusion, known by history, 8 arguments). The text is revelation, which makes the one who brought it a truthful messenger, to be followed.
   - it is not his own work, the Maker is able to send it, and the Maker does not deceive: Q23, Q13, Q09
   - made more plausible by, but not needing: Q22, O07
   - Note: Where the two halves of the testimony of faith meet: that there is no god but God, and that Muhammad is His messenger. Commentators such as al-Razi argue from the text to the messenger.
@@ -189,8 +189,10 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - reported: Q24
 - **Q27 Commands are wise and serve people** (quran, conclusion, known by revelation, 9 arguments). Rules are given with reasons, for human good, and within capacity.
   - commanded by one who is wise and just: Q24, Q15
+  - by induction from the reasons the text itself gives: Q24
 - **Q28 Acts of worship** (quran, practice, known by revelation, 2 arguments). Prayer, giving, fasting and pilgrimage express submission and purify the one who does them.
   - worship is owed, and revelation gives its form: Q16, Q24
+  - Note: This gives the duty and its purposes. The exact form of each act is learned from the messenger (H01).
 - **Q29 Justice and care among people** (quran, practice, known by revelation, 25 arguments). Honest dealing, care for the weak, family duty, restraint in conflict and brotherhood.
   - commanded: Q24
   - made more plausible by, but not needing: Q05
@@ -198,6 +200,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - reported; the ruins are visible, their cause is not: Q24
 - **Q32 Forgiveness stays open** (quran, conclusion, known by revelation, 2 arguments). A person who turns back is forgiven; despair is not allowed.
   - reported; reason can hope for mercy but not count on it: Q24
+  - Note: Mu'tazili scholars also hold that a just God must accept sincere repentance.
 - **Q41 Everything is measured and known beforehand** (quran, report, known by revelation, 2 arguments). All things happen by the Maker's measure and knowledge.
   - reported, with knowledge of all things: Q24, Q13
   - Note: How this stands with human responsibility (Q17) is one of the oldest disputes in Islamic theology.
@@ -206,7 +209,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 
 ## Level 9
 
-- **Q40 The aim: faith shown in deeds, ending in God's pleasure** (quran, goal, known by revelation, 11 arguments). Believe, worship God alone, do right by people, turn back when wrong, and arrive at peace with God.
+- **Q40 The aim: faith shown in deeds, ending in God's pleasure** (quran, goal, known by revelation, 9 arguments). Believe, worship God alone, do right by people, turn back when wrong, and arrive at peace with God.
   - all of these together: Q16, Q21, Q26, Q28, Q29, Q32
   - Note: Schools differ on whether deeds are part of faith or its fruit.
 - **H02 The inner state governs the deed** (hadith, report, known by revelation, 1 arguments). A deed is weighed by its intention, and the soundness of the heart and the guarding of the tongue govern the rest.
@@ -248,8 +251,9 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - reported: H01, Q29
   - Note: Who holds authority is a central point of difference between Sunni and Shia Muslims. Numbers are those of the data file.
 - **O05 Five necessities the law protects** (others, conclusion, known by revelation). Religion, life, reason, lineage and wealth are what the rules taken together protect.
-  - induction from the rules: Q27
+  - induction from the rules: Q27, H01
   - Note: al-Shatibi reaches these by induction, and then uses them as roots from which the law is read.
 - **O06 Extending rules to new cases** (others, practice, known by revelation). Consensus and analogy carry the revealed rules to cases the texts do not name.
-  - analysis: Q27, H01, O03
-  - Note: Which tools count is disputed between legal schools.
+  - analysis: H01, O03
+  - made more plausible by, but not needing: Q27
+  - Note: Two tools that rest on different things: consensus on the text and the reports, analogy on those with a rule of inference. For al-Shatibi analogy also needs the law to have purposes (Q27); for al-Ghazali it does not. Which tools count is disputed between schools.

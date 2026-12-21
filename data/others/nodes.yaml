@@ -63,21 +63,25 @@
   - by: induction from the rules
     needs:
     - Q27
+    - H01
   note: al-Shatibi reaches these by induction, and then uses them as roots from which the law is read.
 - id: O06
   name: Extending rules to new cases
   kind: practice
   warrant: revelation
   statement: Consensus and analogy carry the revealed rules to cases the texts do not name.
-  note: Which tools count is disputed between legal schools.
+  note: 'Two tools that rest on different things: consensus on the text and the reports, analogy on those with a
+    rule of inference. For al-Shatibi analogy also needs the law to have purposes (Q27); for al-Ghazali it does
+    not. Which tools count is disputed between schools.'
   sources:
   - work/al-mustasfa
   routes:
   - by: analysis
     needs:
-    - Q27
     - H01
     - O03
+  helped_by:
+  - Q27
 - id: O07
   name: A sign beyond human power confirms a claimed messenger
   kind: premise
