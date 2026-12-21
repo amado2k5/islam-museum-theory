@@ -1001,8 +1001,8 @@
   verses:
   - '2:24'
   - 17:88
-  statement: Opponents who were able and eager to answer knew of the challenge, and no answer is known that those
-    outside a small following accepted as its equal.
+  statement: Opponents with reason to answer knew of the challenge, and no answer is known that those outside a
+    small following accepted as its equal.
   note: A fact joined to a verdict. Muslim sources themselves name attempts, that of Musaylima above all. That no
     better one existed is inferred from the silence of friends and enemies, and historians regard this as the hardest
     part to show.
@@ -1041,6 +1041,7 @@
   - by: one whom God sends is kept from corrupting what he is sent with
     needs:
     - Q24
+    partial: it takes for granted that God, who sent him, would not let the message be spoiled (Q09, Q14)
 - id: Q49
   name: Wrong is wrong for any agent
   kind: premise
@@ -1049,8 +1050,8 @@
   - '7:28'
   - '68:36'
   statement: What reason knows to be wrong would be wrong of God too, if He did it.
-  note: The step the schools really dispute. The Mu'tazila, the Imamis and al-Maturidi hold it; Ash'aris deny it;
-    Ibn Taymiyya refuses to judge God by what is good or bad for creatures.
+  note: The step the schools really dispute. The Mu'tazila and the Imamis hold it. Al-Maturidi argues from it, with
+    limits of his own. Ash'aris deny it, and Ibn Taymiyya refuses to judge God by what is good or bad for creatures.
   not_held_in:
   - ashari
   - athari
@@ -1074,10 +1075,13 @@
   statement: There is nothing the Maker does not know and nothing possible that He cannot do.
   note: The world shows great power and knowledge. That they have no limit takes a further principle, such as "a
     limit needs a reason". It cannot simply be taken from the text where the proof of the text already uses it.
+    In the Mu'tazili reading, where people make their own acts, knowing what one has made does not yet cover those
+    acts.
   routes:
   - by: nothing marks where such power and knowledge would stop
     needs:
     - Q13
+    partial: it needs a principle such as "a limit needs a reason", which no step supplies
 - id: Q51
   name: People find that they choose
   kind: premise

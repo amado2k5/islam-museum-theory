@@ -132,6 +132,23 @@ What can fairly be drawn from it:
   and went further than this theory can (see below). As the steps are drawn here the likeness is loose: the first half is a step the
   hinge does not use ([Q12](steps/Q12.md)), and the second is the hinge itself.
 
+### What the theologians said the message rests on
+
+The question at the centre of this theory, what must be known *before* the message can be relied on, was asked and answered in the
+kalam books. Al-Ghazali divides what is not self-evident into three: what is known by reason and not by revelation, what is known by
+revelation and not by reason, and what is known by both (*al-Iqtisad fi al-i'tiqad*, p. 115). In the first class he puts that the world
+began, that it has an originator, and His power, knowledge and will, since unless these are established revelation is not. Al-Iji (d. 1355),
+in the text explained by al-Jurjani, gives the rule its sharpest form. That there is a Maker who knows, has power and chooses can be
+proved by reason only, since to prove it by the report would be a circle. That God is *one* is not in that class: the sending of
+messengers does not depend on it, so it can be learned from them (*al-Mawaqif* with al-Jurjani's commentary, 1/205).
+
+This is the hinge as it is drawn here. In every reading, what the first trunk supplies to it is that there is a Maker
+([Q10](steps/Q10.md)), with knowledge and power ([Q13](steps/Q13.md)), who acts by will ([Q39](steps/Q39.md)), and in none is it oneness
+([Q11](steps/Q11.md)). The agreement is not an independent proof, since the arrows were drawn after reading these schools. It shows that
+the drawing is true to them. What the theory adds is the other side of the hinge, set out step by step: what has to be known about the man,
+the text and the challenge, and the two premises the old lists pass over, that no other hidden agent is at work ([Q38](steps/Q38.md)) and
+that the sender does not deceive ([Q09](steps/Q09.md)).
+
 ### Al-Sanusi's one root
 
 If anyone has shown the creed hanging from a single principle, it is al-Sanusi, at the end of the same creed. The whole of it, he says,

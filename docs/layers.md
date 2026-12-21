@@ -131,17 +131,17 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **Q33 The text can be understood** (quran, premise, known by experience, 1 arguments). The text came in the language of its first hearers, and its main sense can be known; some of it is less clear than the rest.
   - it was given in a known language to people who used it: Q02, Q08
   - Note: Without this the text could be neither judged nor followed. How the less clear passages are read is disputed (3:7).
-- **Q47 The challenge was known and went unanswered** (quran, premise, known by history, 1 arguments). Opponents who were able and eager to answer knew of the challenge, and no answer is known that those outside a small following accepted as its equal.
+- **Q47 The challenge was known and went unanswered** (quran, premise, known by history, 1 arguments). Opponents with reason to answer knew of the challenge, and no answer is known that those outside a small following accepted as its equal.
   - known to those present: Q08 _(From the Qur'an's arguments; Ash'ari; Maturidi; Mu'tazili; Athari)_
   - inferred from the silence of friends and enemies: Q08, O08 _(A reader today)_
   - Note: A fact joined to a verdict. Muslim sources themselves name attempts, that of Musaylima above all. That no better one existed is inferred from the silence of friends and enemies, and historians regard this as the hardest part to show.
 - **Q48 He passed the message on as he received it** (quran, premise, known by history, 1 arguments). He neither added to the message, nor hid any of it, nor confused it.
   - from his known character: Q36 _(partial: it tells against adding and hiding, not against honest confusion)_
-  - one whom God sends is kept from corrupting what he is sent with: Q24
+  - one whom God sends is kept from corrupting what he is sent with: Q24 _(partial: it takes for granted that God, who sent him, would not let the message be spoiled (Q09, Q14))_
   - Note: Argued from his known character, or, once he is accepted as sent, from the purpose of sending him.
 - **Q49 Wrong is wrong for any agent** (quran, premise, known by reason, 1 arguments). What reason knows to be wrong would be wrong of God too, if He did it.
   - wrong is wrong in itself, whoever does it: Q05 _(From the Qur'an's arguments; Maturidi; Mu'tazili; A reader today)_
-  - Note: The step the schools really dispute. The Mu'tazila, the Imamis and al-Maturidi hold it; Ash'aris deny it; Ibn Taymiyya refuses to judge God by what is good or bad for creatures.
+  - Note: The step the schools really dispute. The Mu'tazila and the Imamis hold it. Al-Maturidi argues from it, with limits of his own. Ash'aris deny it, and Ibn Taymiyya refuses to judge God by what is good or bad for creatures.
 - **Q52 The world could have been otherwise** (quran, premise, known by reason, 1 arguments). Nothing in the world has to be as it is, or to be at all.
   - seen in how things vary and change: Q03
   - Note: Used to show that the Maker acts by choice, and by the proof from possibility.
@@ -208,8 +208,8 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - what cannot be otherwise lacks nothing: O04 _(Ash'ari; A reader today)_
   - Note: "Needs nothing" follows from being unmade. "Has no defect" takes a further premise about perfection. Most Ash'ari, Maturidi and Athari authors read here use it to show that God does not deceive. Some Ash'aris are reported to have held it known only by report; for them that use would be a circle.
 - **Q50 The Maker knows all things and can do all things** (quran, conclusion, known by reason, 6 arguments). There is nothing the Maker does not know and nothing possible that He cannot do.
-  - nothing marks where such power and knowledge would stop: Q13
-  - Note: The world shows great power and knowledge. That they have no limit takes a further principle, such as "a limit needs a reason". It cannot simply be taken from the text where the proof of the text already uses it.
+  - nothing marks where such power and knowledge would stop: Q13 _(partial: it needs a principle such as "a limit needs a reason", which no step supplies)_
+  - Note: The world shows great power and knowledge. That they have no limit takes a further principle, such as "a limit needs a reason". It cannot simply be taken from the text where the proof of the text already uses it. In the Mu'tazili reading, where people make their own acts, knowing what one has made does not yet cover those acts.
 
 ## Level 5
 
@@ -339,7 +339,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - reported, applying the rule of evidence: H01, H15, Q01
 - **H05 No new rite beyond the revealed one** (hadith, conclusion, known by revelation, 1 arguments). What is added to the religion without basis is rejected.
   - reported: H01, H15, Q28
-  - stated directly in the Qur'an: Q43, Q28
+  - stated directly in the Qur'an: Q43, Q28 _(partial: the Qur'an gives the principle; refusing the particular act rests on the reports)_
 - **H06 Limits of obligation** (hadith, conclusion, known by revelation, 3 arguments). Mistake, forgetting and compulsion are excused, there is a sufficient minimum, and silence of the law is room.
   - reported in hadith: H01, H15, Q27
   - stated directly in the Qur'an: Q43, Q27

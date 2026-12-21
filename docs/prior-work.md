@@ -27,6 +27,10 @@ dependence nor deriving it from one principle is new.** It covers God and the me
 arguments, does not extend to worship, conduct or the evidence for the text, gives one school's order, and does not ask what falls if
 a step is denied. His longer creeds and his own commentary were not read.
 
+**Al-Ghazali (d. 1111) and al-Iji (d. 1355), with al-Jurjani (d. 1413)**, state the rule that no doctrine on which revelation depends may be
+proved from revelation, and list those doctrines (*al-Iqtisad*, p. 115; *al-Mawaqif* with the commentary, 1/205). Both passages were read. They
+are the classical source of the "no circles" rule used here.
+
 Muhammad Baqir al-Sadr, a modern Imami scholar, is reported to order his short theology from an inductive method to the Sender, the
 messenger and the message. Isma'il al-Faruqi is reported to write that no groundwork of Islam but *tawhid* will succeed. Both were
 found through a search by another AI model and have not been read.

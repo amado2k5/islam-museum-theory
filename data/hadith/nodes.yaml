@@ -79,6 +79,7 @@
     needs:
     - Q43
     - Q28
+    partial: the Qur'an gives the principle; refusing the particular act rests on the reports
 - id: H06
   name: Limits of obligation
   kind: conclusion
