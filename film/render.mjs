@@ -1,5 +1,5 @@
 // Draw a film frame by frame from the site's own stage, in step with the measured speech, and join it to the voice.
-//   node film/render.mjs short|long[.<lang>] [--from 10 --to 20] [--still 12.5,40 out-prefix] [--workers 8] [--out file.mp4]
+//   node film/render.mjs short|long[.<lang>] [--from 10 --to 20] [--still 12.5,40 out-prefix] [--workers 8] [--only 4,6] [--out file.mp4]
 // Needs: dist/ built and served (SITE, default http://localhost:8766), Chrome, ffmpeg, and puppeteer-core (PUPPETEER).
 import { spawn, execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -15,12 +15,16 @@ const dir = path.join(here, 'build', name), timing = JSON.parse(fs.readFileSync(
 async function stage(browser) {
   const page = await browser.newPage();
   await page.setViewport({ width: W, height: H, deviceScaleFactor: 1 });
-  page.on('pageerror', e => { console.error('page error:', e.message); process.exitCode = 1; });
+  page.on('pageerror', e => { throw new Error('page error: ' + e.message); });
   await page.goto(SITE + (name.includes('.') ? `/${name.split('.')[1]}/?film` : '/?film'), { waitUntil: 'networkidle0' });
   await page.addStyleTag({ path: path.join(here, 'film.css') });
   await page.addScriptTag({ path: path.join(here, 'direct.js') });
   await page.evaluate((n, t) => window.film.begin(n, t), name.split('.')[0], timing);
-  await page.evaluate(() => document.fonts.ready);
+  const lost = await page.evaluate(async () => {  // every face the page declares, or no film: a face that failed to load is drawn in another one
+    const all = [...document.fonts]; await Promise.all(all.map(f => f.load().catch(() => {}))); await document.fonts.ready;
+    return all.filter(f => f.status !== 'loaded').map(f => `${f.family} ${f.weight} ${f.style}`);
+  });
+  if (lost.length) throw new Error('fonts did not load: ' + lost.join(', '));
   return page;
 }
 const launch = () => puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true, args: ['--hide-scrollbars', '--force-color-profile=srgb'] });
@@ -36,11 +40,14 @@ if (args.includes('--still')) {
 }
 
 const from = Math.round(opt('from', 0) * FPS), to = Math.round(Math.min(opt('to', timing.length), timing.length) * FPS), n = +opt('workers', 8), size = Math.ceil((to - from) / n);
-const started = Date.now(); let done = 0;
+const started = Date.now(); let done = 0, queue = Promise.resolve();
+const inTurn = f => (queue = queue.then(f));  // the pages load one after another: a small server drops connections when they all ask at once
+const only = opt('only', '') && opt('only', '').split(',').map(Number);  // draw these pieces again and keep the others
 const pieces = await Promise.all(Array.from({ length: n }, async (_, w) => {
   const a = from + w * size, z = Math.min(to, a + size), file = path.join(dir, `piece-${String(w).padStart(2, '0')}.mp4`);
   if (a >= z) return null;
-  const b = await launch(), p = await stage(b);
+  if (only && !only.includes(w)) return file;
+  const [b, p] = await inTurn(async () => { const b = await launch(); return [b, await stage(b)]; });
   await settle(p, a / FPS);
   const enc = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', FPS, '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-vf', 'scale=in_range=full:out_range=tv:out_color_matrix=bt709', file], { stdio: ['pipe', 'inherit', 'inherit'] });
   for (let k = a; k < z; k++) {

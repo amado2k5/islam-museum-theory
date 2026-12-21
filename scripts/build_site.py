@@ -97,7 +97,11 @@ for f in ["layout.js", "app.js", "stage.css", "page.css"]:
     (DIST / "a" / name).write_text(src)
     assets[f] = name
 shutil.copytree(WEB / "fonts", DIST / "fonts")
-for f in ["favicon.svg", "logo-mark.svg", "logo-mark-light.svg", "logo-tile.svg", "card.png", "apple-touch-icon.png"]:
+def card(lang):  # the picture a shared link shows (scripts/make_cards.mjs)
+    return "card.png" if lang == "en" else f"card.{lang}.png"
+
+
+for f in ["favicon.svg", "logo-mark.svg", "logo-mark-light.svg", "logo-tile.svg", *(card(k) for k in LANGS), "apple-touch-icon.png"]:
     if (WEB / f).exists():
         shutil.copy(WEB / f, DIST / f)
 MARK = (WEB / "logo-mark.svg").read_text()
@@ -140,7 +144,7 @@ def head(title, line, path, css, kind="article", extra="", lang="en"):
 <link rel="canonical" href="{HOST}{path}">
 <meta property="og:type" content="{kind}"><meta property="og:site_name" content="{name}">
 <meta property="og:title" content="{h.escape(title)}"><meta property="og:description" content="{h.escape(line)}">
-<meta property="og:url" content="{HOST}{path}"><meta property="og:image" content="{HOST}/card.png">
+<meta property="og:url" content="{HOST}{path}"><meta property="og:image" content="{HOST}/{card(lang)}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{WORDS[lang]["image"]}">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0a2533">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -166,7 +170,7 @@ def page(path, title, line, body, sources, extra="", lang="en", kind="Article"):
     foot = " ".join(f'<a href="{at(lang, u)}">{t}</a>' for u, t in zip(FOOT, w["foot"], strict=True))
     out = head(title, line, here, "page.css", lang=lang, extra=extra + ld({"@context": "https://schema.org", "@type": kind, "headline": title, "description": line,
                "url": HOST + here, "isPartOf": project, "inLanguage": lang, "license": project["license"], "publisher": project["publisher"],
-               "author": project["publisher"], "dateModified": changed(*sources), "image": HOST + "/card.png"})) + f"""
+               "author": project["publisher"], "dateModified": changed(*sources), "image": f"{HOST}/{card(lang)}"})) + f"""
 <body>
 <a class="skip" href="#main">{w["skip"]}</a>
 <header class="top"><a class="brand" href="{at(lang, "/")}">{MARK}<span>{w["brand"]}</span></a><nav aria-label="{w["main"]}">{nav}</nav></header>

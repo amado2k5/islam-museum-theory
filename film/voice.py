@@ -74,13 +74,17 @@ def bare(word):
 def hear(files):
     """One recording, and every word heard in it with its time."""
     import numpy as np
-    from faster_whisper import WhisperModel  # pip install faster-whisper: only the maker of the films needs it
+    from faster_whisper import BatchedInferencePipeline, WhisperModel  # pip install faster-whisper: only the maker of the films needs it
     pcm = lambda f, hz: np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", str(hz), "-f", "s16le", "-"], capture_output=True, check=True).stdout, np.int16)  # noqa: E731
     low = np.concatenate([np.concatenate([pcm(f, RATE), np.zeros(RATE, np.int16)]) for f in files])
     high = np.concatenate([np.concatenate([pcm(f, 48000), np.zeros(48000, np.int16)]) for f in files])
-    model = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=6)
-    found, _ = model.transcribe(low.astype(np.float32) / 32768, language=lang, word_timestamps=True, condition_on_previous_text=False)
-    return low, high, [(bare(w.word), float(w.start), float(w.end)) for s in found for w in s.words if bare(w.word)]
+    kept = pathlib.Path(files[0]).with_suffix(".heard.json")  # hearing is the slow part: once for each recording
+    if not kept.exists():
+        model = BatchedInferencePipeline(WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=10))
+        found, _ = model.transcribe(low.astype(np.float32) / 32768, language=lang, word_timestamps=True, batch_size=8)
+        kept.write_text(json.dumps([(w.word, float(w.start), float(w.end)) for s in found for w in s.words]))
+    return low, high, [(bare(w), a, b) for w, a, b in json.loads(kept.read_text()) if bare(w)]
+
 
 
 def cut(files):
@@ -95,7 +99,7 @@ def cut(files):
     first = [next(i for i, (_, k) in enumerate(said) if k == j) for j in range(len(rows))] + [len(said)]
     step = RATE // 50
     loud = np.array([np.abs(low[i:i + step].astype(np.int32)).mean() for i in range(0, len(low) - step, step)])
-    quiet = loud < max(60, np.percentile(loud, 60) * .06)
+    quiet = loud < max(60, np.percentile(loud, 60) * .15)  # a warm voice leaves breath in its pauses
     marks, strays = [0.0], []
     for j in range(1, len(rows)):  # the pause between the last word heard before the join and the first heard after it
         before = max((when[i][2] for i in range(first[j - 1], first[j]) if i in when), default=marks[-1])
