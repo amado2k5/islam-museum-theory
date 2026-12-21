@@ -8,13 +8,28 @@ systematic review. Except where it says "read", nothing below has been read in f
 **Finding.** One earlier scholar does claim a single root. R. W. Gwynne holds that all the Qur'an's arguments rest,
 directly or at a remove, on the covenant (2004, p. 205). She sorts arguments by form and does not order them by what
 depends on what, nor test what would fall without the covenant. We saw no work that maps the arguments of the whole
-Qur'an as one dependency graph and tests whether they hang from a single root. Gemini's report reached the same conclusion independently. That is not proof that none
+Qur'an as one dependency graph and tests whether they hang from a single root. The creed, as distinct from the Qur'an's
+arguments, was ordered by dependence long ago: see the next section. Gemini's report reached the same conclusion independently. That is not proof that none
 exists.
 
 **The nearest neighbour in method** is a 2026 preprint that turns theological claims into an argument graph and lets
 weakness spread through it, with kalam as its proposed test case (Almodarresieh, below). It is close enough that this
 project should cite it and should not claim the idea of graphing Islamic theological argument as new. By its abstract it
 does not take the Qur'an as its source, and says its central claims still need validation.
+
+## The nearest ancestor
+
+**Al-Sanusi (d. 1490), *Umm al-Barahin*** ([text](https://www.arrabita.ma/%D9%85%D8%AA%D9%86-%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D9%85%D8%A7%D8%A9-%D8%A3%D9%85-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7/), from the edition of Khalid Zahri, Dar al-Kutub al-'Ilmiyya). Read in full.
+
+It is an ordered chain of proofs for the creed, in which later proofs cite earlier ones, followed by a derivation of the whole from the
+testimony of faith by way of one definition: God needs nothing, and everything needs Him. So **neither ordering the creed by
+dependence nor deriving it from one principle is new.** It covers God and the messengers. It does not work from the Qur'an's
+arguments, does not extend to worship, conduct or the evidence for the text, gives one school's order, and does not ask what falls if
+a step is denied. His longer creeds and his own commentary were not read.
+
+Muhammad Baqir al-Sadr, a modern Imami scholar, is reported to order his short theology from an inductive method to the Sender, the
+messenger and the message. Isma'il al-Faruqi is reported to write that no groundwork of Islam but *tawhid* will succeed. Both were
+found through a search by another AI model and have not been read.
 
 ## Islam
 

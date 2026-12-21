@@ -16,6 +16,13 @@ The question is not foreign to the tradition. The Qur'an often gives a reason fo
 of valid inference out of its verses. The theologians ordered the creed so that each article leaned on the one before,
 and they had a name, *dawr*, for the fault of proving a thing by what depends on it.
 
+The nearest ancestor of this work is a creed of a few pages, *Umm al-Barahin* ("the mother of proofs") by the Ash'ari scholar
+Muhammad ibn Yusuf al-Sanusi of Tlemcen (d. 1490). He gives each article its proof, and the proofs lean on one another by name: the
+world began, so it has one who brought it about; so He has no beginning; so He has no end; so He is like nothing that began. What is
+attempted here differs in its materials and its breadth. It starts from the arguments of the Qur'an itself, carries the chain on
+through hadith to worship and conduct, sets the schools' different arrows side by side, and tests what falls when a step is
+refused. The idea of ordering the creed by what depends on what is not new, and the debt is gladly owned.
+
 ## How the theory is built
 
 - **A step** is one claim. There are 79, with 415 recorded arguments behind those drawn from the Qur'an and the hadith.
@@ -121,9 +128,29 @@ What can fairly be drawn from it:
   one sent.
 - **The weakest step cannot be avoided.** That no other hidden agent produced the text ([Q38](steps/Q38.md)) has the thinnest
   support, and every way to the hinge that is drawn needs it.
-- **The testimony of faith has a similar shape**: no god but God, and Muhammad the messenger of God. The likeness is loose. The
-  first half is a step the hinge does not use ([Q12](steps/Q12.md)), and the second is the hinge itself. Nor is it surprising, since
-  the theologians whose books were read arranged them in that order.
+- **The testimony of faith has a similar shape**: no god but God, and Muhammad the messenger of God. Al-Sanusi saw this long ago,
+  and went further than this theory can (see below). As the steps are drawn here the likeness is loose: the first half is a step the
+  hinge does not use ([Q12](steps/Q12.md)), and the second is the hinge itself.
+
+### Al-Sanusi's one root
+
+If anyone has shown the creed hanging from a single principle, it is al-Sanusi, at the end of the same creed. The whole of it, he says,
+is contained in the testimony. He takes *god* to mean one who needs nothing outside Himself, and whom everything else needs. From the
+first side, that He **needs nothing**, he draws that God exists, has no beginning and no end, is unlike what began, subsists by
+Himself and is free of every defect. From the second, that **everything needs Him**, he draws His life, the reach of His power, will
+and knowledge, and His oneness. From *Muhammad is the messenger of God* he draws the truthfulness of the messengers, and with it
+belief in the prophets, angels, scriptures and the Last Day.
+
+Two things follow for this theory.
+
+- **It supports what the analysis found on its own**: that God needs nothing ([Q42](steps/Q42.md)) carries far more than its quiet place
+  suggests, and that freedom from defect ([Q46](steps/Q46.md)) is reached through it.
+- **It does not make the order of knowing one.** What he derives is what the testimony *contains*, once it is accepted. To show that
+  there is such a being, he first argues from the world; and for the messengers he argues from the sign, which he takes as God
+  saying in effect, *My servant speaks truly in what he conveys from Me*. A world and a sign: the two starting points remain.
+
+The schools draw opposite things from the same root. Because God needs nothing, the Mu'tazila conclude that He never does wrong. Because
+God needs nothing, al-Sanusi concludes that He acts for no aim and that nothing is obligatory upon Him.
 
 So, in the order of coming to know, Islam does not hang from one step that belongs to it. It stands on two lines of
 argument, and turns on a hinge.
