@@ -88,14 +88,15 @@ are lost if one is rejected?
 
 | Rejected | Qur'an's own arguments | Ash'ari | Maturidi | Mu'tazili | Athari | A reader today |
 |---|---|---|---|---|---|---|
-| People can perceive and understand | 68 | 68 | 68 | 68 | 67 | 68 |
-| There is a Maker | 47 | 45 | 47 | 47 | 48 | 43 |
-| God lacks nothing | 38 | 0 | 38 | 38 | 40 | 38 |
-| He recited this text, claimed it, and challenged | 34 | 43 | 35 | 35 | 38 | 34 |
-| The Maker does not deceive | 30 | 38 | 31 | 31 | 34 | 30 |
-| People know good from harm | 2 | 1 | 2 | 38 | 1 | 2 |
+| People can perceive and understand (Q02) | 68 | 68 | 68 | 68 | 67 | 68 |
+| There is a Maker (Q10) | 47 | 45 | 47 | 47 | 48 | 43 |
+| He recited this text, claimed it, and challenged (Q08) | 33 | 42 | 35 | 34 | 40 | 33 |
+| God lacks nothing (Q42) | 38 | 0 | 3 | 38 | 40 | 38 |
+| No other hidden agent produced the text (Q38) | 30 | 38 | 31 | 31 | 36 | 30 |
+| The Maker does not deceive (Q09) | 30 | 37 | 31 | 31 | 36 | 30 |
+| People know good from harm (Q05) | 2 | 1 | 2 | 40 | 1 | 2 |
 
-Four things can be read from this.
+Five things can be read from this.
 
 - **The only near-universal root is a trivial one.** That people can perceive and understand is needed for any claim about
   anything. Nothing follows from it alone.
@@ -105,9 +106,13 @@ Four things can be read from this.
   and the messenger together. There the trunks cross early, but the historical fact is still needed.
 - **The two trunks match the two halves of the testimony of faith**: that there is no god but God, and that Muhammad is the
   messenger of God. The match was not put in. It appeared when the arrows were drawn.
-- **The most loaded step that is seldom noticed is that God lacks nothing.** In every reading but the Ash'ari it is what shows
-  that God does nothing pointless, wrongs no one and does not deceive. The Qur'an says it often and in passing, and
-  the short sura on God's oneness gives it a verse (112:2).
+- **A heavily loaded step that is seldom noticed is that God lacks nothing.** In four of the six readings, some forty
+  steps fall without it: it is what shows that God does nothing pointless, wrongs no one and does not deceive. Ash'ari and
+  Maturidi authors have other ways round. The Qur'an says it often and in passing, and the short sura on God's oneness gives
+  it a verse (112:2).
+- **The weakest step cannot be avoided.** That no other hidden agent produced the text ([Q38](steps/Q38.md)) has the thinnest
+  support in the second trunk, and both main ways to the hinge need it: by the sign, to know where the text came from, and by
+  the man, to know that he was not himself deceived.
 
 So, in this order, Islam does not hang from one step. It stands on two, and turns on a hinge.
 
@@ -117,7 +122,7 @@ The schools of theology agree on almost every step here. What they dispute is th
 question: **how is it known that God does not deceive?**
 
 - **Mu'tazili** (and Imami): because deceit is wrong, reason knows that it is wrong, and one who knows this and needs nothing
-  does not do it. Then moral knowledge is a root of the whole structure: 38 steps fall without it.
+  does not do it. Then moral knowledge is a root of the whole structure: 40 steps fall without it.
 - **Most Ash'ari, Maturidi and Athari authors read here** also have an argument that needs no moral premise: deceit is a
   *deficiency*, and God lacks nothing. Then moral knowledge carries almost nothing by itself.
 - **Some Ash'aris** go further. Al-Juwayni and al-Ghazali say that being *sent* can be known before this question is
@@ -134,8 +139,8 @@ Each chapter states the strongest objections to its step. Six joints bear the mo
 
 1. **From "a Maker" to "able to do all things"** ([Q13](steps/Q13.md)). The world shows great power, not unlimited power.
    Almost all the first trunk's weight passes through this one arrow.
-2. **"No other hidden agent"** ([Q38](steps/Q38.md)). Nothing observable settles it, and al-Razi himself points out the
-   threatened circle.
+2. **"No other hidden agent"** ([Q38](steps/Q38.md)). Nothing observable settles it, al-Razi himself points out the
+   threatened circle, and no way to the hinge goes round it.
 3. **From "unmatched" to "beyond human power"** ([Q37](steps/Q37.md)). There is no agreed measure, and those who affirm it
    disagree about where the excellence lies.
 4. **"Does not deceive"** ([Q09](steps/Q09.md)). Every route to it is disputed by someone in the tradition.
@@ -157,7 +162,7 @@ on what a person already grants, above all whether there is a Maker who might sp
 - **It is not the only possible drawing.** Someone else could cut the steps differently or move an arrow. Every step, route
   and argument is open to inspection so that this can be done.
 - **It is not complete in its sources.** All 6,236 verses were read for their arguments, in an English translation, with the
-  key ones checked against the Arabic commentaries. Of the hadith, the chapters that bear on the steps were read and the rest
+  key ones checked against the Arabic commentaries. Of the hadith, many of the chapters that bear on the steps were read and the rest
   searched by program. The schools are represented by the works cited and not by all their books. The page
   [Method](method.md) says exactly what was checked.
 

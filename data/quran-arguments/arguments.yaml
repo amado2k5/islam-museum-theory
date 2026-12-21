@@ -700,7 +700,7 @@
   root: revelation
   needs_independent_premise: true
 - id: QA038
-  node: Q43
+  node: Q22
   name: Revelation settles human differences
   claim: Because people differ, God sent messengers and scripture to judge between them.
   premises:
@@ -718,7 +718,7 @@
   needs_independent_premise: false
   note: 'Partly explanatory: it gives a reason for revelation rather than a proof that this one is it.'
 - id: QA039
-  node: Q24
+  node: Q43
   name: The messenger's death does not end the truth
   claim: Faith should not collapse if Muhammad dies or is killed, because messengers before him passed away and
     it is God who is served.
@@ -3063,7 +3063,7 @@
   needs_independent_premise: true
   note: 'Grouped: these are reasons for conduct, not proofs of doctrine; they rely on moral goods recognised independently.'
 - id: QA152
-  node: Q16
+  node: Q29
   name: Human limits forbid arrogance
   claim: One cannot split the earth or reach the height of mountains, so strutting is unfounded.
   premises:
@@ -3330,7 +3330,7 @@
   needs_independent_premise: true
   note: Rests on the reported event with Moses.
 - id: QA165
-  node: Q43
+  node: Q22
   name: Scripture sent to settle differences and guide
   claim: Humanity was one and fell to differing, so a clear book in the people's own tongue was needed to explain,
     guide and heal.
@@ -5827,7 +5827,7 @@
   root: moral_order
   needs_independent_premise: false
 - id: QA278
-  node: Q24
+  node: Q01
   name: Prudent choice under uncertainty
   claim: If the claim is true the rejecter is ruined, while the claimant alone bears a falsehood, so hostility is
     unwise.
@@ -7133,7 +7133,7 @@
   note: 47:24 asks whether they will not reflect on the Qur'an or whether hearts are locked. Needs revelation already
     granted.
 - id: QA328
-  node: Q24
+  node: Q43
   name: Revealed law unused is like a donkey with books
   claim: Carrying scripture without acting on it gains nothing.
   premises:

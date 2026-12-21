@@ -190,6 +190,19 @@ def report(nodes, arguments):
         "window.READINGS = " + json.dumps(READINGS) + ";\nwindow.GRAPH = " + json.dumps(graph, ensure_ascii=False) + ";\n")
 
 
+def check_statement(nodes):
+    """The table in docs/theory.md must give the figures computed here."""
+    path, errors = ROOT / "docs" / "theory.md", []
+    if not path.exists():
+        return errors
+    for step, cells in re.findall(r"^\| [^|]*\((\w\d\d)\) \|([\d| ]+)\|$", path.read_text(), re.M):
+        stated = [int(c) for c in cells.split("|")]
+        actual = [len(falls_with(nodes, r, step)) for r in READINGS]
+        if stated != actual:
+            errors.append(f"docs/theory.md: {step} is given as {stated}, computed {actual}")
+    return errors
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--museum", type=pathlib.Path)
@@ -207,6 +220,8 @@ def main():
                 errors.append(f"{r}: circle " + " -> ".join(cycle))
             else:
                 errors += [f"{r}: {i} cannot be reached" for i in set(nodes) - set(derive(nodes, r))]
+    if not errors:
+        errors += check_statement(nodes)
     if args.museum and not errors:
         errors += check_refs(nodes, arguments, args.museum)
     if errors:
