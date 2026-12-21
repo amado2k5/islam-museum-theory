@@ -66,3 +66,18 @@
   root: revelation
   note: Added in the arrow review; read in the data file, whose numbers may differ from printed editions. Who the
     successors are is read differently by Sunni and Shia Muslims.
+- id: HR07
+  node: Q45
+  name: Then who infected the first?
+  claim: A line in which each case comes from another must begin somewhere.
+  premises:
+  - 'stated: a mangy camel is said to have infected the herd'
+  - 'stated: who then infected the first?'
+  - 'assumed: the line does not go back for ever, or turn round on itself'
+  data_file_refs:
+  - bukhari 5717
+  - muslim 2220
+  root: knowledge_and_reason
+  note: Entered as a piece of reasoning, not as a report that binds, since nothing before the hinge may rest on
+    a report. In its setting the point is about contagion and decree. Al-Alma'i, Manahij al-jadal, pp. 144-145,
+    takes the argument from Ibn al-Qayyim.

@@ -17,7 +17,22 @@ weakness spread through it, with kalam as its proposed test case (Almodarresieh,
 project should cite it and should not claim the idea of graphing Islamic theological argument as new. By its abstract it
 does not take the Qur'an as its source, and says its central claims still need validation.
 
-## The nearest ancestor
+## The nearest ancestors
+
+**Ibn al-Hanbali (d. 1236), *Istikhraj al-jidal min al-Qur'an al-karim*** ([text](https://app.turath.io/book/242)). Read in full. A Damascene
+Hanbali collected the Qur'an's arguments in a short book and set them out by subject: the Maker, His oneness, resurrection and the
+mission of Muhammad, followed by the moves of debate. He links some of them to one another and says that every proof of a messenger is
+also a proof of the Maker (p. 112). He claims no single root, though he calls one argument, that of the safer party, the greatest. He
+does not order the whole by what depends on what, or ask what falls without a premise. So **starting from the Qur'an's own arguments and
+setting them in the order of a creed is not new** either.
+
+**Zahir al-Alma'i, *Manahij al-jadal fi al-Qur'an al-karim*** (a doctoral thesis, first printed 1399/1979). Read from a machine-read scan. The
+fullest Arabic study we have read. It sorts the Qur'an's arguments by form, by subject and by opponent. It calls God's oneness the first
+root (p. 161), meaning what every messenger called to first, not a premise from which the rest is derived. It states several of the
+links used here, above all that resurrection is shown possible by reason and certain by report, and draws no order of dependence.
+
+These two books supplied 24 arguments that our own reading of the Qur'an had missed or filed only elsewhere. They were added on
+20 December 2026, each with its page.
 
 **Al-Sanusi (d. 1490), *Umm al-Barahin*** ([text](https://www.arrabita.ma/%D9%85%D8%AA%D9%86-%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D9%85%D8%A7%D8%A9-%D8%A3%D9%85-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7/), from the edition of Khalid Zahri, Dar al-Kutub al-'Ilmiyya). Read in full.
 
@@ -40,8 +55,7 @@ found through a search by another AI model and have not been read.
 | Work | What it does, as far as seen | Seen |
 |---|---|---|
 | al-Ghazali, *al-Qistas al-Mustaqim* ([translation](https://www.ghazali.org/works/qastas.htm)) | Draws forms of logical inference out of the Qur'an. About forms of argument, not the order of the whole religion. | read in English |
-| R. W. Gwynne, *Logic, Rhetoric and Legal Reasoning in the Qur'an: God's Arguments*, 2004 ([record](https://philpapers.org/rec/GWYLRA)) | **The closest earlier study.** Finds more than thirty kinds of argument, sorted by form, and holds that all rest on the covenant. That is a claim about where the text gets its premises and obligations; this work asks how each step comes to be known. See [Q35](steps/Q35.md). | read, except two pages missing from the copy |
-| Zahir al-Alma'i, *Manahij al-jadal fi al-Qur'an al-karim* ([text](https://turath.io)) | Arabic study of the Qur'an's methods of disputation. | listing |
+| R. W. Gwynne, *Logic, Rhetoric and Legal Reasoning in the Qur'an: God's Arguments*, 2004 ([record](https://philpapers.org/rec/GWYLRA)) | **The closest earlier study in scope, and in claiming one root.** Finds more than thirty kinds of argument, sorted by form, and holds that all rest on the covenant. That is a claim about where the text gets its premises and obligations; this work asks how each step comes to be known. See [Q35](steps/Q35.md). | read, except two pages missing from the copy |
 | al-Tufi, *'Alam al-jadhal fi 'ilm al-jadal* | Classical treatment of argument, with the Qur'an's arguments. | listing |
 | H. Hassanein, "Argument as war", *Argumentation*, 2026 | Pragma-dialectic analysis of selected Qur'anic dialogues. | listing |
 | M. A. Choudhury, *The Tawhidi Methodological Worldview* | Builds from tawhid as first principle, applied to Islamic economics. | listing |
@@ -110,4 +124,4 @@ other claims were not all checked, and nothing was copied from it into the table
 
 ## What to read before claiming anything is new
 
-Almodarresieh's preprint in full, then al-Alma'i, al-Tufi's *'Alam al-jadhal*, the Spinoza graph, and Albo on roots.
+Almodarresieh's preprint in full, then al-Tufi's *'Alam al-jadhal*, the Spinoza graph, and Albo on roots.

@@ -16,16 +16,19 @@ The question is not foreign to the tradition. The Qur'an often gives a reason fo
 of valid inference out of its verses. The theologians ordered the creed so that each article leaned on the one before,
 and they had a name, *dawr*, for the fault of proving a thing by what depends on it.
 
-The nearest ancestor of this work is a creed of a few pages, *Umm al-Barahin* ("the mother of proofs") by the Ash'ari scholar
+This work has two near ancestors. The first is a short book by Ibn al-Hanbali of Damascus (d. 1236), *Istikhraj al-jidal min al-Qur'an
+al-karim*, which gathers the Qur'an's own arguments and sets them in the order of a creed: the Maker, His oneness, resurrection, and the
+mission of Muhammad. The second is a creed of a few pages, *Umm al-Barahin* ("the mother of proofs") by the Ash'ari scholar
 Muhammad ibn Yusuf al-Sanusi of Tlemcen (d. 1490). He gives each article its proof, and the proofs lean on one another by name: the
 world began, so it has one who brought it about; so He has no beginning; so He has no end; so He is like nothing that began. What is
-attempted here differs in its materials and its breadth. It starts from the arguments of the Qur'an itself, carries the chain on
-through hadith to worship and conduct, sets the schools' different arrows side by side, and tests what falls when a step is
-refused. The idea of ordering the creed by what depends on what is not new, and the debt is gladly owned.
+attempted here differs in its breadth and its tests. It goes through every verse for its arguments, writes out their premises, carries
+the chain on through hadith to worship and conduct, sets the schools' different arrows side by side, and asks what falls when a step is
+refused. Neither starting from the Qur'an's own arguments nor ordering the creed by what depends on what is new, and both debts are
+gladly owned.
 
 ## How the theory is built
 
-- **A step** is one claim. There are 79, with 415 recorded arguments behind those drawn from the Qur'an and the hadith.
+- **A step** is one claim. There are 79, with 439 recorded arguments behind those drawn from the Qur'an and the hadith.
 - **A route** names the earlier steps that an argument for a step uses together. Many steps have more than one route.
   An argument may also use a premise of its own, or fall short of its conclusion; the chapter says so.
 - **A reading** is a way of ordering the steps. Four gather the routes found in the authors read for one school: Ash'ari,

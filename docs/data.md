@@ -20,7 +20,7 @@ The OCR was made by the museum's own harvest (see its harvest register). It cont
 | Data | Why it matters | Where to get it | State |
 |---|---|---|---|
 | Gwynne, *Logic, Rhetoric, and Legal Reasoning in the Qur'an* (2004) | Closest earlier study | Supplied by the founder; kept out of this repository | Read, except pp. 31 and 191, missing from the copy |
-| al-Alma'i, *Manahij al-jadal fi al-Qur'an* | Arabic study of Qur'anic argument | turath.io, readable online | Not yet read |
+| al-Alma'i, *Manahij al-jadal fi al-Qur'an*; Ibn al-Hanbali, *Istikhraj al-jidal* | Arabic studies of Qur'anic argument | archive.org scan; Turath 242 | Read |
 | al-Ghazali, *al-Qistas al-Mustaqim*, whole | Forms of inference | ghazali.org | Read in English |
 | al-Nasafi's creed with al-Taftazani; al-Juwayni's *Irshad*; al-Ghazali's *Iqtisad* | The kalam ordering of steps | Scanned editions in public libraries (archive.org, waqfeya) | Read online in the parts needed (Shamela, Turath, archive.org) |
 | Hadith grading for the four Sunan | A weak report should not carry an arrow | al-Albani's and al-Arna'ut's gradings; dorar.net | Not collected |
