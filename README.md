@@ -32,7 +32,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python scripts/build_site.py       # writes dist/
 ```
 
-A language is `docs/<lang>/`, `data/<lang>/` and `data/words/<lang>.yaml`, written by `data/ar/GUIDE.md`; it is published once it stands in `LANGS` in
+A language is `docs/<lang>/`, `data/<lang>/` and `data/words/<lang>.yaml`, written by `data/words/GUIDE.md` and its own `GUIDE.md`; it is published once it stands in `LANGS` in
 `scripts/words.py`. A translation paraphrases scripture and never types it: `scripts/check_quotes.py` finds the runs that slipped in.
 
 Every push is checked and built. **Only the founder deploys**, by starting *Deploy to theory.islam.museum* in the Actions tab. It publishes the site,

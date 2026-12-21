@@ -3,12 +3,17 @@
 
     python film/voice.py short|long[.<lang>] text            # the text to give to the speech service, one paragraph a stretch
     python film/voice.py short|long[.<lang>] draft           # a rough reading by the Mac's own voice, only to time the picture
+    python film/voice.py short|long[.<lang>] take a.mp3 b.mp3 ...   # the real reading, in one file or several in order: hears where each stretch begins,
+                                                                   # cuts there, sets the silences between stretches and says where the reading strays
 """
 import concurrent.futures
+import difflib
 import json
 import pathlib
+import re
 import subprocess
 import sys
+import unicodedata
 
 import yaml
 
@@ -56,20 +61,89 @@ rows = stretches()
 if mode == "text":
     (out / "speech.txt").write_text("\n\n".join(r["say"] for r in rows) + "\n")
     print(len(rows), "stretches,", sum(len(r["say"]) for r in rows), "characters:", out / "speech.txt")
-else:
-    def speak(k):
-        f = out / f"{k:03}.aiff"
-        subprocess.run(["say", "-v", VOICE[lang], "-r", "150", "-o", str(f), rows[k]["say"]], check=True)
-        return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)], capture_output=True, text=True, check=True).stdout)
+    sys.exit()
 
+RATE = 16000
+
+
+def bare(word):
+    word = "".join(c for c in unicodedata.normalize("NFKD", word.lower()) if c.isalnum())
+    return re.sub("[إأآٱ]", "ا", word).replace("ى", "ي").replace("ة", "ه")
+
+
+def hear(files):
+    """One recording, and every word heard in it with its time."""
+    import numpy as np
+    from faster_whisper import WhisperModel  # pip install faster-whisper: only the maker of the films needs it
+    pcm = lambda f, hz: np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", str(hz), "-f", "s16le", "-"], capture_output=True, check=True).stdout, np.int16)  # noqa: E731
+    low = np.concatenate([np.concatenate([pcm(f, RATE), np.zeros(RATE, np.int16)]) for f in files])
+    high = np.concatenate([np.concatenate([pcm(f, 48000), np.zeros(48000, np.int16)]) for f in files])
+    model = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=6)
+    found, _ = model.transcribe(low.astype(np.float32) / 32768, language=lang, word_timestamps=True, condition_on_previous_text=False)
+    return low, high, [(bare(w.word), float(w.start), float(w.end)) for s in found for w in s.words if bare(w.word)]
+
+
+def cut(files):
+    """Write each stretch to its own file and give the lengths."""
+    import wave
+
+    import numpy as np
+    low, high, heard = hear(files)
+    said = [(bare(w), k) for k, r in enumerate(rows) for w in r["say"].split() if bare(w)]
+    blocks = difflib.SequenceMatcher(None, [w for w, _ in said], [w for w, _, _ in heard], autojunk=False).get_matching_blocks()
+    when = {a + i: heard[b + i] for a, b, n in blocks for i in range(n)}
+    first = [next(i for i, (_, k) in enumerate(said) if k == j) for j in range(len(rows))] + [len(said)]
+    step = RATE // 50
+    loud = np.array([np.abs(low[i:i + step].astype(np.int32)).mean() for i in range(0, len(low) - step, step)])
+    quiet = loud < max(60, np.percentile(loud, 60) * .06)
+    marks, strays = [0.0], []
+    for j in range(1, len(rows)):  # the pause between the last word heard before the join and the first heard after it
+        before = max((when[i][2] for i in range(first[j - 1], first[j]) if i in when), default=marks[-1])
+        after = min((when[i][1] for i in range(first[j], first[j + 1]) if i in when), default=before + 2)
+        a, b = int(max(marks[-1] + .3, before - .6) * 50), int((after + .4) * 50)
+        best, run = (0, (a + b) // 2), 0
+        for i in range(a, min(b, len(quiet))):
+            run = run + 1 if quiet[i] else 0
+            best = max(best, (run, i - run // 2))
+        marks.append(best[1] / 50)
+        if best[0] < 8:
+            strays.append(f"{rows[j]['key']}: no clear pause before it, near {marks[-1]:.1f} s")
+    marks.append(len(low) / RATE)
+    lengths = []
+    for k in range(len(rows)):
+        known = sum(i in when for i in range(first[k], first[k + 1])) / (first[k + 1] - first[k])
+        if known < .7:
+            strays.append(f"{rows[k]['key']}: only {known:.0%} of its words were heard as written, near {marks[k]:.1f} s")
+        a, b = int(marks[k] * 50), int(marks[k + 1] * 50)
+        on = [i for i in range(a, min(b, len(quiet))) if not quiet[i]]
+        a, b = max(a, on[0] - 4), min(b, on[-1] + 10)
+        piece = high[a * 960:b * 960].astype(np.float32)
+        piece[:480] *= np.linspace(0, 1, 480)
+        piece[-1920:] *= np.linspace(1, 0, 1920)
+        with wave.open(str(out / f"{k:03}.wav"), "wb") as f:
+            f.setnchannels(1), f.setsampwidth(2), f.setframerate(48000), f.writeframes(piece.astype(np.int16).tobytes())
+        lengths.append(len(piece) / 48000)
+    print(f"heard {len(when)} of {len(said)} words as written")
+    print("\n".join(["listen to these:", *strays]) if strays else "nothing strays")
+    return lengths, "wav"
+
+
+def speak(k):
+    f = out / f"{k:03}.aiff"
+    subprocess.run(["say", "-v", VOICE[lang], "-r", "150", "-o", str(f), rows[k]["say"]], check=True)
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)], capture_output=True, text=True, check=True).stdout)
+
+if mode == "take":
+    lengths, kind = cut(sys.argv[3:])
+else:
     with concurrent.futures.ThreadPoolExecutor(6) as pool:
-        lengths = list(pool.map(speak, range(len(rows))))
-    clock, parts = 1.0, []
-    for k, (r, n) in enumerate(zip(rows, lengths)):
-        r["from"], r["to"] = round(clock, 3), round(clock + n, 3)
-        parts.append(f"[{k}]aresample=48000,adelay={int(clock * 1000)}:all=1[a{k}]")
-        clock += n + (gap(r["key"], rows[k + 1]["key"]) if k + 1 < len(rows) else 4)
-    (out / "timing.json").write_text(json.dumps({"length": round(clock, 2), "rows": rows}, indent=1))
-    (out / "mix.txt").write_text(";".join(parts) + ";" + "".join(f"[a{k}]" for k in range(len(rows))) + f"amix=inputs={len(rows)}:normalize=0,apad=whole_dur={clock}[out]")
-    subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", *sum((["-i", str(out / f"{k:03}.aiff")] for k in range(len(rows))), []), "-/filter_complex", str(out / "mix.txt"), "-map", "[out]", str(out / "voice.wav")], check=True)
-    print(len(rows), "stretches,", round(clock / 60, 1), "minutes")
+        lengths, kind = list(pool.map(speak, range(len(rows)))), "aiff"
+clock, parts = 1.0, []
+for k, (r, n) in enumerate(zip(rows, lengths)):
+    r["from"], r["to"] = round(clock, 3), round(clock + n, 3)
+    parts.append(f"[{k}]aresample=48000,adelay={int(clock * 1000)}:all=1[a{k}]")
+    clock += n + (gap(r["key"], rows[k + 1]["key"]) if k + 1 < len(rows) else 4)
+(out / "timing.json").write_text(json.dumps({"length": round(clock, 2), "rows": rows}, indent=1))
+(out / "mix.txt").write_text(";".join(parts) + ";" + "".join(f"[a{k}]" for k in range(len(rows))) + f"amix=inputs={len(rows)}:normalize=0,apad=whole_dur={clock}[out]")
+subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", *sum((["-i", str(out / f"{k:03}.{kind}")] for k in range(len(rows))), []), "-/filter_complex", str(out / "mix.txt"), "-map", "[out]", str(out / "voice.wav")], check=True)
+print(len(rows), "stretches,", round(clock / 60, 1), "minutes")

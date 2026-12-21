@@ -1,0 +1,166 @@
+name: La Théorie de l'islam
+brand: La Théorie de l'<b>islam</b>
+skip: Passer au texte
+main: Contenu principal
+line: Chaque étape de l'islam et ce sur quoi elle repose, des racines vers l'extérieur.
+watch: Voyez l'islam se déployer en 81 étapes reliées, des racines vers l'extérieur. Arrêtez-vous où vous voulez, zoomez, et voyez sur quoi repose chaque croyance et ce qui repose sur elle.
+image: 'La Théorie de l''islam : un arbre d''idées à deux troncs qui se rejoignent en une seule charnière'
+nav:
+- La carte
+- La théorie
+- Toutes les étapes
+- Questions difficiles
+- Livre blanc
+- À propos
+made: Réalisé par des modèles d'IA à partir des sources. <b>Aucun savant ne l'a relu.</b> Il ne donne aucun avis religieux.
+foot:
+- Ce qui existait avant
+- Méthode
+- Où elle peut être attaquée
+- Expériences
+- Données et sources
+- Une tentative indépendante
+- Livre blanc
+- Le livre entier sur une page
+- Données (JSON)
+- Source et corrections
+project: Un projet d'<a href="https://islam.museum/fr/">islam.museum</a>. Texte sous licence CC BY-SA 4.0, données CC0, code MIT.
+around: Étapes voisines de celle-ci
+rests: Repose sur
+nothing_before: Rien avant elle.
+used: Utilisée directement par
+nothing_after: Rien après elle.
+order: Ordre de lecture
+before: Précédente
+next: Suivante
+step: Étape {k} sur {n}
+onmap: La voir sur la carte
+all: Les {n} étapes
+all_line: Chaque étape de la théorie dans l'ordre de lecture, avec son affirmation en une phrase.
+all_intro: 'Dans l''ordre de lecture. Chacune a un chapitre : ce qu''elle signifie, sur quoi elle repose, ses preuves dans le Coran et les hadiths, comment les savants l''ont argumentée, où les musulmans divergent, et les objections les plus fortes.'
+book: Le livre entier
+book_line: La Théorie de l'islam complète sur une seule page, à lire ou à imprimer.
+contents: Sommaire
+part: Partie {k}. {t}
+back: Retour à
+languages: Langue
+pages:
+  about.md:
+  - À propos
+  - Ce qu'est la Théorie de l'islam, ce qu'elle a trouvé, pourquoi elle importe et à quoi prendre garde.
+  theory.md:
+  - La théorie dans son ensemble
+  - 'Le chapitre central : deux troncs, une charnière, et le point où les écoles de l''islam se séparent.'
+  challenges.md:
+  - Questions difficiles
+  - Est-elle nouvelle ? À qui est cet ordre ? S'effondre-t-elle si une étape tombe ? Les objections les plus fortes, avec réponses.
+  gaps.md:
+  - Où elle peut être attaquée
+  - Les jointures les plus sollicitées, et les défauts de la construction.
+  prior-work.md:
+  - Ce qui existait avant
+  - Les tentatives antérieures d'ordonner les enseignements de l'islam selon ce qui dépend de quoi, d'al-Halimi à aujourd'hui.
+  method.md:
+  - Méthode
+  - Comment la théorie a été faite, ce qui a été vérifié et ce qui ne l'a pas été.
+  experiments.md:
+  - Expériences
+  - Ce qu'il advient de la structure quand on change des étapes, des écoles et des flèches.
+  independent-check.md:
+  - Une tentative indépendante
+  - Ce qu'un autre modèle d'IA a obtenu quand on lui a posé la même question.
+  data.md:
+  - Données et sources
+  - Les textes et les données que ce travail a lus.
+paper:
+- 'Un livre blanc : à quoi ressemble l''islam comme graphe de 81 affirmations, sur quoi chacune repose, et pourquoi il y a deux troncs et non une seule racine.'
+- Télécharger le livre blanc (PDF)
+map:
+  tree: 'Un arbre de 81 idées reliées qui pousse depuis ses racines : deux troncs, une charnière où ils se rejoignent, et une cime. Ce sont les mêmes étapes que dans la liste de toutes les étapes.'
+  about_this: À propos de la Théorie de l'islam
+  all_steps: Toutes les étapes
+  read: Lire la théorie
+  questions: Questions difficiles
+  paper: Livre blanc
+  about: À propos
+  tagline: Quatre-vingt-une idées, et ce sur quoi chacune repose.
+  now: Ce qui est en scène maintenant
+  again: Suivre à nouveau l'histoire
+  chosen: L'étape choisie
+  close: Fermer
+  controls: Commandes
+  place: Place dans l'histoire
+  step_before: Étape précédente
+  pause: Pause
+  next_step: Étape suivante
+  speed: Vitesse ×1
+  drawn: Ordre de tracé
+  as_rings: Afficher en anneaux
+  rings: Anneaux
+  zoom_out: Dézoomer
+  zoom_in: Zoomer
+  whole: Ensemble
+  full: Plein écran
+  made: Réalisé par des modèles d'IA à partir des sources. Aucun savant ne l'a relu.
+  quran: Coran
+  hadith: hadith
+  later: savants plus tardifs
+  find: Trouver une étape
+  no_script: 'La carte animée a besoin de JavaScript. Tout ce qu''elle contient est aussi écrit : '
+say:
+  names:
+  - Le sol
+  - Le Créateur
+  - Le texte
+  - La charnière
+  - Le message
+  - La vie
+  end:
+  - L'ensemble
+  - Deux troncs et une charnière
+  - Ce que l'on peut savoir d'un Créateur, et ce que l'on peut savoir d'un homme et d'un texte, se rejoignent en un seul point. Tout ce que dit et demande le message en découle.
+  - Choisissez une étape pour voir sur quoi elle repose, ou retirez-la pour voir ce qui perd alors son appui.
+  part: Partie {k} sur {n}
+  rests: 'Repose sur : '
+  bare: Ne repose sur rien avant elle.
+  pause: Pause
+  play: Lecture
+  left: '{n} min restantes'
+  last: dernière minute
+  over: Fin
+  notHeld: Non retenue dans cette lecture ({x}).
+  chapter: Lire le chapitre
+  away:
+    one: 'Retirez-la : {n} autre perd toute voie'
+    many: 'Retirez-la : {n} autres perdent toute voie'
+    other: 'Retirez-la : {n} autres perdent toute voie'
+  stands: 'Retirez-la : toutes les autres étapes tiennent encore'
+  back: La remettre
+  without: Sans cette étape, {n} autres perdent toute voie tracée ici.
+  ways:
+    =0: Elle ne repose sur rien avant elle
+    =1: Ce sur quoi elle repose
+    other: On peut y parvenir de {n} façons
+  partial: ' Partiel : {x}.'
+  uses: Ce qui l'utilise directement
+  note: Note
+  speed: Vitesse ×{n}
+  rings: Anneaux
+  tree: Arbre
+  asRings: Afficher en anneaux
+  asTree: Afficher en arbre
+film:
+  brand: La Théorie de l'<i>islam</i>
+  made: Réalisé par des modèles d'IA à partir des sources. Aucun savant ne l'a relu.
+  long: 81 idées reliées, de la première à la dernière
+  short: Ce qui repose sur quoi
+  notes:
+    open-1: Pour savoir cela, que faut-il savoir d'abord ?
+    open-2: Une description, pas un sermon
+    open-3: Le sol
+  maker: Retirez le Créateur
+  text: Retirez le texte
+  weak: Là où elle est la plus faible
+  open: Pas une preuve. Chaque ligne est ouverte.
+  lose: '{n} autres perdent toute voie'
+  none: Rien d'autre ne bouge

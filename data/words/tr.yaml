@@ -1,0 +1,165 @@
+name: İslâm Kuramı
+brand: <b>İslâm</b> Kuramı
+skip: Metne geç
+main: Ana bölüm
+line: İslâm'ın her adımı ve neye dayandığı, köklerden dışa doğru.
+watch: İslâm'ın birbirine bağlı 81 adım olarak köklerden dışa doğru açılışını izleyin. Dilediğiniz yerde durun, yaklaştırın ve her inancın neye dayandığını, neyin ona dayandığını görün.
+image: 'İslâm Kuramı: tek bir menteşede buluşan iki gövdeli bir düşünce ağacı'
+nav:
+- Harita
+- Kuram
+- Tüm adımlar
+- Zor sorular
+- Makale
+- Hakkında
+made: Kaynaklardan yapay zekâ modelleri tarafından hazırlandı. <b>Hiçbir âlim gözden geçirmedi.</b> Dinî hüküm vermez.
+foot:
+- Öncesinde ne vardı
+- Yöntem
+- Nerede eleştirilebilir
+- Deneyler
+- Veriler ve kaynaklar
+- Bağımsız bir deneme
+- Beyaz kitap
+- Kitabın tamamı tek sayfada
+- Veri (JSON)
+- Kaynak ve düzeltmeler
+project: <a href="https://islam.museum/tr/">islam.museum</a> projesi. Metin CC BY-SA 4.0, veriler CC0, kod MIT lisanslıdır.
+around: Bu adımın çevresindeki adımlar
+rests: Dayandığı adımlar
+nothing_before: Ondan önce hiçbir şey yok.
+used: Doğrudan kullanan adımlar
+nothing_after: Ondan sonra hiçbir şey yok.
+order: Okuma sırası
+before: Önceki
+next: Sonraki
+step: 'Adım {k} / {n}'
+onmap: Haritada gör
+all: 'Tüm adımlar ({n})'
+all_line: Kuramın her adımı okuma sırasıyla, her birinin iddiası tek cümleyle.
+all_intro: 'Okuma sırasıyla. Her adımın bir bölümü var: ne anlama geldiği, neye dayandığı, Kur''an ve hadisteki delilleri, âlimlerin nasıl savunduğu, Müslümanların nerede ayrıştığı ve en güçlü itirazlar.'
+book: Kitabın tamamı
+book_line: İslâm Kuramı'nın tamamı tek sayfada, okumak veya yazdırmak için.
+contents: İçindekiler
+part: '{k}. Bölüm. {t}'
+back: Geri dön
+languages: Dil
+pages:
+  about.md:
+  - Hakkında
+  - İslâm Kuramı nedir, ne buldu, neden önemlidir ve nelere dikkat etmek gerekir.
+  theory.md:
+  - Bütün olarak kuram
+  - 'Merkezî bölüm: iki gövde, tek menteşe ve İslâm mezheplerinin ayrıldığı yer.'
+  challenges.md:
+  - Zor sorular
+  - Yeni mi? Bu sıra kimin? Bir adım düşerse hepsi çöker mi? En güçlü itirazlar ve cevapları.
+  gaps.md:
+  - Nerede eleştirilebilir
+  - En çok zorlanan bağlantılar ve yapının kusurları.
+  prior-work.md:
+  - Öncesinde ne vardı
+  - İslâm'ın öğretilerini neyin neye bağlı olduğuna göre sıralamaya çalışan Halîmî'den bugüne önceki denemeler.
+  method.md:
+  - Yöntem
+  - Kuramın nasıl yapıldığı, nelerin denetlendiği ve nelerin denetlenmediği.
+  experiments.md:
+  - Deneyler
+  - Adımlar, mezhepler ve oklar değiştirildiğinde yapıya ne olduğu.
+  independent-check.md:
+  - Bağımsız bir deneme
+  - Başka bir yapay zekâ modeli aynı soru sorulduğunda neye ulaştı.
+  data.md:
+  - Veriler ve kaynaklar
+  - Bu çalışmanın okuduğu metinler ve veriler.
+paper:
+- 'Bir beyaz kitap: İslâm 81 iddialık bir çizge olarak nasıl görünür, her iddia neye dayanır ve neden tek kök değil iki gövde vardır.'
+- Makaleyi indir (PDF)
+map:
+  tree: 'Köklerinden büyüyen, birbirine bağlı 81 düşünceden oluşan bir ağaç: iki gövde, bu gövdelerin buluştuğu bir menteşe ve bir taç. Aynı adımlar tüm adımların listesinde de vardır.'
+  about_this: İslâm Kuramı hakkında
+  all_steps: Tüm adımlar
+  read: Kuramı oku
+  questions: Zor sorular
+  paper: Makale
+  about: Hakkında
+  tagline: Seksen bir düşünce ve her birinin neye dayandığı.
+  now: Şu an sahnede olan
+  again: Hikâyeyi yeniden izle
+  chosen: Seçilen adım
+  close: Kapat
+  controls: Denetimler
+  place: Hikâyedeki yer
+  step_before: Önceki adım
+  pause: Duraklat
+  next_step: Sonraki adım
+  speed: Hız 1 kat
+  drawn: Çizilen sıra
+  as_rings: Halkalar olarak göster
+  rings: Halkalar
+  zoom_out: Uzaklaştır
+  zoom_in: Yakınlaştır
+  whole: Bütün
+  full: Tam ekran
+  made: Kaynaklardan yapay zekâ modelleri tarafından hazırlandı. Hiçbir âlim gözden geçirmedi.
+  quran: Kur'an
+  hadith: hadis
+  later: sonraki âlimler
+  find: Adım bul
+  no_script: 'Hareketli harita JavaScript gerektirir. İçindeki her şey ayrıca yazılıdır: '
+say:
+  names:
+  - Zemin
+  - Yaratıcı
+  - Metin
+  - Menteşe
+  - Mesaj
+  - Hayat
+  end:
+  - Bütün
+  - İki gövde ve tek menteşe
+  - Bir Yaratıcı hakkında bilinebilenle bir insan ve bir metin hakkında bilinebilen tek bir noktada buluşur. Mesajın söylediği ve istediği her şey oradan büyür.
+  - Neye dayandığını görmek için herhangi bir adımı seçin; başka hangi adımların desteğini yitirdiğini görmek için o adımı kaldırın.
+  part: '{n} bölümün {k}. bölümü'
+  rests: 'Dayandığı adımlar: '
+  bare: Ondan önce hiçbir şeye dayanmaz.
+  pause: Duraklat
+  play: Oynat
+  left: '{n} dk kaldı'
+  last: son dakika
+  over: Son
+  notHeld: 'Bu okumada benimsenmez ({x}).'
+  chapter: Bölümü oku
+  away:
+    one: 'Kaldırın: {n} adım daha tüm yollarını yitirir'
+    other: 'Kaldırın: {n} adım daha tüm yollarını yitirir'
+  stands: 'Kaldırın: diğer tüm adımlar ayakta kalır'
+  back: Yerine koy
+  without: 'Bu adım olmazsa burada çizilen {n} adım daha tüm yollarını yitirir.'
+  ways:
+    =0: Ondan önce hiçbir şeye dayanmaz
+    =1: Dayandığı adımlar
+    other: 'Ona {n} yoldan ulaşılabilir'
+  partial: ' Kısmî: {x}.'
+  uses: Onu doğrudan kullanan adımlar
+  note: Not
+  speed: 'Hız {n} kat'
+  rings: Halkalar
+  tree: Ağaç
+  asRings: Halkalar olarak göster
+  asTree: Ağaç olarak göster
+film:
+  brand: <i>İslâm</i> Kuramı
+  made: Kaynaklardan yapay zekâ modelleri tarafından hazırlandı. Hiçbir âlim gözden geçirmedi.
+  long: Birbirine bağlı 81 düşünce, ilkinden sonuncusuna
+  short: Neyin neye dayandığı
+  notes:
+    open-1: Bunu bilmek için önce neyin bilinmesi gerekir?
+    open-2: Bir anlatım, bir vaaz değil
+    open-3: Zemin
+  maker: Yaratıcı'yı kaldırın
+  text: Metni kaldırın
+  weak: En zayıf yer
+  open: Bir ispat değil. Her çizgi açıktır.
+  lose: '{n} adım daha tüm yollarını yitirir'
+  none: Başka hiçbir şey kımıldamaz

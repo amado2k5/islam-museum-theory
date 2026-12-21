@@ -1,0 +1,164 @@
+name: Teori Islam
+brand: Teori <b>Islam</b>
+skip: Lompat ke teks
+main: Utama
+line: Setiap langkah Islam dan apa yang menjadi dasarnya, dari akar ke arah luar.
+watch: Saksikan Islam terurai sebagai 81 langkah yang saling terhubung, dari akar ke arah luar. Berhentilah di mana saja, perbesar, dan lihat apa yang menjadi dasar setiap keyakinan serta apa yang bertumpu padanya.
+image: 'Teori Islam: pohon gagasan dengan dua batang yang bertemu pada satu engsel'
+nav:
+- Peta
+- Teorinya
+- Semua langkah
+- Pertanyaan sulit
+- Makalah
+- Tentang
+made: Dibuat oleh model AI dari sumber-sumber. <b>Belum ada ulama yang meninjaunya.</b> Karya ini tidak memberikan fatwa atau putusan hukum agama.
+foot:
+- Yang mendahuluinya
+- Metode
+- Di mana teori ini bisa diserang
+- Percobaan
+- Data dan sumber
+- Upaya yang independen
+- Makalah resmi
+- Seluruh buku dalam satu halaman
+- Data (JSON)
+- Sumber dan koreksi
+project: Proyek dari <a href="https://islam.museum/id/">islam.museum</a>. Teks CC BY-SA 4.0, data CC0, kode MIT.
+around: Langkah-langkah di sekitar langkah ini
+rests: Bertumpu pada
+nothing_before: Tidak ada yang mendahuluinya.
+used: Dipakai langsung oleh
+nothing_after: Tidak ada yang mengikutinya.
+order: Urutan baca
+before: Sebelumnya
+next: Berikutnya
+step: Langkah {k} dari {n}
+onmap: Lihat di peta
+all: Semua {n} langkah
+all_line: Setiap langkah teori ini menurut urutan baca, masing-masing dengan klaimnya dalam satu kalimat.
+all_intro: 'Menurut urutan baca. Setiap langkah punya satu bab: maknanya, dasarnya, dalilnya dalam Al-Qur''an dan hadis, cara para ulama berargumen, di mana kaum Muslim berbeda pendapat, dan keberatan terkuat terhadapnya.'
+book: Seluruh buku
+book_line: Teori Islam yang lengkap dalam satu halaman, untuk dibaca atau dicetak.
+contents: Daftar isi
+part: Bagian {k}. {t}
+back: Kembali ke
+languages: Bahasa
+pages:
+  about.md:
+  - Tentang
+  - Apa itu Teori Islam, apa yang ditemukannya, mengapa penting, dan apa yang perlu diwaspadai.
+  theory.md:
+  - Teori secara utuh
+  - 'Bab pokok: dua batang, satu engsel, dan titik tempat mazhab-mazhab Islam berpisah.'
+  challenges.md:
+  - Pertanyaan sulit
+  - Apakah ini baru? Tatanan siapa ini? Apakah semuanya runtuh jika satu langkah dicabut? Keberatan-keberatan terkuat, beserta jawabannya.
+  gaps.md:
+  - Di mana teori ini bisa diserang
+  - Sambungan-sambungan yang paling tertekan, dan cacat dalam bangunannya.
+  prior-work.md:
+  - Yang mendahuluinya
+  - Upaya-upaya terdahulu menata ajaran Islam menurut apa bergantung pada apa, dari al-Halimi hingga sekarang.
+  method.md:
+  - Metode
+  - Bagaimana teori ini dibuat, apa yang diperiksa dan apa yang tidak.
+  experiments.md:
+  - Percobaan
+  - Apa yang terjadi pada bangunan ini ketika langkah, mazhab, dan anak panah diubah.
+  independent-check.md:
+  - Upaya yang independen
+  - Apa yang dicapai model AI lain ketika diberi pertanyaan yang sama.
+  data.md:
+  - Data dan sumber
+  - Teks dan data yang dibaca oleh karya ini.
+paper:
+- 'Sebuah makalah resmi: bagaimana Islam tampak sebagai graf dari 81 klaim, apa yang menjadi dasar masing-masing, dan mengapa ada dua batang, bukan satu akar.'
+- Unduh makalah (PDF)
+map:
+  tree: 'Pohon 81 gagasan yang saling terhubung dan tumbuh dari akarnya: dua batang, satu engsel tempat keduanya bertemu, dan satu mahkota. Langkah-langkah yang sama ada dalam daftar semua langkah.'
+  about_this: Tentang Teori Islam
+  all_steps: Semua langkah
+  read: Baca teorinya
+  questions: Pertanyaan sulit
+  paper: Makalah
+  about: Tentang
+  tagline: Delapan puluh satu gagasan, dan apa yang menjadi dasar masing-masing.
+  now: Yang sedang tampil di panggung
+  again: Ikuti ceritanya sekali lagi
+  chosen: Langkah yang dipilih
+  close: Tutup
+  controls: Kontrol
+  place: Tempat dalam cerita
+  step_before: Langkah sebelumnya
+  pause: Jeda
+  next_step: Langkah berikutnya
+  speed: Kecepatan 1 kali
+  drawn: Urutan penggambaran
+  as_rings: Tampilkan sebagai cincin
+  rings: Cincin
+  zoom_out: Perkecil
+  zoom_in: Perbesar
+  whole: Seluruhnya
+  full: Layar penuh
+  made: Dibuat oleh model AI dari sumber-sumber. Belum ada ulama yang meninjaunya.
+  quran: Al-Qur'an
+  hadith: hadis
+  later: ulama kemudian
+  find: Cari langkah
+  no_script: 'Peta bergerak ini memerlukan JavaScript. Semua isinya juga tertulis di: '
+say:
+  names:
+  - Landasan
+  - Sang Pencipta
+  - Teks
+  - Engsel
+  - Pesan
+  - Kehidupan
+  end:
+  - Keseluruhan
+  - Dua batang dan satu engsel
+  - Apa yang dapat diketahui tentang Sang Pencipta, dan apa yang dapat diketahui tentang seorang manusia dan sebuah teks, bertemu di satu titik. Semua yang dikatakan dan diminta oleh pesan itu tumbuh dari sana.
+  - Pilih langkah mana saja untuk melihat apa dasarnya, atau cabutlah untuk melihat apa lagi yang kehilangan sandarannya.
+  part: Bagian {k} dari {n}
+  rests: 'Bertumpu pada: '
+  bare: Tidak bertumpu pada apa pun sebelumnya.
+  pause: Jeda
+  play: Putar
+  left: '{n} menit lagi'
+  last: menit terakhir
+  over: Selesai
+  notHeld: Tidak dianut dalam pembacaan ini ({x}).
+  chapter: Baca babnya
+  away:
+    other: 'Cabut langkah ini: {n} langkah lain kehilangan semua jalur'
+  stands: 'Cabut langkah ini: semua langkah lain tetap tegak'
+  back: Kembalikan
+  without: Tanpa langkah ini, {n} langkah lain kehilangan semua jalur yang digambar di sini.
+  ways:
+    =0: Tidak bertumpu pada apa pun sebelumnya
+    =1: Dasarnya
+    other: Dapat dicapai melalui {n} jalur
+  partial: ' Sebagian: {x}.'
+  uses: Yang memakainya secara langsung
+  note: Catatan
+  speed: Kecepatan {n} kali
+  rings: Cincin
+  tree: Pohon
+  asRings: Tampilkan sebagai cincin
+  asTree: Tampilkan sebagai pohon
+film:
+  brand: Teori <i>Islam</i>
+  made: Dibuat oleh model AI dari sumber-sumber. Belum ada ulama yang meninjaunya.
+  long: 81 gagasan yang saling terhubung, dari yang pertama hingga yang terakhir
+  short: Apa bertumpu pada apa
+  notes:
+    open-1: Untuk mengetahui ini, apa yang harus diketahui lebih dulu?
+    open-2: Sebuah uraian, bukan khotbah
+    open-3: Landasan
+  maker: Cabut Sang Pencipta
+  text: Cabut teksnya
+  weak: Di mana yang paling lemah
+  open: Bukan bukti. Setiap garis terbuka untuk diuji.
+  lose: '{n} langkah lain kehilangan semua jalur'
+  none: Tidak ada yang bergeser

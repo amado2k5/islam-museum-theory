@@ -58,7 +58,7 @@ First line `# Q10. There is a Maker` becomes `# Q10. ` and the Arabic name. `**C
 
 ## Check
 
-`.venv/bin/python scripts/check_arabic.py docs/ar/steps/Q10.md` compares numbers, step references, links and structure with the English. Fix the page until it passes. Where the English shape cannot be kept
+`.venv/bin/python scripts/check_translation.py docs/ar/steps/Q10.md` compares numbers, step references, links and structure with the English. Fix the page until it passes. Where the English shape cannot be kept
 for a good reason, say so in your report.
 
 `.venv/bin/python scripts/check_quotes.py --museum ~/islam-museum --hadith /Volumes/exmicroSD/hadithapi docs/ar/steps/Q10.md` finds runs of words that stand in the Qur'an or in a hadith. Reword each one until
