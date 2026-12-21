@@ -43,9 +43,9 @@
   kind: conclusion
   warrant: reason
   statement: What could be otherwise needs a cause, and all such things together need one that could not be otherwise.
-  note: Ibn Sina's proof, taken up by later theologians. It does not need the world to have begun.
-  sources:
-  - work/al-iqtisad-fil-itiqad
+  note: 'Ibn Sina''s proof (al-Najat), taken up by later theologians such as al-Razi and criticised by al-Ghazali.
+    It does not need the world to have begun, but it needs a wider principle than Q04: that whatever could have
+    been otherwise has a cause.'
   routes:
   - by: analysis
     needs:
@@ -104,7 +104,8 @@
   warrant: reason
   statement: What begins has a cause; the world is never free of things that begin, and an endless past is impossible;
     so the world began and has a cause.
-  note: The usual kalam proof. Ibn Taymiyya (Dar' al-ta'arud) denies that faith needs it.
+  note: 'The usual kalam proof. It uses two premises of its own: that bodies are never free of things that begin,
+    and that an endless past is impossible. Ibn Taymiyya (Dar'' al-ta''arud) denies that faith needs it.'
   sources:
   - work/al-iqtisad-fil-itiqad
   routes:

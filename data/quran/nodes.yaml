@@ -243,7 +243,11 @@
   - '112:3'
   statement: Rivals create nothing, hear nothing and help no one; God has no partner or offspring.
   routes:
-  - by: what creates nothing and answers to another is not divine
+  - by: what makes nothing, needs others and cannot help is not to be worshipped beside the Maker
+    needs:
+    - Q10
+    - Q42
+  - by: from there being only one Maker
     needs:
     - Q11
   - by: reported
@@ -689,7 +693,7 @@
   routes:
   - by: the maker of all things is not one of them
     needs:
-    - Q11
+    - Q10
   - by: reported
     needs:
     - Q43
@@ -817,10 +821,11 @@
   note: Knowing and being able (Q13) give the ability to send, not yet a sender. al-Ghazali says that whoever denies
     divine speech must deny the very idea of a messenger.
   routes:
-  - by: from selecting and ordering among equal possibilities
+  - by: choosing among equal possibilities shows will, and power reaches to addressing people
     needs:
-    - Q13
+    - Q10
     - Q03
+    - Q13
 - id: Q40
   name: 'The aim: faith shown in deeds, ending in God''s pleasure'
   kind: goal
@@ -868,11 +873,19 @@
   - '112:2'
   - '14:8'
   statement: Everything needs God, and God needs nothing and has no deficiency.
-  note: The premise that most schools use to show that God does not deceive or wrong anyone.
+  note: The premise that most schools use to show that God does not deceive or wrong anyone. That He needs nothing
+    follows more directly than that He has no defect of any kind, which takes a further premise about perfection.
   routes:
-  - by: the maker of all things depends on none of them
+  - by: the maker of all things, Himself made by none, depends on nothing
     needs:
-    - Q13
+    - Q10
+  - by: what cannot be otherwise lacks nothing
+    needs:
+    - O04
+    readings:
+    - ashari
+    - today
+    layer: others
 - id: Q43
   name: What he delivered is true
   kind: conclusion

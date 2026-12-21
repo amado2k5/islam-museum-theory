@@ -2658,7 +2658,7 @@
   root: knowledge_and_reason
   needs_independent_premise: false
 - id: QA134
-  node: Q11
+  node: Q16
   name: All things bow and praise
   claim: Everything in the heavens and earth, even shadows, submits to and praises Allah, so humans should not fear
     or serve another.
@@ -3865,7 +3865,7 @@
   root: knowledge_and_reason
   needs_independent_premise: false
 - id: QA188
-  node: Q13
+  node: Q16
   name: All creation already submits
   claim: Since heaven, earth, heavenly bodies, hills, birds and beasts worship God, refusal by people is out of
     step with reality.
@@ -6663,7 +6663,7 @@
   needs_independent_premise: true
   note: 81:24 reads differently across recitations and exegetes (not stingy with, or not suspect about, the unseen).
 - id: QA308
-  node: Q10
+  node: Q43
   name: Oaths by the cosmos
   claim: Oaths by stars, winds, night, day, city and soul underline that the message and judgment are true.
   premises:
@@ -7064,7 +7064,7 @@
   needs_independent_premise: true
   note: Needs the existence of the Hereafter (from resurrection arguments) and a premise of rational preference.
 - id: QA325
-  node: Q13
+  node: Q16
   name: Sovereignty and self-glorifying creation
   claim: Since all in heaven and earth belongs to and glorifies God, who gives life and death, he alone is to be
     trusted and obeyed.
