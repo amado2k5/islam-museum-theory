@@ -1,0 +1,31 @@
+# Reading order of the book. Every step appears once.
+- title: The ground
+  about: What anyone needs before any claim about God or a messenger can be weighed.
+  steps: [Q02, Q01, O01, O03, Q03, Q04, Q05, Q06, Q07]
+- title: "The first trunk: the Maker"
+  about: From the world to one Maker who knows, can do all things, lacks nothing and can address people.
+  steps: [O09, O04, Q10, Q13, Q42, Q39, Q11, Q12, Q34]
+- title: What follows from the Maker
+  about: Wisdom, justice, duty, and the expectation of a reckoning and of guidance.
+  steps: [Q14, Q15, Q16, Q17, Q19, Q20, Q18, Q22]
+- title: "The second trunk: the text"
+  about: What is known of the man and the text, and what the text is not.
+  steps: [Q08, Q36, O02, O08, Q33, Q23, Q37, Q38]
+- title: The hinge
+  about: Where the two trunks meet.
+  steps: [Q09, Q44, Q24, Q43]
+- title: What the message says
+  about: What is believed because it is reported.
+  steps: [Q25, Q35, Q26, Q41, Q21, Q30, Q31, Q32]
+- title: What the message asks
+  about: Commands, worship, conduct, and the aims of the law.
+  steps: [Q27, Q28, Q29, O05]
+- title: The messenger's example
+  about: How reports are accepted, what his practice adds, and how the law is carried to new cases.
+  steps: [H15, H01, H04, H05, H06, H14, H17, H18, O06]
+- title: The heart and the life
+  about: The architecture of the religion, its inner side, and conduct in detail.
+  steps: [H03, H02, H09, H16, H10, H11, H12, H08, H07, H13]
+- title: The aim
+  about: Where the chain ends.
+  steps: [Q40]

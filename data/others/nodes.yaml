@@ -62,6 +62,7 @@
     needs:
     - Q27
     - H01
+    - H15
   note: al-Shatibi reaches these by induction, and then uses them as roots from which the law is read.
 - id: O06
   name: Extending rules to new cases
@@ -77,6 +78,7 @@
   - by: analysis
     needs:
     - H01
+    - H15
     - O03
   helped_by:
   - Q27

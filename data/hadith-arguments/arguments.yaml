@@ -155,9 +155,11 @@
   builds_on: Seal of the prophets (33:40).
   premises:
   - The message after him is preserved rather than renewed
-  museum_refs:
-  - muslim 2355
-  other_refs: []
+  museum_refs: []
+  other_refs:
+  - bukhari 3535
+  - muslim 2286
+  - muslim 2354
   root: revelation
 - id: HA013
   node: H01
@@ -214,7 +216,7 @@
   other_refs: []
   root: revelation
 - id: HA017
-  node: H05
+  node: H16
   name: Desire conforming to the message
   claim: Faith is complete only when inclination follows what was brought; Nawawi graded it sound, Ibn Rajab and
     others dispute the chain.
@@ -241,7 +243,7 @@
   other_refs: []
   root: revelation
 - id: HA019
-  node: H14
+  node: O08
   name: Scripture preserved by collection
   claim: Companions gathered the Qur'an from writings and memory, then issued standard copies; this is historical
     report rather than a prophetic saying.
@@ -311,11 +313,11 @@
   - God knows hearts
   - Acts are moral through their purpose
   museum_refs:
-  - muslim 1904
   - muslim 2564
   other_refs:
-  - nawawi40 1
   - bukhari 1
+  - muslim 1907
+  - nawawi40 1
   root: moral_order
 - id: HA024
   node: H06
@@ -686,9 +688,9 @@
   builds_on: Continuity of prophetic guidance (87:18-19).
   premises:
   - Moral sense is shared across revelations
-  museum_refs:
-  - muslim 37
+  museum_refs: []
   other_refs:
+  - bukhari 3483
   - nawawi40 20
   root: moral_order
 - id: HA050

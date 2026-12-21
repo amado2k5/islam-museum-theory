@@ -7,10 +7,15 @@
   - muslim 1337
   - muslim 397
   routes:
-  - by: the text commands it, and it reaches us by report
+  - by: the text commands obedience to him, and his practice reaches us by report
     needs:
     - Q43
     - H15
+  - by: practice carried by whole communities
+    needs:
+    - Q43
+    - O02
+    layer: others
   verses:
   - 4:80
   - '59:7'
@@ -26,6 +31,7 @@
   - by: reported in hadith
     needs:
     - H01
+    - H15
   - by: stated directly in the Qur'an
     needs:
     - Q43
@@ -42,6 +48,7 @@
   - by: reported, gathering belief and practice
     needs:
     - H01
+    - H15
     - Q26
     - Q28
 - id: H04
@@ -55,6 +62,7 @@
   - by: reported, applying the rule of evidence
     needs:
     - H01
+    - H15
     - Q01
 - id: H05
   name: No new rite beyond the revealed one
@@ -65,6 +73,11 @@
   - by: reported
     needs:
     - H01
+    - H15
+    - Q28
+  - by: stated directly in the Qur'an
+    needs:
+    - Q43
     - Q28
 - id: H06
   name: Limits of obligation
@@ -73,9 +86,14 @@
   statement: Mistake, forgetting and compulsion are excused, there is a sufficient minimum, and silence of the law
     is room.
   routes:
-  - by: reported
+  - by: reported in hadith
     needs:
     - H01
+    - H15
+    - Q27
+  - by: stated directly in the Qur'an
+    needs:
+    - Q43
     - Q27
 - id: H07
   name: Mercy outweighs the count
@@ -88,6 +106,7 @@
   - by: reported in hadith
     needs:
     - H01
+    - H15
     - Q32
   - by: stated directly in the Qur'an
     needs:
@@ -104,6 +123,12 @@
   - by: reported
     needs:
     - H01
+    - H15
+    - Q41
+    - Q17
+  - by: stated directly in the Qur'an
+    needs:
+    - Q43
     - Q41
     - Q17
 - id: H09
@@ -119,6 +144,7 @@
   - by: reported in hadith
     needs:
     - H01
+    - H15
   - by: stated directly in the Qur'an
     needs:
     - Q43
@@ -136,6 +162,7 @@
   - by: reported in hadith
     needs:
     - H01
+    - H15
     - Q29
   - by: stated directly in the Qur'an
     needs:
@@ -153,6 +180,7 @@
   - by: reported in hadith
     needs:
     - H01
+    - H15
     - Q28
   - by: stated directly in the Qur'an
     needs:
@@ -172,6 +200,7 @@
   - by: reported in hadith
     needs:
     - H01
+    - H15
     - Q12
     - Q34
   - by: stated directly in the Qur'an
@@ -190,6 +219,7 @@
   - by: reported
     needs:
     - H01
+    - H15
     - Q21
 - id: H14
   name: The mission and what it leaves
@@ -199,13 +229,17 @@
     him.
   hadith:
   - muslim 2282
-  - muslim 2355
-  note: The report on the two trusts (book and household) is read differently by Sunni and Shia Muslims, in its
-    scope above all.
+  note: Finality is stated in Bukhari 3535 and Muslim 2286. The report on the two trusts (book and household) is
+    read differently by Sunni and Shia Muslims, in its wording, strength and scope.
   routes:
-  - by: reported
+  - by: reported in hadith
     needs:
     - H01
+    - H15
+    - Q25
+  - by: stated directly in the Qur'an
+    needs:
+    - Q43
     - Q25
 - id: H15
   name: How a report is accepted
@@ -216,13 +250,16 @@
   - Bukhari 106-110
   - Ibn Majah 38
   - Tirmidhi 2657
-  note: Comes before every step learned from reports. Numbers are those of the data file, not of a printed edition.
+  note: That reports must be checked follows from Q01. That a probable single report binds in practice is argued
+    from the text itself (49:6, 9:122).
   routes:
   - by: a report is a claim, and claims need a warrant
     needs:
     - Q01
   verses:
   - '49:6'
+  helped_by:
+  - Q43
 - id: H16
   name: Love of God and the Messenger
   kind: report
@@ -237,6 +274,7 @@
   - by: reported in hadith
     needs:
     - H01
+    - H15
     - Q16
   - by: stated directly in the Qur'an
     needs:
@@ -253,9 +291,13 @@
   - Abu Dawud 3660
   note: Numbers are those of the data file.
   routes:
-  - by: reported
+  - by: reported in hadith
     needs:
     - H01
+    - H15
+  - by: stated directly in the Qur'an
+    needs:
+    - Q43
 - id: H18
   name: Community and authority, with limits
   kind: practice
@@ -268,7 +310,12 @@
   note: Who holds authority is a central point of difference between Sunni and Shia Muslims. Numbers are those of
     the data file.
   routes:
-  - by: reported
+  - by: reported in hadith
     needs:
     - H01
+    - H15
+    - Q29
+  - by: stated directly in the Qur'an
+    needs:
+    - Q43
     - Q29

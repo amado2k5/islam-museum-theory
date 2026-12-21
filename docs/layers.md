@@ -27,8 +27,8 @@ How many of the other steps are lost if one step is rejected, in each reading:
 | Q43 What he delivered is true | 28 | 37 | 29 | 29 | 32 | 28 |
 | O02 A report passed on by too many to have colluded is knowledge | 1 | 1 | 1 | 1 | 1 | 37 |
 | O08 The text we have is the text he recited | 0 | 0 | 0 | 0 | 0 | 33 |
-| H15 How a report is accepted | 12 | 12 | 12 | 12 | 12 | 13 |
-| H01 The messenger's practice binds and shows how | 11 | 11 | 11 | 11 | 11 | 11 |
+| Q12 Nothing else is divine | 8 | 8 | 8 | 8 | 8 | 8 |
+| Q16 Worship and thanks are owed to the Maker alone | 6 | 6 | 6 | 6 | 6 | 6 |
 
 ## What cannot be missing for Q10 (There is a Maker)
 
@@ -121,7 +121,8 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - Note: Without this the text could be neither judged nor followed. How the less clear passages are read is disputed (3:7).
 - **H15 How a report is accepted** (hadith, premise, known by history, 3 arguments). News is verified before it is acted on; a report is taken from those trusted to have carried it.
   - a report is a claim, and claims need a warrant: Q01
-  - Note: Comes before every step learned from reports. Numbers are those of the data file, not of a printed edition.
+  - made more plausible by, but not needing: Q43
+  - Note: That reports must be checked follows from Q01. That a probable single report binds in practice is argued from the text itself (49:6, 9:122).
 - **O01 Three channels of knowledge** (others, premise, known by reason). Knowledge comes by sound senses, true report and reason; things have a reality that can be known.
   - analysis: Q01, Q02
   - Note: al-Nasafi's creed opens here. Seen only in search results; the text itself has not been read.
@@ -257,63 +258,70 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - reported: Q43, Q13
   - Note: How this stands with human responsibility (Q17) is one of the oldest disputes in Islamic theology.
 - **H01 The messenger's practice binds and shows how** (hadith, premise, known by revelation, 4 arguments). What he commanded binds, and forms of worship are learned from how he did them.
-  - the text commands it, and it reaches us by report: Q43, H15
+  - the text commands obedience to him, and his practice reaches us by report: Q43, H15
+  - practice carried by whole communities: Q43, O02
 - **H02 The inner state governs the deed** (hadith, report, known by revelation, 1 arguments). A deed is weighed by its intention, and the soundness of the heart and the guarding of the tongue govern the rest.
-  - reported in hadith: H01
+  - reported in hadith: H01, H15
   - stated directly in the Qur'an: Q43
   - Note: The report on intentions is Bukhari 1 and Muslim 1907.
 - **H09 The inner witness** (hadith, report, known by revelation, 3 arguments). People are born with a disposition and feel unease at wrong.
-  - reported in hadith: H01
+  - reported in hadith: H01, H15
   - stated directly in the Qur'an: Q43
   - Note: Some reports argue from the inborn disposition, lost and needing recall, to the sending of messengers (support for Q22).
 - **H12 More about God** (hadith, report, known by revelation, 4 arguments). Further statements on the names, awareness and self-imposed justice of God.
-  - reported in hadith: H01, Q12, Q34
+  - reported in hadith: H01, H15, Q12, Q34
   - stated directly in the Qur'an: Q43, Q12, Q34
   - Note: One report gives a further ground for sending messengers, that God loves to leave no excuse (support for Q18).
-- **H16 Love of God and the Messenger** (hadith, report, known by revelation, 1 arguments). Faith is complete when God and His Messenger are loved above all else.
-  - reported in hadith: H01, Q16
+- **H16 Love of God and the Messenger** (hadith, report, known by revelation, 2 arguments). Faith is complete when God and His Messenger are loved above all else.
+  - reported in hadith: H01, H15, Q16
   - stated directly in the Qur'an: Q43, Q16
+  - Note: Numbers are those of the data file.
+- **H17 Knowledge is sought and passed on** (hadith, practice, known by revelation, 3 arguments). Learning is a duty of the community, hiding knowledge is blamed, and its loss is a sign of decline.
+  - reported in hadith: H01, H15
+  - stated directly in the Qur'an: Q43
   - Note: Numbers are those of the data file.
 
 ## Level 8
 
 - **Q40 The aim: faith shown in deeds, ending in God's pleasure** (quran, goal, known by revelation, 12 arguments). Believe, worship God alone, do right by people, turn back when wrong, and arrive at peace with God.
-  - all of these together: Q16, Q21, Q26, Q28, Q29, Q32
+  - all of these together: Q16, Q21, Q26, Q28, Q29, Q32, Q43
   - Note: Schools differ on whether deeds are part of faith or its fruit.
 - **H03 Three levels and five supports** (hadith, report, known by revelation, 6 arguments). Practice, faith and excellence; practice stands on five things; faith has many branches.
-  - reported, gathering belief and practice: H01, Q26, Q28
+  - reported, gathering belief and practice: H01, H15, Q26, Q28
 - **H04 Rules for handling doubt** (hadith, practice, known by reason, 3 arguments). Keep to what is certain, leave the doubtful, and the claimant brings the proof.
-  - reported, applying the rule of evidence: H01, Q01
-- **H05 No new rite beyond the revealed one** (hadith, conclusion, known by revelation, 2 arguments). What is added to the religion without basis is rejected.
-  - reported: H01, Q28
+  - reported, applying the rule of evidence: H01, H15, Q01
+- **H05 No new rite beyond the revealed one** (hadith, conclusion, known by revelation, 1 arguments). What is added to the religion without basis is rejected.
+  - reported: H01, H15, Q28
+  - stated directly in the Qur'an: Q43, Q28
 - **H06 Limits of obligation** (hadith, conclusion, known by revelation, 3 arguments). Mistake, forgetting and compulsion are excused, there is a sufficient minimum, and silence of the law is room.
-  - reported: H01, Q27
+  - reported in hadith: H01, H15, Q27
+  - stated directly in the Qur'an: Q43, Q27
 - **H07 Mercy outweighs the count** (hadith, report, known by revelation, 3 arguments). Good is multiplied, a turned-back sinner is received, and no one is saved by deeds alone.
-  - reported in hadith: H01, Q32
+  - reported in hadith: H01, H15, Q32
   - stated directly in the Qur'an: Q43, Q32
 - **H08 Decree is written and effort still required** (hadith, conclusion, known by revelation, 2 arguments). Believing that all is measured out does not excuse inaction.
-  - reported: H01, Q41, Q17
+  - reported: H01, H15, Q41, Q17
+  - stated directly in the Qur'an: Q43, Q41, Q17
 - **H10 The social rules in detail** (hadith, practice, known by revelation, 12 arguments). Sincere goodwill, wanting for others what you want for yourself, no harm, protected life and property, and shared duty to correct wrong.
-  - reported in hadith: H01, Q29
+  - reported in hadith: H01, H15, Q29
   - stated directly in the Qur'an: Q43, Q29
 - **H11 Worship in detail and what it does** (hadith, practice, known by revelation, 4 arguments). Worship purifies again and again, nearness grows through it, and it requires lawful income.
-  - reported in hadith: H01, Q28
+  - reported in hadith: H01, H15, Q28
   - stated directly in the Qur'an: Q43, Q28
 - **H13 More about the unseen and the end** (hadith, report, known by revelation, 3 arguments). Intercession, seeing God and signs before the Hour; read differently between schools.
-  - reported: H01, Q21
-- **H14 The mission and what it leaves** (hadith, report, known by revelation, 6 arguments). Images of the warner and of guidance, the last of the prophets, and what the community holds after him.
-  - reported: H01, Q25
-  - Note: The report on the two trusts (book and household) is read differently by Sunni and Shia Muslims, in its scope above all.
-- **H17 Knowledge is sought and passed on** (hadith, practice, known by revelation, 3 arguments). Learning is a duty of the community, hiding knowledge is blamed, and its loss is a sign of decline.
-  - reported: H01
-  - Note: Numbers are those of the data file.
+  - reported: H01, H15, Q21
+- **H14 The mission and what it leaves** (hadith, report, known by revelation, 5 arguments). Images of the warner and of guidance, the last of the prophets, and what the community holds after him.
+  - reported in hadith: H01, H15, Q25
+  - stated directly in the Qur'an: Q43, Q25
+  - Note: Finality is stated in Bukhari 3535 and Muslim 2286. The report on the two trusts (book and household) is read differently by Sunni and Shia Muslims, in its wording, strength and scope.
 - **H18 Community and authority, with limits** (hadith, practice, known by revelation, 2 arguments). Hold together and obey those in charge only in what is right.
-  - reported: H01, Q29
+  - reported in hadith: H01, H15, Q29
+  - stated directly in the Qur'an: Q43, Q29
   - Note: Who holds authority is a central point of difference between Sunni and Shia Muslims. Numbers are those of the data file.
 - **O05 Five necessities the law protects** (others, conclusion, known by revelation). Religion, life, reason, lineage and wealth are what the rules taken together protect.
-  - induction from the rules: Q27, H01
+  - induction from the rules: Q27, H01, H15
   - Note: al-Shatibi reaches these by induction, and then uses them as roots from which the law is read.
 - **O06 Extending rules to new cases** (others, practice, known by revelation). Consensus and analogy carry the revealed rules to cases the texts do not name.
-  - analysis: H01, O03
+  - analysis: H01, H15, O03
   - made more plausible by, but not needing: Q27
   - Note: Two tools that rest on different things: consensus on the text and the reports, analogy on those with a rule of inference. For al-Shatibi analogy also needs the law to have purposes (Q27); for al-Ghazali it does not. Which tools count is disputed between schools.
