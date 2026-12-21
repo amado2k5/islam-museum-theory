@@ -1,5 +1,5 @@
 # theory.islam.museum: static files only, no code runs for a visitor. Deployed by .github/workflows/deploy.yml, which
-# only the founder starts. The first deploy creates the Worker and its Custom Domain.
+# only the founder starts or asks for. The first deploy creates the Worker and its Custom Domain.
 name = "islam-museum-theory"
 compatibility_date = "2026-10-01"
 routes = [{ pattern = "theory.islam.museum", custom_domain = true }]

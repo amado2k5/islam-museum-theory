@@ -1,6 +1,6 @@
 name: Deploy to theory.islam.museum
 
-# Production, started by hand by the founder only: no push, schedule, agent or other workflow starts it.
+# Production. Only the founder starts it, or an agent the founder has asked in so many words. No push, schedule or other workflow does.
 # It builds and checks main, publishes the files, makes sure the live site answers, and then tells IndexNow
 # (Bing, Yandex, Seznam, Naver and others) which pages are new or changed.
 #
