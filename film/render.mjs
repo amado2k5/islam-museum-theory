@@ -63,3 +63,4 @@ const list = path.join(dir, 'pieces.txt'), out = opt('out', path.join(dir, `${na
 fs.writeFileSync(list, pieces.filter(Boolean).map(f => `file '${f}'`).join('\n'));
 execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-ss', String(from / FPS), '-i', path.join(dir, 'voice.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-15:TP=-1.5', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], { stdio: ['ignore', 'inherit', 'inherit'] });
 console.log(out, `${Math.round((Date.now() - started) / 1000)} s`);
+process.exit();  // the page server would keep the program open
