@@ -1,12 +1,16 @@
 name: Load the theory into Neo4j
 
 # Rebuilds the theory's own AuraDB instance from data/. It refuses a database that holds anything else.
-# Runs by hand, or after a deploy. Without the secrets it says so and does nothing.
+# Runs by hand, after a deploy, and every second day, because Aura pauses a free instance that nobody writes to for three days.
+# Without the secrets it says so and does nothing.
 #
-# Secrets, from the credentials file Aura gives when the instance is made: NEO4J_URI, NEO4J_USERNAME, NEO4J_PASSWORD, NEO4J_DATABASE.
+# Secrets, named as in islam.museum's own sync but holding this instance's values, from the credentials file Aura gives when the instance is
+# made: NEO4J_URI, NEO4J_USERNAME, NEO4J_PASSWORD, NEO4J_DATABASE, in the environment "production" or in the repository.
 on:
   workflow_dispatch:
   workflow_call:
+  schedule:
+    - cron: "17 5 */2 * *"
 
 permissions:
   contents: read
@@ -19,6 +23,7 @@ jobs:
   load:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    environment: production
     env:
       NEO4J_URI: ${{ secrets.NEO4J_URI }}
       NEO4J_USERNAME: ${{ secrets.NEO4J_USERNAME }}
