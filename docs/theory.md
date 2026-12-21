@@ -107,8 +107,8 @@ other 78 steps are lost if one is rejected. (Two readings hold only 78 steps in 
 | An ordered, providing world is there (Q03) | 53 | 54 | 46 | 53 | 46 | 53 |
 | There is a Maker (Q10) | 49 | 44 | 49 | 49 | 49 | 43 |
 | The Maker has the knowledge and power to make this world (Q13) | 42 | 42 | 42 | 43 | 42 | 41 |
-| Claims need a warrant (Q01) | 11 | 45 | 38 | 11 | 38 | 43 |
-| Muhammad recited this text, claimed it, and challenged (Q08) | 34 | 43 | 36 | 35 | 36 | 34 |
+| Claims need a warrant (Q01) | 11 | 45 | 38 | 11 | 38 | 44 |
+| Muhammad recited this text, claimed it, and challenged (Q08) | 35 | 43 | 36 | 36 | 36 | 35 |
 | No other hidden agent produced the text (Q38) | 30 | 38 | 31 | 31 | 31 | 30 |
 | The Maker does not deceive (Q09) | 30 | 37 | 31 | 31 | 31 | 30 |
 

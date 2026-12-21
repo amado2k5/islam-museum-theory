@@ -16,12 +16,12 @@ How many of the other steps are lost if one step is rejected, in each reading:
 | Q04 Nothing arises from nothing or makes itself | 52 | 53 | 2 | 52 | 2 | 52 |
 | Q45 Dependence comes to an end | 50 | 0 | 0 | 50 | 0 | 0 |
 | Q10 There is a Maker | 49 | 44 | 49 | 49 | 49 | 43 |
-| Q01 Claims need a warrant | 11 | 45 | 38 | 11 | 38 | 43 |
-| Q08 He recited this text, claimed it was from God, and challenged others to match it | 34 | 43 | 36 | 35 | 36 | 34 |
+| Q01 Claims need a warrant | 11 | 45 | 38 | 11 | 38 | 44 |
+| Q08 He recited this text, claimed it was from God, and challenged others to match it | 35 | 43 | 36 | 36 | 36 | 35 |
 | Q13 The Maker has the knowledge and power to make this world | 42 | 42 | 42 | 43 | 42 | 41 |
 | Q05 People know good from harm and injustice | 3 | 1 | 3 | 41 | 1 | 3 |
 | Q52 The world could have been otherwise | 33 | 41 | 34 | 34 | 34 | 33 |
-| Q33 The text can be understood | 1 | 40 | 33 | 1 | 33 | 1 |
+| Q33 The text can be understood | 32 | 40 | 33 | 33 | 33 | 32 |
 | Q39 The Maker has will and can address people | 31 | 39 | 32 | 32 | 32 | 31 |
 | Q42 God needs nothing | 39 | 0 | 4 | 39 | 39 | 3 |
 | Q50 The Maker knows all things and can do all things | 5 | 2 | 5 | 39 | 5 | 5 |
@@ -41,30 +41,30 @@ How many of the other steps are lost if one step is rejected, in each reading:
 
 ## What cannot be missing for Q24 (He was sent, and the text is from God)
 
-- **From the Qur'an's arguments** (10): Q02, Q03, Q04, Q08, Q10, Q13, Q38, Q39, Q45, Q52.
+- **From the Qur'an's arguments** (11): Q02, Q03, Q04, Q08, Q10, Q13, Q33, Q38, Q39, Q45, Q52.
 - **Ash'ari** (11): Q01, Q02, Q03, Q04, Q08, Q10, Q13, Q33, Q38, Q39, Q52.
 - **Maturidi** (10): Q01, Q02, Q03, Q08, Q10, Q13, Q33, Q38, Q39, Q52.
-- **Mu'tazili** (10): Q02, Q03, Q04, Q08, Q10, Q13, Q38, Q39, Q45, Q52.
+- **Mu'tazili** (11): Q02, Q03, Q04, Q08, Q10, Q13, Q33, Q38, Q39, Q45, Q52.
 - **Athari** (10): Q01, Q02, Q03, Q08, Q10, Q13, Q33, Q38, Q39, Q52.
-- **A reader today** (11): Q01, Q02, Q03, Q04, Q08, Q10, Q13, Q38, Q39, Q52, O08.
+- **A reader today** (12): Q01, Q02, Q03, Q04, Q08, Q10, Q13, Q33, Q38, Q39, Q52, O08.
 
 ## What cannot be missing for Q43 (What he delivered is true)
 
-- **From the Qur'an's arguments** (14): Q02, Q03, Q04, Q08, Q09, Q10, Q13, Q24, Q38, Q39, Q42, Q45, Q48, Q52.
+- **From the Qur'an's arguments** (15): Q02, Q03, Q04, Q08, Q09, Q10, Q13, Q24, Q33, Q38, Q39, Q42, Q45, Q48, Q52.
 - **Ash'ari** (14): Q01, Q02, Q03, Q04, Q08, Q09, Q10, Q13, Q24, Q33, Q38, Q39, Q48, Q52.
 - **Maturidi** (13): Q01, Q02, Q03, Q08, Q09, Q10, Q13, Q24, Q33, Q38, Q39, Q48, Q52.
-- **Mu'tazili** (17): Q02, Q03, Q04, Q05, Q08, Q09, Q10, Q13, Q24, Q38, Q39, Q42, Q45, Q48, Q49, Q50, Q52.
+- **Mu'tazili** (18): Q02, Q03, Q04, Q05, Q08, Q09, Q10, Q13, Q24, Q33, Q38, Q39, Q42, Q45, Q48, Q49, Q50, Q52.
 - **Athari** (14): Q01, Q02, Q03, Q08, Q09, Q10, Q13, Q24, Q33, Q38, Q39, Q42, Q48, Q52.
-- **A reader today** (14): Q01, Q02, Q03, Q04, Q08, Q09, Q10, Q13, Q24, Q38, Q39, Q48, Q52, O08.
+- **A reader today** (15): Q01, Q02, Q03, Q04, Q08, Q09, Q10, Q13, Q24, Q33, Q38, Q39, Q48, Q52, O08.
 
 ## What cannot be missing for Q40 (The aim: faith shown in deeds, ending in God's pleasure)
 
-- **From the Qur'an's arguments** (23): Q02, Q03, Q04, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q38, Q39, Q42, Q43, Q45, Q48, Q52.
+- **From the Qur'an's arguments** (24): Q02, Q03, Q04, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q33, Q38, Q39, Q42, Q43, Q45, Q48, Q52.
 - **Ash'ari** (23): Q01, Q02, Q03, Q04, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q33, Q38, Q39, Q43, Q48, Q52.
 - **Maturidi** (22): Q01, Q02, Q03, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q33, Q38, Q39, Q43, Q48, Q52.
-- **Mu'tazili** (26): Q02, Q03, Q04, Q05, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q38, Q39, Q42, Q43, Q45, Q48, Q49, Q50, Q52.
+- **Mu'tazili** (27): Q02, Q03, Q04, Q05, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q33, Q38, Q39, Q42, Q43, Q45, Q48, Q49, Q50, Q52.
 - **Athari** (23): Q01, Q02, Q03, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q33, Q38, Q39, Q42, Q43, Q48, Q52.
-- **A reader today** (23): Q01, Q02, Q03, Q04, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q38, Q39, Q43, Q48, Q52, O08.
+- **A reader today** (24): Q01, Q02, Q03, Q04, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q33, Q38, Q39, Q43, Q48, Q52, O08.
 
 ## Level 0
 
@@ -178,7 +178,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - Note: Where its excellence lies is disputed among those who affirm it. On the view that people were turned away from matching it (al-Nazzam; also Ibn Hazm), this step is false and a sign remains; al-Razi prefers an argument that works either way. That path goes straight to Q24.
 - **Q38 No other hidden agent produced it** (quran, conclusion, known by reason, 1 arguments). The text did not come from devils or any other created agent: it works against them.
   - its message works against them: Q33, Q01 _(partial: it tells against a spirit hostile to the message; of any other it says only that there is no evidence)_
-  - a wise Maker who does not deceive would not let such a fraud stand: Q14, Q09 _(From the Qur'an's arguments; Mu'tazili; A reader today)_
+  - a wise Maker who does not deceive would not let a fraud that no one can match stand unexposed: Q14, Q09, Q37 _(From the Qur'an's arguments; Mu'tazili; A reader today)_
   - made more plausible by, but not needing: Q36
   - Note: The weakest support in the second trunk. al-Razi raises the circle himself: that devils are barred from it is known only through the messenger. The second route borrows from the first trunk, and would be a circle in the Maturidi and Athari readings, where a sign can itself lead to the Maker.
 - **Q42 God needs nothing** (quran, conclusion, known by reason, 5 arguments). The Maker was not made and depends on no other, while everything He made depends on Him.
