@@ -1,0 +1,47 @@
+name: Build
+
+# Checks the theory and builds the site on every push and pull request. It publishes nothing.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the sitemap takes each page's date from git
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-build.txt
+      - run: pip install -r requirements-build.txt
+      - name: Check the structure (routes, circles in six readings, what falls)
+        run: |
+          python scripts/check.py
+          git diff --exit-code -- docs/theory.md docs/layers.md site/graph.js || { echo "::error::Generated files are out of date: run scripts/check.py and commit."; exit 1; }
+      - name: Build the book and the site
+        run: |
+          python scripts/build_book.py
+          python scripts/build_site.py
+      - name: Crawlers are welcome, and nothing is closed to them
+        run: python scripts/check_open.py dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: dist
+          include-hidden-files: true
+          retention-days: 14

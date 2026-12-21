@@ -1,7 +1,7 @@
 # How classical Sunni works order the matter, compared with the model
 
-Model: /Users/ahmedabdelaal/islam-museum-theory/ (data/quran/nodes.yaml, data/others/nodes.yaml, docs/theory.md).
-Book paths below are under /Volumes/exmicroSD/islam-museum-harvest/books/, file `book.txt` (same text by page in `pages.json`).
+Model:  (data/quran/nodes.yaml, data/others/nodes.yaml, docs/theory.md).
+Book paths below are under <harvest>/books/, file `book.txt` (same text by page in `pages.json`).
 "f" = OCR page marker in the file, "pr" = printed page number where the OCR shows one.
 All from OCR, read selectively (contents pages, openings, targeted searches), not cover to cover.
 

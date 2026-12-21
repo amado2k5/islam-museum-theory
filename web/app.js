@@ -77,7 +77,8 @@ const cam = { x: 0, y: 1500, z: 0.5 };
 let follow = true, target = null;
 const inset = () => {
   const side = $('detail').hidden ? 0 : (W > 760 ? $('detail').offsetWidth : 0);
-  return { t: 66, b: film ? 60 : Math.max(150, $('bar').offsetHeight + 20), l: 16, r: 16 + side };
+  const words = !film && !side && W > 980 ? Math.min(590, W * .4) : 0; // room for the words on the left
+  return film ? { t: 60, b: 60, l: window.theory?.left ?? 60, r: window.theory?.right ?? 60 } : { t: 66, b: W > 980 ? 118 : side || W > 760 ? 150 : $('detail').hidden ? 330 : H * .62 + 10, l: 16 + words, r: 16 + side };
 };
 function frame(ids, pad = 170, most = 1.05) {
   const pts = ids.map(place), i = inset();
@@ -127,23 +128,32 @@ const drop = id => {
 function bark(t, alpha) {
   if (alpha <= 0) return;
   for (const b of BARK) {
-    const pts = b.pts;
-    ctx.lineCap = 'round';
+    const pts = b.pts, line = [];
     for (let i = 1; i < pts.length; i++) {
       const g = grown(pts[i], t);
       if (g <= 0) break;
-      const p = [pts[Math.max(0, i - 2)], pts[i - 1], pts[i], pts[Math.min(pts.length - 1, i + 1)]].map(place);
-      const N = 14;
-      for (let k = 0; k < N * g; k++) {
-        const s = u => [0, 1].map(d => {
+      const p = [pts[Math.max(0, i - 2)], pts[i - 1], pts[i], pts[Math.min(pts.length - 1, i + 1)]].map(place), N = 16;
+      for (let k = i === 1 ? 0 : 1; k <= N; k++) {
+        const u = Math.min(g, k / N);
+        line.push([...[0, 1].map(d => {
           const a = p[0][d], q = p[1][d], c = p[2][d], e = p[3][d];
           return q + .5 * u * (c - a + u * (2 * a - 5 * q + 4 * c - e + u * (3 * (q - c) + e - a)));
-        });
-        const [x0, y0] = s(k / N), [x1, y1] = s(Math.min(g, (k + 1.15) / N));
-        ctx.lineWidth = b.w[i - 1] + (b.w[i] - b.w[i - 1]) * k / N;
-        ctx.strokeStyle = rgba(HUE[b.color], .085 * alpha);
-        ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+        }), b.w[i - 1] + (b.w[i] - b.w[i - 1]) * u]);
+        if (k / N >= g) break;
       }
+      if (g < 1) break;
+    }
+    if (line.length < 2) continue;
+    if (grown(pts[pts.length - 1], t) < 1) line.slice(-9).reverse().forEach((q, i) => { q[2] *= Math.sqrt(i / 9); }); // a growing tip is a point
+    for (const [k, a] of [[1.5, .1], [.8, .13], [.3, .16]]) { // one ribbon, laid three times, brighter at the heart
+      const L = [], R = [];
+      line.forEach((q, i) => {
+        const m = line[Math.max(0, i - 1)], n = line[Math.min(line.length - 1, i + 1)], d = Math.hypot(n[0] - m[0], n[1] - m[1]) || 1;
+        const ox = -(n[1] - m[1]) / d * q[2] * k / 2, oy = (n[0] - m[0]) / d * q[2] * k / 2;
+        L.push([q[0] + ox, q[1] + oy]); R.unshift([q[0] - ox, q[1] - oy]);
+      });
+      ctx.beginPath(); [...L, ...R].forEach((q, i) => i ? ctx.lineTo(...q) : ctx.moveTo(...q)); ctx.closePath();
+      ctx.fillStyle = rgba(HUE[b.color], a * alpha * (1 - .75 * Math.max(...pts.slice(1).map(drop)))); ctx.fill();
     }
   }
 }
@@ -198,7 +208,7 @@ function draw(t) {
       let a = k ? .2 : .46;
       if (focus && !fallen.size) a = touch ? .95 : needed.has(d) && (needed.has(id) || id === focus) ? .5 : .07;
       a *= 1 - lost * .94;
-      ctx.lineWidth = touch ? 5 : k ? 2 : 3;
+      ctx.lineWidth = Math.max(touch ? 5 : k ? 2 : 3, (touch ? 2 : k ? .6 : 1) / cam.z);
       ctx.setLineDash(k ? [3, 11] : []);
       const c = curve(d, id);
       ctx.strokeStyle = lost ? rgba('#d9694a', a) : rgba(colorOf[d], a);
@@ -222,7 +232,7 @@ function draw(t) {
     if (g <= 0) continue;
     const s = steps[id], f = drop(id), off = !held(s);
     let [x, y] = place(id); y += f * f * 260;
-    const big = ['Q10', 'Q08', 'Q43', 'Q24', 'Q02', 'Q40'].includes(id), r = (big ? 21 : 14) * (.4 + .6 * g);
+    const big = ['Q10', 'Q08', 'Q43', 'Q24', 'Q02', 'Q40'].includes(id), r = Math.max(big ? 21 : 14, (big ? 7 : 4.6) / cam.z) * (.4 + .6 * g);
     let a = g * (1 - f * .72) * (off ? .25 : 1);
     if (focus && !fallen.size && !near.has(id) && !needed.has(id)) a *= .22;
     const c = f > 0 ? '#d9694a' : colorOf[id];
@@ -232,11 +242,11 @@ function draw(t) {
       halo.addColorStop(0, rgba(c, .5)); halo.addColorStop(1, rgba(c, 0));
       ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(x, y, r * 4.2 * pulse, 0, 7); ctx.fill();
     }
-    ctx.fillStyle = rgba('#0a2533', Math.min(1, a * 1.4)); ctx.beginPath(); ctx.arc(x, y, r + 5, 0, 7); ctx.fill();
+    ctx.fillStyle = rgba('#0a2533', Math.min(1, a * 1.4)); ctx.beginPath(); ctx.arc(x, y, r * 1.3, 0, 7); ctx.fill();
     ctx.globalAlpha = a;
     if (s.layer === 'quran') { ctx.fillStyle = c; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); }
     else if (s.layer === 'hadith') { ctx.fillStyle = c; ctx.save(); ctx.translate(x, y); ctx.rotate(Math.PI / 4); ctx.fillRect(-r * .82, -r * .82, r * 1.64, r * 1.64); ctx.restore(); }
-    else { ctx.strokeStyle = c; ctx.lineWidth = 5; ctx.beginPath(); ctx.arc(x, y, r - 2, 0, 7); ctx.stroke(); }
+    else { ctx.strokeStyle = c; ctx.lineWidth = r * .36; ctx.beginPath(); ctx.arc(x, y, r * .84, 0, 7); ctx.stroke(); }
     const la = focus && (near.has(id)) ? Math.max(show, px > 4 ? .9 : 0) : show;
     if (la > 0) {
       ctx.font = LABEL; ctx.textAlign = 'center'; ctx.globalAlpha = a * la;
@@ -272,11 +282,11 @@ function caption(t) {
   box.classList.remove('in'); void box.offsetWidth; box.classList.add('in');
   const set = (k, title, body, rest = '') => { $('w-k').textContent = k; $('w-t').textContent = title; $('w-b').textContent = body; $('w-r').textContent = rest; };
   if (key === 'open') return set('', '', '');
-  if (key === 'end') return set('The whole', 'Two trunks and one hinge', 'What can be known of a Maker, and what can be known of a man and a text, meet at one point. Everything the message says and asks grows from there.', 'Choose any step to see what it rests on, or take it away to see what falls.');
+  if (key === 'end') return set('The whole', 'Two trunks and one hinge', 'What can be known of a Maker, and what can be known of a man and a text, meet at one point. Everything the message says and asks grows from there.', 'Choose any step to see what it rests on, or take it away to see what else loses its support.');
   if (card) return set(`Part ${card.k + 1} of ${parts.length}`, parts[card.k].title, parts[card.k].about);
   const s = steps[order[i]], r = routes(s)[0];
   box.style.setProperty('--c', colorOf[s.id]);
-  set(`${s.id} · ${parts[partOf[s.id]].title}`, s.name, s.statement, r ? 'Rests on: ' + r.needs.map(d => steps[d].name).join(' · ') : 'Rests on nothing before it.');
+  set(`${s.id} · ${parts[partOf[s.id]].title}`, s.name, s.statement[0].toUpperCase() + s.statement.slice(1), r ? 'Rests on: ' + r.needs.map(d => steps[d].name).join(' · ') : 'Rests on nothing before it.');
 }
 
 /* ---- the player ---- */
@@ -320,14 +330,15 @@ function choose(id, quiet) {
   if (!held(s)) body.append(el('p', `Not held in this reading (${readings[reading]}).`, 'note'));
   const go = el('a', 'Read the chapter', 'read'); go.href = `/steps/${id.toLowerCase()}/`; body.append(go);
   if (held(s)) {
-    const away = el('button', down.length ? `Take it away: ${down.length} other step${down.length > 1 ? 's' : ''} fall${down.length > 1 ? '' : 's'}` : 'Take it away: nothing else falls', 'away');
+    const label = down.length ? `Take it away: ${down.length} other${down.length > 1 ? 's lose' : ' loses'} every route` : 'Take it away: every other step still stands';
+    const away = el('button', label, 'away');
     away.disabled = !down.length;
     away.onclick = () => {
-      if (fallen.size) { fallen = new Map(); away.textContent = `Take it away: ${down.length} other steps fall`; return; }
+      if (fallen.size) { fallen = new Map(); away.textContent = label; target = near; return; }
       t = Math.max(t, GROWN); fallClock = 0; fallen = new Map([[id, 0]]);
       order.filter(i => down.includes(i)).forEach((i, k) => fallen.set(i, .5 + k * 1.6 / down.length * 1.0));
       away.textContent = 'Put it back';
-      target = whole; $('live').textContent = `${down.length} steps fall without ${s.name}.`;
+      target = whole; $('live').textContent = `Without this step, ${down.length} others lose every route drawn here.`;
       if (W < 760) box.classList.add('low');
     };
     body.append(away);
@@ -340,7 +351,8 @@ function choose(id, quiet) {
   if (direct.length) { body.append(el('h3', 'What uses it directly')); const c = el('div', '', 'chips'); direct.forEach(d => c.append(link(d))); body.append(c); }
   if (s.note) { body.append(el('h3', 'Note'), el('p', s.note, 'note')); }
   box.classList.remove('low'); box.scrollTop = 0;
-  target = () => frame([id, ...routes(s).flatMap(r => r.needs), ...direct.slice(0, 5)], 190, .95);
+  target = near;
+  function near() { return frame([id, ...routes(s).flatMap(r => r.needs), ...direct.slice(0, 5)], 190, .95); }
   document.body.dataset.detail = 'on'; $('live').textContent = s.name + '. ' + s.statement;
   if (!quiet) history.replaceState(null, '', '#' + id);
 }

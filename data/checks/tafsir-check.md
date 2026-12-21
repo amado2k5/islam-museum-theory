@@ -1,11 +1,11 @@
 # Tafsir check of the model's verse readings (20 December 2026)
 
-Model: `/Users/ahmedabdelaal/islam-museum-theory/data/quran/nodes.yaml` (argument detail in `data/quran-arguments/arguments.yaml`). The repository was not edited.
+Model: `data/quran/nodes.yaml` (argument detail in `data/quran-arguments/arguments.yaml`). The repository was not edited.
 
 ## Sources and their limits
 
-- **Digital text (main source):** `/Volumes/exmicroSD/islam-museum-harvest/raw/hadithunlocked/tafsir/<name>.epub` (razi, tabari, zamakhshari, baydawi, nasafi, ibn-kathir, ibn-ashur, qurtubi, saadi, shanqiti). Cited below by name and section (= sura:aya). No volume or page numbers. Not collated with print.
-- **OCR page numbers** are PDF pages of the scan, not printed pages. Root: `/Volumes/exmicroSD/islam-museum-harvest/books/tafsir/`; each folder has `pages.json`.
+- **Digital text (main source):** `<harvest>/raw/hadithunlocked/tafsir/<name>.epub` (razi, tabari, zamakhshari, baydawi, nasafi, ibn-kathir, ibn-ashur, qurtubi, saadi, shanqiti). Cited below by name and section (= sura:aya). No volume or page numbers. Not collated with print.
+- **OCR page numbers** are PDF pages of the scan, not printed pages. Root: `<harvest>/books/tafsir/`; each folder has `pages.json`.
 - **Razi: the OCR on disk holds none of these verses** (only a juz 3 from 2:35 and volumes from 53:30 on). Every Razi statement here is from `razi.epub`.
 - Not every commentator was read for every verse. School labels are my own, not the books'. No Maturidi's own tafsir was on hand; Nasafi stands for that school.
 

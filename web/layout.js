@@ -32,16 +32,25 @@ T.Q40 = [0, -1520];
 
 export const TREE = T;
 
+// Rings: the first step in the middle, each level a ring. A step stands near the middle direction of what it rests on.
 export function rings(steps, order) {
-  const by = {}, out = {};
+  const by = {}, out = {}, angle = {};
   for (const id of order) (by[steps[id].levels.argument] ??= []).push(id);
   const last = Math.max(...Object.keys(by).map(Number));
-  for (const [l, ids] of Object.entries(by)) {
-    const level = +l, r = level * 235 + (level === last ? 90 : 0);
+  for (let level = 0; level <= last; level++) {
+    const ids = by[level] ?? [], want = {};
     ids.forEach((id, i) => {
-      const a = -Math.PI / 2 - Math.PI + (i + 0.5 + level * 0.13) / ids.length * Math.PI * 2;
-      const rr = r + (level >= 7 ? (i % 2) * 130 - 65 : 0);
-      out[id] = level ? [Math.cos(a) * rr * 1.12, Math.sin(a) * rr] : [0, 0];
+      const needs = (steps[id].routes.find(r => r.needs.every(d => d in angle)) ?? { needs: [] }).needs.filter(d => d !== 'Q02');
+      const x = needs.reduce((s, d) => s + Math.cos(angle[d]), 0), y = needs.reduce((s, d) => s + Math.sin(angle[d]), 0);
+      want[id] = needs.length ? Math.atan2(y, x) : Math.PI * (.5 + 2 * (i + .5) / ids.length);
+    });
+    const near = a => ((a % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI);
+    ids.sort((a, b) => near(want[a]) - near(want[b]) || order.indexOf(a) - order.indexOf(b));
+    // even spacing, turned so that the ring as a whole sits as close as it can to what each step wants
+    const gap = 2 * Math.PI / ids.length, turn = Math.atan2(ids.reduce((s, id, i) => s + Math.sin(want[id] - i * gap), 0), ids.reduce((s, id, i) => s + Math.cos(want[id] - i * gap), 0));
+    ids.forEach((id, i) => {
+      const a = angle[id] = turn + i * gap, r = level * 235 + (level === last ? 90 : 0) + (level === last - 1 && ids.length > 14 ? (i % 2) * 130 - 65 : 0);
+      out[id] = level ? [Math.cos(a) * r * 1.12, Math.sin(a) * r] : [0, 0];
     });
   }
   return out;

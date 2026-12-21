@@ -1,0 +1,73 @@
+name: Deploy to theory.islam.museum
+
+# Production, started by hand by the founder only: no push, schedule, agent or other workflow starts it.
+# It builds and checks main, publishes the files, makes sure the live site answers, and then tells IndexNow
+# (Bing, Yandex, Seznam, Naver and others) which pages are new or changed.
+#
+# Needs two repository secrets: CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
+on:
+  workflow_dispatch:
+    inputs:
+      announce:
+        description: "Which pages to announce to search engines after the deploy"
+        type: choice
+        options: [changed, all, none]
+        default: changed
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  build:
+    uses: ./.github/workflows/build.yml
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: production
+      url: https://theory.islam.museum
+    steps:
+      - name: Only main is deployed
+        if: github.ref != 'refs/heads/main'
+        run: echo "::error::Start this workflow from main." && exit 1
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: site, path: dist }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Remember the sitemap that is live now
+        run: curl -fsS --max-time 20 https://theory.islam.museum/sitemap.xml -o before.xml || echo "nothing was live before"
+      - name: Publish
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ] || { echo "::error::Set the secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID first."; exit 1; }
+          npx --yes wrangler@4 deploy
+      - name: Ask the live site
+        run: python3 scripts/check_live.py https://theory.islam.museum dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sitemaps
+          path: |
+            before.xml
+            dist/sitemap.xml
+          retention-days: 14
+
+  livenow:
+    name: Tell search engines (IndexNow)
+    needs: deploy
+    if: inputs.announce != 'none'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: sitemaps, path: maps }
+      - run: python3 scripts/livenow.py --now maps/dist/sitemap.xml --before maps/before.xml --announce "${{ inputs.announce }}"

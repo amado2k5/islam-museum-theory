@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check every citation in the written steps against the sources.
 
-    python3 scripts/check_text.py --museum ../islam-museum --hadith /Volumes/exmicroSD/hadithapi
+    python3 scripts/check_text.py --museum ../islam-museum --hadith <folder of hadith data>
 
 Checks that each step has its chapter with the expected parts, that every verse and hadith number exists, that every
 step id is known, and that no scripture or honorific is typed. It cannot check that a source is read rightly.
