@@ -1047,7 +1047,8 @@
   - by: one whom God sends is kept from corrupting what he is sent with
     needs:
     - Q24
-    partial: it takes for granted that God, who sent him, would not let the message be spoiled (Q09, Q14)
+    - Q09
+    partial: it takes for granted that God, who sent him, would not let the message be spoiled (Q14)
 - id: Q49
   name: Wrong is wrong for any agent
   kind: premise
@@ -1114,3 +1115,34 @@
   - by: seen in how things vary and change
     needs:
     - Q03
+- id: Q53
+  name: A later ruling can replace an earlier one
+  kind: report
+  warrant: revelation
+  verses:
+  - '2:106'
+  - '16:101'
+  - '8:66'
+  statement: God, who gave the rules, may end an earlier ruling and put a later one in its place, and the text says
+    that He has done so; this concerns rulings, not reports of fact or belief.
+  note: Nearly all scholars hold that this happened within the Qur'an itself. Abu Muslim al-Isfahani denied it, as al-Razi
+    reports. How many cases there are, and whether hadith can replace a ruling of the Qur'an, is disputed.
+    Reason shows only that it can happen and implies no ignorance in God (Q12, Q39, Q50), so that is not drawn as a route.
+  routes:
+  - by: stated in the text, which also marks some duties as lightened
+    needs:
+    - Q43
+  - by: shown in the messenger's practice, where he allows what he had forbidden
+    layer: hadith
+    needs:
+    - H01
+    - H15
+    partial: it shows replacement within his practice, with the strength of the reports
+  helped_by:
+  - Q27
+  - Q50
+  sources:
+  - Al-Shafi'i, al-Risala, paragraphs 312-333, 359-361
+  - Al-Ghazali, al-Mustasfa, 1/86-103
+  - Al-Razi, al-Mahsul, vol. 3; al-Razi on 2:106, 8:66, 16:101
+  - Al-Suyuti, al-Itqan, type 47

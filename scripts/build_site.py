@@ -172,7 +172,7 @@ short = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</"
 index = "".join(f'<section><h3>{h.escape(p["title"])}</h3><p>{h.escape(p["about"])}</p><ol>' + "".join(
     f'<li><a data-step="{s}" href="/steps/{s.lower()}/">{h.escape(nodes[s]["name"])}</a></li>' for s in p["steps"]) + "</ol></section>" for p in parts)
 stage = (WEB / "stage.html").read_text()
-stage = stage.replace("@@HEAD@@", head(TITLE, "Watch Islam unfold as 79 connected steps, from the roots outward. Stop anywhere, zoom in, and see what each belief rests on and what rests on it.",
+stage = stage.replace("@@HEAD@@", head(TITLE, "Watch Islam unfold as 81 connected steps, from the roots outward. Stop anywhere, zoom in, and see what each belief rests on and what rests on it.",
                                        "/", "stage.css", "website", f'<link rel="modulepreload" href="/a/{assets["layout.js"]}">\n' + ld({"@context": "https://schema.org", **PROJECT, "hasPart": [
                                            {"@type": "Article", "name": nodes[s]["name"], "url": f"{HOST}/steps/{s.lower()}/"} for s in order]})))
 stage = stage.replace("@@MARK@@", MARK).replace("@@INDEX@@", index).replace("@@DATA@@", short).replace("@@APP@@", "/a/" + assets["app.js"]).replace("@@REPO@@", REPO)
@@ -204,7 +204,7 @@ for k, s in enumerate(order):
 listing = "".join(f'<section id="part{k}"><h2>{k}. {h.escape(p["title"])}</h2><p>{h.escape(p["about"])}</p><dl>' + "".join(
     f'<dt><a href="/steps/{s.lower()}/">{h.escape(nodes[s]["name"])}</a></dt><dd>{h.escape(nodes[s]["statement"])}</dd>' for s in p["steps"]) + "</dl></section>"
     for k, p in enumerate(parts, 1))
-page("/steps/", "All 79 steps" if len(order) == 79 else "All steps", "Every step of the theory in reading order, each with its claim in one sentence.",
+page("/steps/", f"All {len(order)} steps", "Every step of the theory in reading order, each with its claim in one sentence.",
      f"<h1>All {len(order)} steps</h1><p>In reading order. Each has a chapter: what it means, what it rests on, its evidence in the Qur'an and hadith, how scholars argued it, where Muslims differ, and the strongest objections.</p>{listing}",
      [ROOT / "data"])
 

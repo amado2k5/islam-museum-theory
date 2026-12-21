@@ -1,0 +1,200 @@
+# The long film: the whole theory from the first step to the last. One entry for each part and each step, in the order of data/parts.yaml.
+open: |
+  This is the Theory of Islam. It sets the religion out as eighty-one connected ideas. We will go through all of them, one at a time, from the ideas that rest on nothing, to the one that rests on almost everything.
+  When we say that one idea rests on another, we mean in the order of coming to know. What would you have to know first, before you could know this?
+  This is a description, not a sermon. It does not say whether Islam is true. It says what the parts are, and what each one stands on. It was made by AI models, from the Qur'an, the hadith and the books of the scholars, and no scholar has reviewed it.
+  Let us begin at the ground.
+parts:
+  - Part one. The ground. Before anyone can weigh a claim about God or a messenger, some things have to be in place already. Almost all of these thirteen ideas could be weighed by anyone, of any faith or of none.
+  - Part two. The first trunk, the Maker. Here the argument sets out from the world, and asks what it depends on.
+  - Part three. What follows from the Maker. If there is such a Maker, what may we expect? Wisdom, justice, a duty of thanks, a reckoning, and some kind of guidance.
+  - Part four. The second trunk, the text. Now we leave all that aside and start again from a different place. A man, a book, and a claim.
+  - Part five. The hinge. This is the narrowest place on the map, where the two trunks meet.
+  - Part six. What the message says. Once what he delivered is accepted as true, many things can be known in a new way, because they are reported.
+  - Part seven. What the message asks. Belief turns into practice.
+  - Part eight. The messenger's example. How do reports about him reach us, what do they add, and how does the law meet cases that no text names?
+  - Part nine. The heart and the life. How the religion is built, its inner side, and conduct from day to day.
+  - Part ten. The aim. One step remains.
+steps:
+  Q02: |
+    People can perceive and understand. We hear, we see, and we make sense of what we find. Every other idea on this map needs this one. So does every idea about anything, and by itself it tells us nothing about Islam.
+  Q01: |
+    Claims need a warrant. If something is asserted and nothing supports it, nobody has been given a reason to accept it. The Qur'an often says to its opponents: bring your proof. And it does not accept that our fathers believed it as an answer.
+  O01: |
+    Three channels of knowledge. The theologians asked how anything comes to be known, and named three ways. Sound senses, true report, and reason. Later steps will lean on each of them.
+  O03: |
+    Forms of valid inference. Al-Ghazali looked at how the Qur'an argues, and found five patterns of sound reasoning in its verses. He called them balances, because they weigh a claim.
+  Q03: |
+    An ordered, providing world is there. Rain falls, seeds grow, night follows day, and living things find food. The Qur'an points to this again and again. So far it is only something that anyone can see.
+  Q52: |
+    The world could have been otherwise. Nothing in it seems to have to be the way it is. Things change, they vary, they come and go. The world itself might not have been here.
+  Q04: |
+    Nothing arises from nothing, or makes itself. The Qur'an puts it as a question. Were they created by nothing? Or did they create themselves?
+  Q45: |
+    Dependence comes to an end. A thing depends on another, and that on another. Can the line go back for ever? This step says no. It has to end in something that depends on nothing. Some philosophers dispute it, and it carries a great deal.
+  Q05: |
+    People know good from harm. Before anyone gives a command, we recognise fairness, gratitude and injustice. How far this knowledge reaches is one of the oldest disputes among Muslim theologians.
+  Q49: |
+    Wrong is wrong for any agent. If something is truly wrong, would it be wrong even for God? The Mu'tazili school said yes, and so in his own way did al-Maturidi. The Ash'ari and Athari schools do not accept it. This is where the schools first part.
+  Q51: |
+    People find that they choose. You know the difference between a hand that trembles and a hand that you raise. We feel it from within, whatever theory we hold about it.
+  Q07: |
+    Good and wrong are not fully repaid in this life. Some who do harm prosper, and some who were wronged die with no answer. Whatever repayment there is here, it is plainly not complete.
+  Q06: |
+    People turn to one Lord in danger. The Qur'an describes travellers in a storm at sea, who forget every other god and call on One. It reads this as something born in us, which trouble uncovers.
+
+  O10: |
+    An endless past is impossible. If the past had no beginning, an endless number of days would have had to finish before today could come. The theologians argued that this cannot happen. Not everyone was convinced.
+  O09: |
+    The proof from origination. The world is never without things that begin. If the past is not endless, the world too began. And what begins has a cause. This was the favourite proof of the theologians.
+  O04: |
+    The proof from possibility. Everything that could have been otherwise needs a reason for being as it is. Take all such things together. They still need a reason, and it cannot be one more thing of the same kind.
+  Q10: |
+    There is a Maker. This is the first great joint of the map. There are several ways to it: from an ordered world, from its beginning, from its being only possible, and from the heart's own turning. If one way fails, others may still stand.
+  Q13: |
+    The Maker has the knowledge and power to make this world. Whoever made it had the power that it took, and knew what was being made.
+  Q42: |
+    God needs nothing. The Maker was not made, and so does not depend on anything else. Everything else depends on Him. It is a quiet step, and a surprising number of others rest on it.
+  Q50: |
+    The Maker knows all things and can do all things. Enough power for this world is one thing. Power without limit is more. The argument is that a limit has to be set by someone, and here there is no one to set it.
+  Q46: |
+    God has no defect. To be defective is to lack something. One who needs nothing lacks nothing.
+  Q39: |
+    The Maker has will, and can address people. The world could have been otherwise, so this one was chosen. And a Maker who chooses, and has the power, could make that will known to a human being. Remember this step. It will be needed at the hinge.
+  Q11: |
+    The Maker is one. The Qur'an argues that if there were other gods beside Him, heaven and earth would have gone to ruin. It is the centre of the whole religion. And yet, in the order of knowing, some theologians held that it can also be learned later, from the message itself.
+  Q12: |
+    Nothing else is divine. The idols make nothing, hear nothing, and cannot help themselves. So the Qur'an asks why anyone would worship them. God has no partner, and no child.
+  Q34: |
+    God is unlike anything made. The maker of all things is not one of those things. How to understand the words that scripture uses of God, such as His hand or His throne, has divided the schools ever since.
+
+  Q14: |
+    The Maker is wise, and nothing is aimless. Only someone in need, or someone ignorant, acts pointlessly. Creation, the Qur'an says, was not made in play.
+  Q15: |
+    The Maker is just and merciful. One who knows what is wrong, and needs nothing, has no cause to do it. That is one school's way of putting it. Others start from God's wisdom, or from His owning all things.
+  Q16: |
+    Worship and thanks are owed to the Maker alone. We thank those who are good to us. Then what is owed to the one who gave us life, and everything we live by?
+  Q17: |
+    Each person is responsible for what they choose. No one carries another's burden. And no one can put the blame on fate, on their fathers, or on their leaders.
+  Q19: |
+    Raising the dead is possible. The Qur'an does not begin by saying that it will happen. It answers those who say that it cannot. Look at dead land after rain. Whoever began life can begin it again.
+  Q20: |
+    A reckoning is required. Accounts are not settled in this life. If the Maker is just, and people answer for what they do, there has to be a time when they are settled.
+  Q18: |
+    No one is judged unwarned. It would be unjust to condemn people who had no way to know. So before a judgment, some way to know is to be expected.
+  Q22: |
+    God guides through human messengers. A warning has to be heard and understood, and an example has to be followed. A human being can bring both. The first trunk has now gone as far as it can. It can expect a messenger. It cannot name one.
+
+  Q08: |
+    He recited this text, claimed that it was from God, and challenged others to match it. Muhammad is a man known to history. This step says only what he recited, what he said about it, and what he asked of those who denied it. Most historians accept the main lines.
+  Q36: |
+    What his people knew of him. He had lived among them for some forty years before he recited any of it. They knew of no scripture that he had read or written. And he asked them for no payment.
+  O02: |
+    A report passed on by too many to have colluded is knowledge. You have perhaps never been to Mecca, but you know that it is there. When very many people, who could not have agreed on a lie, report the same thing, we are right to accept it.
+  O08: |
+    The text we have is the text he recited. It was learned by heart and passed on by whole communities, and very early manuscripts survive. There are recognised variant readings. In substance, it is the same book.
+  Q33: |
+    The text can be understood. It came in the language of its first hearers. Some of it is hard, and it says so itself. But its main sense can be known, and so it can be judged.
+  Q23: |
+    Muhammad did not compose it. This rests on what was known of him, and on the text itself. The evidence tells more strongly against a lie than against an honest mistake.
+  Q47: |
+    The challenge was known, and went unanswered. His opponents had every reason to answer. Muslim sources themselves record some attempts. But we know of none that was widely accepted as its equal. A historian will say, rightly, that this is hard to prove.
+  Q37: |
+    No human being could have composed it. If those most able and most eager to match it could not, the argument runs, then it is beyond human power. Critics answer that no one has agreed on how such a thing would be measured.
+  Q38: |
+    No other hidden agent produced it. Even if no human made it, could something else unseen have done so? The Qur'an's own answer is that its message works against the devils. This is the weakest step on the map. And every way to the hinge that we have drawn passes through it.
+
+  Q09: |
+    The Maker does not deceive. This is easy to miss. A message could come from God and still not be true, unless God does not deceive. Every school agrees that He does not, and they give quite different reasons. Very much hangs on this one question.
+  Q44: |
+    A confirming sign shows that a claimant was sent. Suppose that a man stands before a king and a crowd. He says to the crowd, I am this king's messenger to you. And to the king, if I speak the truth, stand up. The king stands. He has said nothing, but he has answered. This is how the theologians explained a sign.
+  Q24: |
+    He was sent, and the text is from God. Here the two trunks meet. There is a Maker who can address people. There is a text that comes from no created source, and it appears with a man's claim that he was sent. So the Maker has confirmed him. Some call this certain. Others would call it the best explanation, and how strong it is depends on what you already accept.
+  Q48: |
+    He passed the message on as he received it. He added nothing, hid nothing, and confused nothing. It is argued from his known honesty, and from the care of the one who sent him.
+  Q43: |
+    What he delivered is true. He was sent, by one who does not deceive, and he passed on what he was given. From here on, a thing can be known because the message says so. Everything still to come passes through this point.
+
+  Q25: |
+    One religion through all the prophets. The message says that it is not new. Noah, Abraham, Moses and Jesus were sent with the same call, to submit to the one God.
+  Q35: |
+    God and people are bound by a covenant. God has promised, and people have acknowledged Him as their Lord. One modern scholar found this to be the root of all the Qur'an's arguments.
+  Q26: |
+    Belief in the unseen. Angels, scriptures, messengers and the Last Day. No one could reach these by looking at the world. They are believed because they are reported.
+  Q41: |
+    Everything is known and measured beforehand. God knows all things before they happen. How that can fit with human choice is among the most debated questions in Islamic thought.
+  Q21: |
+    There is a Last Day. Reason had said that it was possible, and that justice called for it. Now the message says that it will come, and that even an atom's weight of good or harm will be seen.
+  Q30: |
+    Life is a test. Wealth is no proof of God's favour, and hardship is no proof of His anger. Both are ways in which people are tried.
+  Q31: |
+    History shows the pattern. The Qur'an sends its hearers to look at the ruins that they pass on their journeys. The ruins can be seen. What brought those peoples down is known only from the report.
+  Q32: |
+    Forgiveness stays open. Whoever turns back is received. The Qur'an forbids despair of God's mercy.
+
+  Q27: |
+    Commands are wise, and serve people. The rules often come with reasons. Fasting, so that you may be mindful. Fair retaliation, because it protects life. And no one is asked for more than they can bear.
+  Q53: |
+    A later ruling can replace an earlier one. The Qur'an says that a ruling may give way to another. The first Muslims prayed towards Jerusalem, and were then told to turn to Mecca. How many such changes there were is much disputed.
+  Q28: |
+    Acts of worship. Prayer, giving, fasting and pilgrimage. Reason could say that worship is owed. It could not say how. The form is learned from the message.
+  Q29: |
+    Justice and care among people. Honest dealing, care for the poor and the orphan, duties within the family, restraint even in conflict. This takes up a large part of what the message asks.
+
+  H15: |
+    How a report is accepted. A report about the Prophet is a claim, and claims need a warrant. So scholars asked of each one, who told you, and who told them? From that question grew a whole science.
+  H01: |
+    The messenger's practice binds, and shows how. The Qur'an says to pray. It does not say how many times to bow. People learned that by watching him, and then from one another.
+  H04: |
+    Rules for handling doubt. Keep to what is certain, and leave what is doubtful. In a dispute, the one who makes the claim brings the proof. The very first steps on the map return here as rules for living.
+  H05: |
+    No new rite beyond the revealed one. If the form of worship is known only from revelation, then no one can add to it on their own authority. Scholars differ on where that line falls.
+  H06: |
+    Limits of obligation. A mistake, forgetting, or being forced is not counted against a person. There is a minimum that is enough. And where the law is silent, there is room.
+  H14: |
+    The mission, and what it leaves. He is the last of the prophets. What did he leave the community to hold to? Sunni and Shia Muslims have read the reports about this in different ways.
+  H17: |
+    Knowledge is sought and passed on. Learning is a duty that the community shares, and hiding knowledge is blamed. If this step were to fail, everything that rests on reports would fail in time.
+  H18: |
+    Community and authority, with limits. Hold together, and obey those in charge, but only in what is right. Who should hold that authority is the central difference between Sunni and Shia Islam.
+  O06: |
+    The community's agreement settles a ruling. If all its scholars agree on a matter, most Sunni jurists take the matter as settled. They argued long over how such an agreement could be known, and what gives it its force.
+  O11: |
+    A ruling extends to a like case. The texts are limited, and events are not. So jurists asked why a rule was given, and carried it to new cases that share the reason. Some schools refused this altogether.
+  O05: |
+    Five necessities that the law protects. Religion, life, reason, family line, and property. No single verse lists them. Scholars drew them out by looking at all the rules together, and asking what they guard.
+
+  H03: |
+    Three levels, and five supports. A visitor asks the Prophet about practice, about faith, and about excellence, which is to worship God as though you see Him. Practice stands on five things: the testimony of faith, prayer, giving, fasting and pilgrimage.
+  H02: |
+    The inner state governs the deed. Actions are weighed by their intentions. The same act can be worship, or a show put on for other people.
+  H09: |
+    The inner witness. People are born with a sound disposition. Wrong is what leaves the heart uneasy, and what you would not want others to see. The turning of the heart, from the very beginning of the map, is heard again here.
+  H16: |
+    Love of God and the Messenger. The reports say that faith is not complete until these are loved above all else. So the map holds more than belief and duty.
+  H10: |
+    The social rules in detail. Want for others what you want for yourself. Do no harm. Lives and property are protected. And when wrong is done, each person does what they can to put it right.
+  H11: |
+    Worship in detail, and what it does. One report compares the five prayers to a river at your door, in which you wash five times a day. And worship asks for an honest living.
+  H12: |
+    More about God. The reports add to what reason could reach. God is beautiful, and loves beauty. He has forbidden Himself to do injustice.
+  H08: |
+    Decree is written, and effort is still required. They asked him, if all is written, why act at all? He told them to act, for each is made ready for what they were created for.
+  H07: |
+    Mercy outweighs the count. A good deed is multiplied, and a wrong one is counted once. No one enters paradise by their deeds alone.
+  H13: |
+    More about the unseen, and the end. Intercession, seeing God, and the signs before the Hour. The schools read these reports in different ways.
+
+  Q40: |
+    The aim. Believe. Worship God alone. Do right by one another. Turn back when you go wrong. And arrive, in the Qur'an's own image, as a soul at peace, returning to its Lord. This is where the chain ends. It gathers up belief, worship, justice and forgiveness, and through them almost everything we have passed.
+close:
+  - |
+    Now look at the whole. Two trunks and one hinge. What can be known of a Maker, and what can be known of a man and a text, meet at one point, and everything the message says and asks grows from there.
+  - |
+    Take away the Maker, and {Q10} of the other steps lose every route drawn here. Take away the fact that he recited this text and made this claim, and {Q08} do. Neither trunk can be derived from the other.
+  - |
+    And the map shows where it is weakest. That dependence comes to an end. That the challenge was never met. That no other hidden agent was at work. Anyone who wants to question Islam, or to defend it, can now see where the weight falls.
+  - |
+    This is not a proof. It is not how most people come to believe. And it is surely not free of mistakes. Every step, every line and every source is open. If you find an error, tell us.
+  - |
+    The Theory of Islam is a project of islam.museum. Explore it for yourself at theory dot islam dot museum. Thank you for watching.

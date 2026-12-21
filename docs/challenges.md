@@ -13,7 +13,7 @@ representation and testing. It is not a new theology.
 
 ## If one step is taken away, does the religion collapse?
 
-**No, and the map says so.** 42 of the 79 steps have more than one route. Take away the best-known proof of the theologians, that the world
+**No, and the map says so.** 45 of the 81 steps have more than one route. Take away the best-known proof of the theologians, that the world
 began ([O09](steps/O09.md)), and nothing else is lost in any of the six readings, because the Maker is reached in other ways. In each reading, about half of the
 steps can be removed without losing any other.
 
@@ -27,9 +27,9 @@ by a route we have missed.
 
 | Step | Where it matters |
 |---|---|
-| Wrong is wrong for any agent, God included ([Q49](steps/Q49.md)) | 34 other steps rest on it in the Mu'tazili reading. In the Ash'ari and Athari readings it is denied, and nothing rests on it. |
-| Dependence comes to an end ([Q45](steps/Q45.md)) | 50 steps rest on it in the Mu'tazili reading. In the Athari reading the inborn disposition gives a way that does not use it. |
-| God needs nothing ([Q42](steps/Q42.md)) | It carries 43 steps for the Mu'tazili and Athari readings, and few for an Ash'ari who accepts the proof from possibility. |
+| Wrong is wrong for any agent, God included ([Q49](steps/Q49.md)) | 36 other steps rest on it in the Mu'tazili reading. In the Ash'ari and Athari readings it is denied, and nothing rests on it. |
+| Dependence comes to an end ([Q45](steps/Q45.md)) | 52 steps rest on it in the Mu'tazili reading. In the Athari reading the inborn disposition gives a way that does not use it. |
+| God needs nothing ([Q42](steps/Q42.md)) | It carries 45 steps for the Mu'tazili and Athari readings, and few for an Ash'ari who accepts the proof from possibility. |
 
 The arrow that would start the longest argument between an Ash'ari, an Athari and a Twelver Shia is probably the one from *wrong is wrong for
 any agent* to *God does not deceive*. The Twelver theologians read here affirm it, and Ash'aris and Ibn Taymiyya refuse it. The map draws a fork.
@@ -67,7 +67,7 @@ other hidden agent was at work, that the Maker does not deceive. *We do not clai
 
 ## What can fairly be claimed
 
-> Muslim scholars have argued about what rests on what for more than a thousand years. This map gathers those arguments in one place: 79
+> Muslim scholars have argued about what rests on what for more than a thousand years. This map gathers those arguments in one place: 81
 > connected ideas, from the first things anyone must grant to the aims of worship and conduct, with the routes that different schools take
 > to each. Take a step away and it shows which others lose every route drawn here. It does not prove Islam true or false, and it does not tell you why people
 > believe. It was made by AI models from the sources, and no scholar has reviewed it.
@@ -82,3 +82,22 @@ Three points were not accepted. It doubted that Ibn al-Hanbali's book follows th
 do. It could not confirm the pages given for Gwynne, al-Ghazali and al-Iji. All three were read at those pages (al-Ghazali's in the digital text
 at Shamela, no. 9217). And it held that two lines which meet hide a circle. What each takes from the other is drawn, and no
 step is used to prove what it rests on. But a program sees only the arrows that are drawn, as the chapter says.
+
+## A third attack: every link
+
+Then Gemini was given the whole structure, every step with every route, and asked for the fifteen worst faults in the links. Four of its points
+changed the map:
+
+- **Abrogation had no step.** That a later ruling can replace an earlier one is stated in the text and shapes the law. It now has one
+  ([Q53](steps/Q53.md)).
+- **Consensus and analogy shared a step**, though they rest on different things. They are now two ([O06](steps/O06.md), [O11](steps/O11.md)), and
+  analogy has three routes, one of them resting on consensus.
+- **A premise was named but not drawn.** That a man sent by God is kept from spoiling the message takes for granted that God does not deceive.
+  The arrow is now there ([Q48](steps/Q48.md)).
+- **The inborn turning to God appears twice**, early as an observation ([Q06](steps/Q06.md)) and late as a teaching ([H09](steps/H09.md)). The
+  first is now shown as support for the second.
+
+The others were checked and not accepted. Its two circles are not there. One joins a route that belongs to the Maturidi and Athari readings to a
+route that belongs to three others, and no reading holds both. The other counts steps that can *also* be learned from the message as if the
+message needed them. Several more asked for a premise that the route already reaches through another step. It also asked for a step on the imamate.
+That gap is real, and is described above.

@@ -3,7 +3,7 @@
 About two billion people follow Islam. If you know nothing about it, it can look like a long list of separate beliefs and rules. This site asks a
 simple question instead: **what rests on what?**
 
-It sets Islam out as 79 connected steps. It starts with things almost anyone can grant, such as that people can perceive and understand, and goes on until it
+It sets Islam out as 81 connected steps. It starts with things almost anyone can grant, such as that people can perceive and understand, and goes on until it
 reaches prayer, justice, mercy and the last day. Each step shows what it needs, how scholars argued it, where Muslims disagree, and the
 strongest objections.
 

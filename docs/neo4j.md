@@ -18,5 +18,5 @@ Sample questions: `db/queries.cypher`.
 
 ## What is in it (20 December 2026)
 
-79 steps in 10 parts, 135 routes, 439 arguments, and the verses and hadith they cite. A step `HAS_ROUTE` to each of its routes, and a
+81 steps in 10 parts, 141 routes, 443 arguments, and the verses and hadith they cite. A step `HAS_ROUTE` to each of its routes, and a
 route `NEEDS` steps. Each route lists the readings in which it is open.

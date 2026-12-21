@@ -19,10 +19,10 @@
   steps: [Q25, Q35, Q26, Q41, Q21, Q30, Q31, Q32]
 - title: What the message asks
   about: Commands, worship and conduct.
-  steps: [Q27, Q28, Q29]
+  steps: [Q27, Q53, Q28, Q29]
 - title: The messenger's example
   about: How reports are accepted, what his practice adds, how the law is carried to new cases, and what it protects.
-  steps: [H15, H01, H04, H05, H06, H14, H17, H18, O06, O05]
+  steps: [H15, H01, H04, H05, H06, H14, H17, H18, O06, O11, O05]
 - title: The heart and the life
   about: The architecture of the religion, its inner side, and conduct in detail.
   steps: [H03, H02, H09, H16, H10, H11, H12, H08, H07, H13]

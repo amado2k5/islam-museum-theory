@@ -507,7 +507,7 @@
   root: revelation
   note: Found in Ibn al-Hanbali, Istikhraj al-jidal, p. 97.
 - id: QR36
-  node: O06
+  node: O11
   name: The analogy of Iblis
   claim: 'I am of fire and he of clay, so I should not bow: a comparison set against a plain command.'
   premises:
@@ -565,3 +565,57 @@
   - '2:12'
   root: moral_order
   note: Found in Ibn al-Hanbali, Istikhraj al-jidal, p. 113; al-Alma'i, Manahij al-jadal, pp. 420-422.
+- id: QR41
+  node: Q53
+  name: Not his to change
+  claim: A change in what is recited cannot come from Muhammad's own wish or on demand.
+  premises:
+  - 'stated: they ask for a different recitation, or for this one to be changed'
+  - 'stated: it is not for him to change it of his own accord'
+  - 'stated: he follows only what is revealed to him, and fears punishment if he disobeys'
+  verses:
+  - '10:15'
+  root: revelation
+  note: Al-Shafi'i, al-Risala, uses it to show that the Book is replaced only by God.
+- id: QR42
+  node: Q53
+  name: A burden lightened for weakness
+  claim: What is asked of the steadfast in battle is reduced because they are weak.
+  premises:
+  - 'stated: twenty who are steadfast will overcome two hundred'
+  - 'stated: now God has lightened the burden, and knows that there is weakness among them'
+  - 'stated: a hundred who are steadfast will overcome two hundred'
+  - 'assumed: the first number was a duty, and the second takes its place'
+  verses:
+  - '8:65'
+  - '8:66'
+  root: moral_order
+  note: Abu Muslim al-Isfahani, as al-Razi reports him on 8:66, denied the last premise and held that the first still stands for those able to bear it.
+- id: QR43
+  node: Q53
+  name: As much as is easy
+  claim: The night vigil is made lighter because of what people can bear.
+  premises:
+  - 'stated: God knows that they cannot keep count of it, and has turned to them in mercy'
+  - 'stated: some will be ill, some travelling in search of His bounty, and some fighting'
+  - 'stated: so recite as much of it as is easy'
+  verses:
+  - '73:2'
+  - '73:3'
+  - '73:4'
+  - '73:20'
+  root: moral_order
+  note: The same form as the relief given in 58:13, on alms before a private talk with the messenger.
+- id: QR44
+  node: Q53
+  name: Laws changed before
+  claim: Food laws were not fixed for all time, so a change in them is nothing new.
+  premises:
+  - 'stated: all food was lawful to the Children of Israel, except what Israel forbade himself, before the Torah was sent down'
+  - 'stated: bring the Torah and read it, if you are truthful'
+  - 'stated: Jesus came to make lawful some of what had been forbidden'
+  verses:
+  - '3:93'
+  - '3:50'
+  root: revelation
+  note: The two verses stand apart in the same sura and are joined here. The appeal is to a book that the opponents accept.

@@ -9,14 +9,14 @@ joints that matter most, and the faults of the construction itself.
 |---|---|
 | Nothing begins without a cause ([Q04](steps/Q04.md)) | What we know of causes concerns things inside the world. The rule may not reach the world as a whole. |
 | A Maker of what began, to the Maker of everything ([Q10](steps/Q10.md), [Q11](steps/Q11.md)) | The proofs give a source for what began. That this source made all else that exists leans quietly on there being only one. |
-| Great power, to all power ([Q13](steps/Q13.md)) | The world shows a finite effect. A principle such as "no limit without a reason" has to be added. |
-| Needs nothing, to has no defect ([Q42](steps/Q42.md)) | The first follows from being uncaused. The second needs a further premise about perfection. |
+| Great power, to all power ([Q50](steps/Q50.md)) | The world shows a finite effect. A principle such as "no limit without a reason" has to be added. |
+| Needs nothing, to has no defect ([Q46](steps/Q46.md)) | The first follows from being uncaused. The second needs a further premise about perfection. |
 | Wise and just ([Q14](steps/Q14.md), [Q15](steps/Q15.md)) | The suffering of the innocent. |
 | Unmatched, to beyond human power ([Q37](steps/Q37.md)) | There is no agreed measure, and most people must take the judgment from experts. |
 | No other hidden agent ([Q38](steps/Q38.md)) | It cannot be checked by observation, and every way to the hinge needs it. |
 | A sign confirms the claimant ([Q44](steps/Q44.md)) | A token works only if people already know what it means (Ibn Rushd). |
 | The Maker does not deceive ([Q09](steps/Q09.md)) | Each route is rejected by some scholar within the tradition. |
-| Delivered as received ([Q43](steps/Q43.md)) | That he passed the message on faithfully is taken for granted, or proved from the message. |
+| Delivered as received ([Q48](steps/Q48.md)) | His known honesty tells against adding and hiding, not against honest confusion. The other argument leans on the one who sent him. |
 | All is measured, and people answer ([Q41](steps/Q41.md), [Q17](steps/Q17.md)) | If all is decreed, how is anyone answerable? |
 | Transmission ([O02](steps/O02.md), [H15](steps/H15.md)) | Mass transmission carries the text and the claim. Most of the detail comes by single reports. |
 

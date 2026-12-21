@@ -2,7 +2,7 @@
 
 # The Theory of Islam
 
-Islam set out as 79 connected steps, from what rests on nothing to what rests on everything before it. A project of
+Islam set out as 81 connected steps, from what rests on nothing to what rests on everything before it. A project of
 [islam.museum](https://islam.museum). The site is [theory.islam.museum](https://theory.islam.museum).
 
 **What it found:** in the order of coming to know, Islam does not hang from one first idea. It stands on two trunks, one about the Maker and one about a man
@@ -14,14 +14,14 @@ religious rulings. Ordering the creed by dependence is an old idea; [what came b
 ## Read
 
 - [The theory as a whole](docs/theory.md): start here
-- [The 79 chapters](docs/steps/), and [every step with its routes](docs/layers.md)
+- [The 81 chapters](docs/steps/), and [every step with its routes](docs/layers.md)
 - [Hard questions](docs/challenges.md) and [where it can be attacked](docs/gaps.md)
 - [Method, and what was and was not checked](docs/method.md), [experiments](docs/experiments.md), [data](docs/data.md),
   [an independent attempt](docs/independent-check.md), [the graph database](docs/neo4j.md)
 
 ## Work on it
 
-`data/` holds the steps, the routes and the 439 arguments behind them, and is the source of truth. `docs/` holds the text, `web/` the site's own files.
+`data/` holds the steps, the routes and the 443 arguments behind them, and is the source of truth. `docs/` holds the text, `web/` the site's own files.
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt

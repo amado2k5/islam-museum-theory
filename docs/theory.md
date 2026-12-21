@@ -29,7 +29,7 @@ gladly owned.
 
 ## How the theory is built
 
-- **A step** is one claim. There are 79, with 439 recorded arguments behind those drawn from the Qur'an and the hadith.
+- **A step** is one claim. There are 81, with 443 recorded arguments behind those drawn from the Qur'an and the hadith.
 - **A route** names the earlier steps that an argument for a step uses together. Many steps have more than one route.
   An argument may also use a premise of its own, or fall short of its conclusion; the chapter says so.
 - **A reading** is a way of ordering the steps. Four gather the routes found in the authors read for one school: Ash'ari,
@@ -103,19 +103,19 @@ words instead of its arguments, is reported to reach a single centre as well: *G
 over every field of its vocabulary (*God and Man in the Koran*, 1964). That too is an order of meaning within the text.
 
 **3. The order of coming to know: two trunks and a hinge.** This is the order drawn here. The table shows how many of the
-other 78 steps are lost if one is rejected. (Two readings hold only 78 steps in all, since they deny one,
+other 80 steps are lost if one is rejected. (Two readings hold only 80 steps in all, since they deny one,
 [Q49](steps/Q49.md).)
 
 | Rejected | From the Qur'an's arguments | Ash'ari | Maturidi | Mu'tazili | Athari | A reader today |
 |---|---|---|---|---|---|---|
-| People can perceive and understand (Q02) | 78 | 77 | 78 | 78 | 77 | 78 |
-| An ordered, providing world is there (Q03) | 53 | 54 | 46 | 53 | 46 | 53 |
-| There is a Maker (Q10) | 49 | 44 | 49 | 49 | 49 | 43 |
-| The Maker has the knowledge and power to make this world (Q13) | 42 | 42 | 42 | 43 | 42 | 41 |
-| Claims need a warrant (Q01) | 11 | 45 | 38 | 11 | 38 | 44 |
-| Muhammad recited this text, claimed it, and challenged (Q08) | 35 | 43 | 36 | 36 | 36 | 35 |
-| No other hidden agent produced the text (Q38) | 30 | 38 | 31 | 31 | 31 | 30 |
-| The Maker does not deceive (Q09) | 30 | 37 | 31 | 31 | 31 | 30 |
+| People can perceive and understand (Q02) | 80 | 79 | 80 | 80 | 79 | 80 |
+| An ordered, providing world is there (Q03) | 55 | 56 | 48 | 55 | 48 | 55 |
+| There is a Maker (Q10) | 51 | 46 | 51 | 51 | 51 | 45 |
+| The Maker has the knowledge and power to make this world (Q13) | 44 | 44 | 44 | 45 | 44 | 43 |
+| Claims need a warrant (Q01) | 11 | 47 | 40 | 11 | 40 | 46 |
+| Muhammad recited this text, claimed it, and challenged (Q08) | 37 | 45 | 38 | 38 | 38 | 37 |
+| No other hidden agent produced the text (Q38) | 32 | 40 | 33 | 33 | 33 | 32 |
+| The Maker does not deceive (Q09) | 32 | 39 | 33 | 33 | 33 | 32 |
 
 Read these figures with care. Every step on the only path to *what he delivered is true* scores about thirty, because that many
 steps come after it. The figures show what is on that path and what is not. They are not degrees of importance, and they would
@@ -211,13 +211,13 @@ premise in the form given, and not that he thinks God does wrong.
 <!-- authors -->
 | Author | Moral knowledge (Q05) | Wrong is wrong for any agent (Q49) | God needs nothing (Q42) | God has no defect (Q46) | Dependence ends (Q45) |
 |---|---|---|---|---|---|
-| al-Ghazali | 1 | denied | 43 | 0 | 51 |
-| al-Sanusi | 1 | denied | 43 | 0 | 51 |
-| al-Razi | 1 | denied | 3 | 38 | 0 |
-| al-Maturidi | 40 | 33 | 43 | 0 | 0 |
-| Ibn al-Humam | 3 | 1 | 43 | 32 | 0 |
-| the *Sharh al-Usul al-Khamsa* | 41 | 34 | 43 | 0 | 50 |
-| Ibn Taymiyya | 1 | denied | 43 | 0 | 0 |
+| al-Ghazali | 1 | denied | 45 | 0 | 53 |
+| al-Sanusi | 1 | denied | 45 | 0 | 53 |
+| al-Razi | 1 | denied | 3 | 40 | 0 |
+| al-Maturidi | 42 | 35 | 45 | 0 | 0 |
+| Ibn al-Humam | 3 | 1 | 45 | 34 | 0 |
+| the *Sharh al-Usul al-Khamsa* | 43 | 36 | 45 | 0 | 52 |
+| Ibn Taymiyya | 1 | denied | 45 | 0 | 0 |
 <!-- /authors -->
 
 So the old dispute about whether reason knows good and evil is not a side question. For some authors most of the structure rests on

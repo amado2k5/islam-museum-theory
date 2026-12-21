@@ -30,6 +30,7 @@ svg{display:block}
 #opening h1{font:italic 400 clamp(2.6rem,7.5vw,5.6rem)/1 var(--serif);letter-spacing:-.02em}
 #opening h1 b{font-style:normal;font-weight:600}
 #opening p{font:400 clamp(1.05rem,2vw,1.4rem)/1.4 var(--serif);color:var(--dim)}
+#shade{display:none}
 #words{--c:var(--gold);position:fixed;left:max(1.2rem,env(safe-area-inset-left));bottom:148px;width:min(33rem,calc(100vw - 2.4rem));pointer-events:none;text-shadow:0 0 14px var(--deep),0 0 5px var(--deep),0 1px 2px var(--deep)}
 #words.in{animation:rise .7s both}
 @keyframes rise{from{opacity:0;transform:translateY(10px)}}
@@ -85,7 +86,7 @@ select option{color:#111;background:#fff}
 #index h3{font:600 1.25rem/1.25 var(--serif)}#index section>p{color:var(--dim);font-size:.9rem;margin:.2rem 0 .5rem}
 #index ol{list-style:none;margin:0;padding:0}#index li a{display:block;padding:.36rem 0;text-decoration:none;border-top:1px solid var(--line)}#index li a:hover{color:var(--gold)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-[data-film] #bar,[data-film] #top,[data-film] #follow,[data-film] #words,[data-film] #opening{display:none}
+[data-film] #bar,[data-film] #top,[data-film] #follow,[data-film] #opening{display:none}[data-film]:not([data-words]) #words{display:none}
 @media (max-width:760px){
  #top nav a{display:none}#top nav a[href="/about/"],#top nav .home{display:inline-flex}#top .brand span,#top nav .long{display:none}#top nav a,#top nav button{padding:0 .5rem}#top{gap:.4rem}
  .pick span,.key,#left,#wide{display:none}.gap{flex:1}
@@ -96,7 +97,7 @@ select option{color:#111;background:#fff}
 }
 @media (max-height:520px){#words{bottom:112px;width:min(26rem,60vw)}.small{display:none}#w-r{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
-@media (min-width:981px){#words{width:min(33rem,calc(40vw - 1.6rem));bottom:max(148px,24vh)}}
+@media (min-width:981px){#shade{display:block;position:fixed;inset:0 auto 0 0;width:min(44rem,46vw);pointer-events:none;background:linear-gradient(90deg,#0a2836 0 66%,rgba(10,40,54,0));opacity:.96;transition:opacity .8s,visibility .8s}#shade[hidden]{opacity:0;visibility:hidden}[data-film] #shade{display:none}#words{width:min(33rem,calc(40vw - 1.6rem));bottom:max(148px,24vh)}}
 @media (min-width:761px){[data-detail] #bar{right:min(27rem,100vw)}[data-detail] #top .home,[data-detail] #top nav a{visibility:hidden}}
 @media (min-width:761px) and (max-width:1250px){[data-detail] .key,[data-detail] .pick span{display:none}}
 @media (max-width:1050px){#top nav .long{display:none}}

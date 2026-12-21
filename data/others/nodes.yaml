@@ -66,23 +66,55 @@
     - H15
   note: al-Shatibi reaches these by induction, and then uses them as roots from which the law is read.
 - id: O06
-  name: Extending rules to new cases
-  kind: practice
+  name: The community's agreement settles a ruling
+  kind: conclusion
   warrant: revelation
-  statement: Consensus and analogy carry the revealed rules to cases the texts do not name.
-  note: 'Two tools that rest on different things: consensus on the text and the reports, analogy on those with a
-    rule of inference. For al-Shatibi analogy also needs the law to have purposes (Q27); for al-Ghazali it does
-    not. Which tools count is disputed between schools.'
+  statement: What Muhammad's community as a whole agrees on in religion is right, so a ruling agreed on is settled.
+  note: Its authority must not rest on analogy (O11), which leans on it. Al-Ghazali holds the reports to be mass-transmitted
+    in their shared meaning, which leans on O02; for al-Razi they give probability. Al-Juwayni accepts neither route and
+    argues from how scholars normally behave. The Imami Shia accept it because the community includes the imam.
   sources:
   - work/al-mustasfa
   routes:
-  - by: analysis
+  - by: from the Qur'an's warning against leaving the believers' way
+    needs:
+    - Q43
+    partial: the verse may blame only leaving that way and opposing the messenger together
+  - by: reported in hadith
+    needs:
+    - H01
+    - H15
+  helped_by:
+  - O02
+- id: O11
+  name: A ruling extends to a like case
+  kind: practice
+  warrant: revelation
+  statement: When a case that no text names shares the ground of a known ruling, the ruling extends to it.
+  note: Analogy. Al-Ghazali proves it from the agreement of the Companions, so its first route rests on consensus (O06);
+    al-Shafi'i argues from the text and the reports; al-Shatibi from the purposes of the law (Q27), which al-Ghazali does
+    not need. The Zahiris and the Imami Shia reject it. Preference, unattested benefit and blocking the means are
+    disputed between the Sunni schools.
+  sources:
+  - work/al-mustasfa
+  routes:
+  - by: from the agreement of the Companions
+    needs:
+    - O06
+    - H15
+    - O03
+  - by: commanded in the text and shown in the reports
     needs:
     - H01
     - H15
     - O03
-  helped_by:
-  - Q27
+    partial: no verse or report names analogy plainly
+  - by: from the purposes of the law
+    needs:
+    - Q43
+    - Q27
+    - O03
+    partial: that rulings have reasons does not show that a jurist may act on a reason he has inferred
 - id: O08
   name: The text we have is the text he recited
   kind: premise

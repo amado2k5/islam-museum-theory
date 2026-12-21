@@ -23,7 +23,7 @@ parts.forEach((p, k) => p.steps.forEach(s => { partOf[s] = k; colorOf[s] = HUE[K
 // Each scene stays as long as its words take to read without hurry, for someone meeting the idea for the first time.
 const count = (...texts) => texts.join(' ').split(/\s+/).filter(Boolean).length;
 const read = (...texts) => 3.2 + count(...texts) * .4; // a look at the picture, then about 150 words a minute
-const OPENING = film ? 5.2 : 8, GROW = 1.15;
+let OPENING = film ? 5.2 : 8; const GROW = 1.15;
 const at = {}, cards = [];
 let clock = OPENING;
 parts.forEach((p, k) => {
@@ -36,7 +36,7 @@ parts.forEach((p, k) => {
     clock += film ? Math.min(6, 1.9 + count(steps[s].statement) * .15) : read(steps[s].name, steps[s].statement) + (first ? count(...first.needs.map(d => steps[d].name)) * .2 : 0); // names already met take half as long
   }
 });
-const GROWN = clock, END = clock + (film ? 7 : 20);
+let GROWN = clock, END = clock + (film ? 7 : 20);
 
 /* ---- places ---- */
 const RINGS = rings(steps, order);
@@ -113,7 +113,7 @@ function glide(to, dt, speed = 1.7) {
 /* ---- drawing ---- */
 const rgba = (hex, a) => { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16},${n >> 8 & 255},${n & 255},${a})`; };
 const grown = (id, t) => out((t - at[id]) / GROW);
-let fallen = new Map(), fallClock = 0, needed = new Set(), chosen = null, hover = null, now = 0;
+let fallen = new Map(), fallClock = 0, needed = new Set(), chosen = null, hover = null, now = 0, links = 1;
 
 function curve(a, b) {
   const [x0, y0] = place(a), [x1, y1] = place(b), dx = x1 - x0, dy = y1 - y0;
@@ -212,7 +212,7 @@ function draw(t) {
       const lost = Math.max(drop(id), drop(d)), touch = focus && (id === focus || d === focus);
       let a = k ? .2 : .46;
       if (focus && !fallen.size) a = touch ? .95 : needed.has(d) && (needed.has(id) || id === focus) ? .5 : .07;
-      a *= 1 - lost * .94;
+      a *= (1 - lost * .94) * links;
       ctx.lineWidth = Math.max(touch ? 5 : k ? 2 : 3, (touch ? 2 : k ? .6 : 1) / cam.z);
       ctx.setLineDash(k ? [3, 11] : []);
       const c = curve(d, id);
@@ -320,6 +320,7 @@ function tick(ms) {
   const left = Math.ceil((END - t) / rate / 60), text = t >= END ? '' : left > 1 ? `${left} min left` : 'last minute';
   if ($('left').textContent !== text) { $('left').textContent = text; $('seek').setAttribute('aria-valuetext', text || 'The end'); }
   $('follow').hidden = follow || !!chosen || t >= GROWN;
+  $('shade').hidden = !follow || !!chosen || t < OPENING || t >= GROWN;
   if (!film) requestAnimationFrame(tick);
 }
 
@@ -444,8 +445,24 @@ document.fonts.ready.then(() => { labels = null; });
 if (film) {
   // For the film: put the stage at an exact moment. The camera's glide is run in fixed steps, so frames repeat exactly.
   document.body.dataset.film = 'on'; playing = false;
-  window.theory = { at, cards, END, GROWN, OPENING, order, parts, steps, choose, falls, whole, frame, cam, set: v => { now += 1 / 30; fallClock += 1 / 30; t = v; settle(1 / 30); glide(window.theory.look ? window.theory.look() : wish(t), 1 / 30, 1.9); draw(t); },
-    fall: id => { fallClock = 0; fallen = new Map([[id, 0]]); falls(id).forEach((i, k, a) => fallen.set(i, .5 + k * 1.8 / a.length)); }, restore: () => { fallen = new Map(); }, shape: () => $('shape').click(), jump: c => Object.assign(cam, c), pick: id => { chosen = id; needed = id ? beneath(id) : new Set(); } };
+  let struck = 0;
+  window.theory = {
+    order, parts, steps, falls, whole, frame, cam, words: false,
+    get grown() { return GROWN; }, get end() { return END; },
+    // v is the place in the theory's own time, clock the time in the film: they part when the growth is shown faster or held.
+    set(v, clock = v) {
+      now = clock; fallClock = clock - struck; t = v; settle(1 / 30);
+      glide(this.look ? this.look() : wish(t), 1 / 30, this.pace ?? 1.9);
+      if (this.words) caption(t);
+      draw(t);
+    },
+    // Give every scene the length of what is said in it: opening, then for each part when its card and each of its steps begin.
+    retime(open, cardTimes, stepTimes, grownAt, end) { OPENING = open; cardTimes.forEach((c, k) => Object.assign(cards[k], { from: c[0], to: c[1] })); Object.assign(at, stepTimes); GROWN = grownAt; END = end; },
+    fall(id, clock) { struck = clock; fallen = new Map([[id, 0]]); const list = falls(id); order.filter(i => list.includes(i)).forEach((i, k) => fallen.set(i, .5 + k * 1.8 / list.length)); },
+    restore() { fallen = new Map(); },
+    pick(id) { chosen = id; needed = id ? beneath(id) : new Set(); },
+    links(a) { links = a; },
+  };
 } else {
   if (steps[first]) choose(first, true);
   requestAnimationFrame(tick);

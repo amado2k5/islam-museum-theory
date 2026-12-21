@@ -149,6 +149,8 @@
   - by: stated directly in the Qur'an
     needs:
     - Q43
+  helped_by:
+  - Q06
 - id: H10
   name: The social rules in detail
   kind: practice
