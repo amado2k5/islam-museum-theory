@@ -10,7 +10,8 @@
     needs:
     - Q01
     - Q02
-  note: al-Nasafi's creed opens here. Seen only in search results; the text itself has not been read.
+  note: al-Nasafi's creed opens here. At this level the report that counts is the mass report; a messenger's word
+    counts as knowledge only after the hinge.
 - id: O02
   name: A report passed on by too many to have colluded is knowledge
   kind: premise
@@ -90,9 +91,13 @@
   note: Needed only by those who were not there. The verse of preservation (15:9) cannot serve as the proof before
     the hinge, only after it.
   routes:
-  - by: by mass transmission and early copies
+  - by: by mass transmission
     needs:
     - O02
+  - by: from early manuscripts
+    needs:
+    - Q01
+    - Q02
 - id: O09
   name: The proof from origination
   kind: conclusion

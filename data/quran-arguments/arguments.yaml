@@ -189,7 +189,7 @@
   root: revelation
   needs_independent_premise: true
 - id: QA011
-  node: Q23
+  node: Q44
   name: Rejection comes from motive, not lack of evidence
   claim: Disbelief after clear proofs is explained by envy, pride, rivalry, hardness or gain, so it does not count
     against the proofs.
@@ -216,7 +216,7 @@
   needs_independent_premise: true
   note: Explains away dissent; it presupposes the evidence rather than adding to it.
 - id: QA012
-  node: Q23
+  node: Q44
   name: Demands for more signs repeat an old pattern
   claim: Asking for God to speak directly or for further signs repeats what earlier rejecters did, and signs did
     not stop them.
@@ -1666,7 +1666,7 @@
   note: Needs God's justice, not only power and wisdom. Gives the reason for revelation rather than proof that this
     one is true.
 - id: QA086
-  node: Q06
+  node: Q35
   name: Primordial testimony
   claim: Humanity already acknowledged its Lord, so forgetfulness and ancestry are no excuse.
   premises:
@@ -1682,7 +1682,7 @@
   note: Exegetes disagree whether this was an actual pre-worldly covenant or an image of innate nature. 6:79 also
     speaks of being by nature upright.
 - id: QA087
-  node: Q23
+  node: Q44
   name: Demanded signs would not convince
   claim: 'Calls for a visible book, an angel, a portent or a table are answered: the hardened would still deny,
     and the sign would close the time for choosing.'
@@ -1803,7 +1803,7 @@
   needs_independent_premise: true
   note: Narrative; its use as argument is by implication.
 - id: QA092
-  node: Q23
+  node: Q17
   name: The messenger only conveys
   claim: Coercion and blame are not his role, since God could have guided all and each answers for themself.
   premises:
@@ -2579,7 +2579,7 @@
   root: oneness_of_creator
   needs_independent_premise: false
 - id: QA130
-  node: Q03
+  node: Q39
   name: One water, different fruits
   claim: Neighbouring plots watered by the same water yield unlike fruits of differing quality, a sign for those
     with sense.
@@ -3283,7 +3283,7 @@
   needs_independent_premise: true
   note: The first premise is historical, to be checked with those of earlier scripture (16:43).
 - id: QA163
-  node: Q23
+  node: Q44
   name: Demands for signs are answered
   claim: 'A portent or angel is not owed on demand: messengers only warn, angels would end the respite, earlier
     signs were denied, and hardened deniers would call even an ascent sorcery.'
@@ -3886,7 +3886,7 @@
   note: The worship of non-human things is known from revelation, not observation. Often read as description rather
     than argument.
 - id: QA189
-  node: Q06
+  node: Q44
   name: The souls know
   claim: Deniers inwardly recognise the truth or turn to God when disaster strikes, so their denial is not for lack
     of evidence.
@@ -4832,7 +4832,7 @@
   needs_independent_premise: false
   note: The design premise itself (order implies a maker) is assumed, not argued.
 - id: QA230
-  node: Q10
+  node: Q03
   name: Regulated heavens
   claim: Sun, moon, night and day keep fixed courses and are held in place, which shows one ruler with no partner.
   premises:
@@ -5730,7 +5730,7 @@
   needs_independent_premise: true
   note: 'Exegetes differ: conquests, natural discoveries, or events in Mecca.'
 - id: QA274
-  node: Q23
+  node: Q44
   name: More miracles would not persuade
   claim: Demands for signs do not excuse unbelief, since the unwilling would dismiss them, and signs come only by
     God's leave.
@@ -5860,7 +5860,7 @@
   needs_independent_premise: true
   note: Needs a local fact and its attribution to God.
 - id: QA280
-  node: Q01
+  node: Q29
   name: Speech does not change real relations
   claim: Calling a wife a mother or an adopted child a son does not make it so.
   premises:
@@ -7244,7 +7244,7 @@
   needs_independent_premise: false
   note: Answers the challenge 'when will it be'. 72:8-9 and 67:5 also close off eavesdropping as a source.
 - id: QA333
-  node: Q23
+  node: Q44
   name: Deniers' refusal is moral, not evidential
   claim: Rejection persists even before clear signs because of pride, desire, wealth or sealed hearts.
   premises:

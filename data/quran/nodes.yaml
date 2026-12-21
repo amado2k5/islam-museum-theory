@@ -50,8 +50,10 @@
   kind: premise
   warrant: reason
   verses:
-  - '91:8'
   - '90:10'
+  - '68:35'
+  - '83:1'
+  - '91:8'
   statement: Justice, gratitude and responsibility are recognised before they are commanded.
   routes:
   - by: recognised by the mind
@@ -65,19 +67,20 @@
   - '30:33'
   - '10:22'
   statement: There is an inborn turning to God that distress uncovers.
-  note: 'Schools differ: some Sunni scholars take the inborn disposition as the ground of knowing God; others require
-    a reasoned argument first. Verse 30:30 names the inborn disposition; some commentators hold that it is not sufficient
-    faith by itself, and several read 7:172 as the signs in reason, which is the argument for Q10 again.'
+  note: Turning to God in danger is observed; that it shows an inborn disposition is an interpretation. The event
+    of 7:172, taken as an event, is known only by report and belongs with the covenant (Q35). Schools differ on
+    whether the disposition is itself knowledge of God or only a readiness for it.
   routes: []
 - id: Q07
-  name: Good and wrong are not repaid in this life
+  name: Good and wrong are not fully repaid in this life
   kind: premise
   warrant: experience
   verses:
   - '35:45'
   - 16:61
   - '14:42'
-  statement: Wrongdoers often prosper and the wronged go unanswered; repayment is visibly put off.
+  statement: Wrongdoers often prosper and the wronged go unanswered; whatever repayment there is here, it is visibly
+    incomplete.
   routes:
   - by: seen
     needs:
@@ -495,6 +498,17 @@
     - Q38
     - Q39
     - Q44
+  - by: by the failure to answer it, whether or not it could have been matched
+    needs:
+    - Q08
+    - Q33
+    - Q01
+    - Q38
+    - Q39
+    - Q44
+    readings:
+    - ashari
+    - mutazili
   - by: 'by the man: neither lying nor deceived in what he claimed'
     needs:
     - Q23
@@ -717,8 +731,9 @@
   - '52:34'
   statement: The text was offered with an open challenge to produce its like, those best able and most eager to
     answer did not, and so it is beyond human power.
-  note: Where its excellence lies is disputed among those who affirm it. A minority held that people were turned
-    away from matching it; al-Razi argues that either way there is a sign.
+  note: Where its excellence lies is disputed among those who affirm it. On the view that people were turned away
+    from matching it (al-Nazzam; also Ibn Hazm), this step is false and a sign remains; al-Razi prefers an argument
+    that works either way. That path goes straight to Q24.
   routes:
   - by: from the unmet challenge
     needs:
@@ -750,12 +765,22 @@
   - '81:25'
   statement: 'The text did not come from devils or any other created agent: it works against them.'
   note: 'The weakest support in the second trunk. al-Razi raises the circle himself: that devils are barred from
-    it is known only through the messenger.'
+    it is known only through the messenger. The second route borrows from the first trunk.'
   routes:
-  - by: its message is against them, and they come to liars
+  - by: its message works against them
     needs:
     - Q33
     - Q01
+  - by: a wise Maker who does not deceive would not let such a fraud stand
+    needs:
+    - Q14
+    - Q09
+    readings:
+    - argument
+    - mutazili
+    - today
+  helped_by:
+  - Q36
 - id: Q39
   name: The Maker has will and can address people
   kind: conclusion

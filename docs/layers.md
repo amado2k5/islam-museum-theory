@@ -14,18 +14,18 @@ How many of the other steps are lost if one step is rejected, in each reading:
 | Q02 People can perceive and understand | 68 | 68 | 68 | 68 | 67 | 68 |
 | Q03 An ordered, providing world is there | 50 | 51 | 49 | 50 | 50 | 50 |
 | Q04 Nothing arises from nothing or makes itself | 50 | 51 | 2 | 50 | 2 | 50 |
-| Q01 Claims need a warrant | 39 | 48 | 40 | 40 | 43 | 42 |
+| Q01 Claims need a warrant | 38 | 48 | 40 | 39 | 43 | 41 |
 | Q10 There is a Maker | 47 | 45 | 47 | 47 | 48 | 43 |
 | Q13 The Maker knows all and can do all | 46 | 44 | 46 | 46 | 47 | 42 |
-| Q08 He recited this text, claimed it was from God, and challenged others to match it | 34 | 43 | 35 | 35 | 38 | 34 |
+| Q08 He recited this text, claimed it was from God, and challenged others to match it | 33 | 43 | 35 | 34 | 38 | 33 |
 | Q39 The Maker has will and can address people | 31 | 40 | 32 | 32 | 35 | 31 |
 | Q42 God lacks nothing | 38 | 0 | 38 | 38 | 40 | 38 |
 | Q05 People know good from harm and injustice | 2 | 1 | 2 | 38 | 1 | 2 |
 | Q09 The Maker does not deceive | 30 | 38 | 31 | 31 | 34 | 30 |
 | Q24 He was sent, and the text is from God | 29 | 38 | 30 | 30 | 33 | 29 |
-| O01 Three channels of knowledge | 2 | 2 | 2 | 2 | 2 | 38 |
 | Q43 What he delivered is true | 28 | 37 | 29 | 29 | 32 | 28 |
-| O02 A report passed on by too many to have colluded is knowledge | 1 | 1 | 1 | 1 | 1 | 37 |
+| O01 Three channels of knowledge | 1 | 1 | 1 | 1 | 1 | 35 |
+| O02 A report passed on by too many to have colluded is knowledge | 0 | 0 | 0 | 0 | 0 | 34 |
 | O08 The text we have is the text he recited | 0 | 0 | 0 | 0 | 0 | 33 |
 | Q12 Nothing else is divine | 8 | 8 | 8 | 8 | 8 | 8 |
 | Q16 Worship and thanks are owed to the Maker alone | 6 | 6 | 6 | 6 | 6 | 6 |
@@ -70,12 +70,12 @@ How many of the other steps are lost if one step is rejected, in each reading:
 
 - **Q02 People can perceive and understand** (quran, condition, known by experience, 5 arguments). Human beings are given hearing, sight and hearts, and can learn from what they perceive.
   - Note: A condition of any knowledge at all, not a claim particular to Islam. It yields no conclusion by itself.
-- **Q06 People turn to one Lord in danger** (quran, starting-point, known by experience, 6 arguments). There is an inborn turning to God that distress uncovers.
-  - Note: Schools differ: some Sunni scholars take the inborn disposition as the ground of knowing God; others require a reasoned argument first. Verse 30:30 names the inborn disposition; some commentators hold that it is not sufficient faith by itself, and several read 7:172 as the signs in reason, which is the argument for Q10 again.
+- **Q06 People turn to one Lord in danger** (quran, starting-point, known by experience, 4 arguments). There is an inborn turning to God that distress uncovers.
+  - Note: Turning to God in danger is observed; that it shows an inborn disposition is an interpretation. The event of 7:172, taken as an event, is known only by report and belongs with the covenant (Q35). Schools differ on whether the disposition is itself knowledge of God or only a readiness for it.
 
 ## Level 1
 
-- **Q01 Claims need a warrant** (quran, premise, known by reason, 21 arguments). Nothing is to be asserted or followed without knowledge; guesswork and inherited custom are not proof.
+- **Q01 Claims need a warrant** (quran, premise, known by reason, 20 arguments). Nothing is to be asserted or followed without knowledge; guesswork and inherited custom are not proof.
   - knowing is possible, so claiming without it is blameworthy: Q02
   - Note: Applies to creed. In practical law, jurists accept strong probability.
 - **Q03 An ordered, providing world is there** (quran, premise, known by experience, 1 arguments). Heavens, earth, life, rain and food are observably there, ordered and useful to people.
@@ -94,9 +94,9 @@ How many of the other steps are lost if one step is rejected, in each reading:
 
 ## Level 2
 
-- **Q07 Good and wrong are not repaid in this life** (quran, premise, known by experience, 2 arguments). Wrongdoers often prosper and the wronged go unanswered; repayment is visibly put off.
+- **Q07 Good and wrong are not fully repaid in this life** (quran, premise, known by experience, 2 arguments). Wrongdoers often prosper and the wronged go unanswered; whatever repayment there is here, it is visibly incomplete.
   - seen: Q02, Q05
-- **Q10 There is a Maker** (quran, conclusion, known by reason, 13 arguments). The world and the self have a maker and sustainer.
+- **Q10 There is a Maker** (quran, conclusion, known by reason, 12 arguments). The world and the self have a maker and sustainer.
   - from the world to its maker: Q03, Q04
   - from the proof of origination: O09 _(Ash'ari; Maturidi; Mu'tazili; A reader today)_
   - from the proof of possibility: O04 _(Ash'ari; A reader today)_
@@ -104,11 +104,11 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - a sign can show the Maker and the messenger together: Q08, Q37, Q38 _(Maturidi; Athari)_
   - made more plausible by, but not needing: Q06
   - Note: Commentators differ on the aim of 52:35, with some directing it to worship more than to existence.
-- **Q17 Each person is responsible for what they choose** (quran, conclusion, known by reason, 14 arguments). People can choose, carry only their own burden, and cannot blame fate, fathers or leaders.
+- **Q17 Each person is responsible for what they choose** (quran, conclusion, known by reason, 15 arguments). People can choose, carry only their own burden, and cannot blame fate, fathers or leaders.
   - people see, know and choose: Q02, Q05 _(The Qur'an's own arguments; Maturidi; Mu'tazili; A reader today)_
   - answerable because addressed by revelation: Q02, Q43
   - Note: The Ash'ari and other schools explain human choice alongside divine decree differently.
-- **Q23 Muhammad did not compose it** (quran, conclusion, known by history, 42 arguments). What was known of him, and the text itself, tell against his having made it up, knowingly or not.
+- **Q23 Muhammad did not compose it** (quran, conclusion, known by history, 35 arguments). What was known of him, and the text itself, tell against his having made it up, knowingly or not.
   - from what was known of him: Q08, Q36, Q01
   - because no human being could have: Q37
   - Note: Sincerity rules out lying, not error; the case against error rests on the whole pattern of his life and on the text.
@@ -125,13 +125,17 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - Note: That reports must be checked follows from Q01. That a probable single report binds in practice is argued from the text itself (49:6, 9:122).
 - **O01 Three channels of knowledge** (others, premise, known by reason). Knowledge comes by sound senses, true report and reason; things have a reality that can be known.
   - analysis: Q01, Q02
-  - Note: al-Nasafi's creed opens here. Seen only in search results; the text itself has not been read.
+  - Note: al-Nasafi's creed opens here. At this level the report that counts is the mass report; a messenger's word counts as knowledge only after the hinge.
 - **O03 Forms of valid inference read out of the Qur'an** (others, premise, known by reason). al-Ghazali names five balances of inference and finds each in a Qur'anic argument.
   - analysis: Q01, Q02
   - Note: Read in the opening of the translation only.
 - **O04 The proof from possibility** (others, conclusion, known by reason). What could be otherwise needs a cause, and all such things together need one that could not be otherwise.
   - analysis: Q03, Q04
   - Note: Ibn Sina's proof, taken up by later theologians. It does not need the world to have begun.
+- **O08 The text we have is the text he recited** (others, premise, known by history). The Qur'an read today is, in substance, what the messenger recited, with recognised variant readings.
+  - by mass transmission: O02
+  - from early manuscripts: Q01, Q02
+  - Note: Needed only by those who were not there. The verse of preservation (15:9) cannot serve as the proof before the hinge, only after it.
 - **O09 The proof from origination** (others, conclusion, known by reason). What begins has a cause; the world is never free of things that begin, and an endless past is impossible; so the world began and has a cause.
   - analysis: Q03, Q04
   - Note: The usual kalam proof. Ibn Taymiyya (Dar' al-ta'arud) denies that faith needs it.
@@ -144,10 +148,12 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **Q37 No human being could have composed it** (quran, conclusion, known by history, 5 arguments). The text was offered with an open challenge to produce its like, those best able and most eager to answer did not, and so it is beyond human power.
   - from the unmet challenge: Q08, Q33, Q01 _(The Qur'an's own arguments; Ash'ari; Maturidi; Mu'tazili; Athari)_
   - from the unmet challenge, on the text as it has reached us: Q08, Q33, Q01, O08 _(A reader today)_
-  - Note: Where its excellence lies is disputed among those who affirm it. A minority held that people were turned away from matching it; al-Razi argues that either way there is a sign.
+  - Note: Where its excellence lies is disputed among those who affirm it. On the view that people were turned away from matching it (al-Nazzam; also Ibn Hazm), this step is false and a sign remains; al-Razi prefers an argument that works either way. That path goes straight to Q24.
 - **Q38 No other hidden agent produced it** (quran, conclusion, known by reason, 1 arguments). The text did not come from devils or any other created agent: it works against them.
-  - its message is against them, and they come to liars: Q33, Q01
-  - Note: The weakest support in the second trunk. al-Razi raises the circle himself: that devils are barred from it is known only through the messenger.
+  - its message works against them: Q33, Q01
+  - a wise Maker who does not deceive would not let such a fraud stand: Q14, Q09 _(The Qur'an's own arguments; Mu'tazili; A reader today)_
+  - made more plausible by, but not needing: Q36
+  - Note: The weakest support in the second trunk. al-Razi raises the circle himself: that devils are barred from it is known only through the messenger. The second route borrows from the first trunk.
 - **O02 A report passed on by too many to have colluded is knowledge** (others, premise, known by history). People who did not witness an event can still know it through mass transmission.
   - analysis: O01
   - Note: A reader today reaches the facts in Q08, and the text itself, through this step. The Qur'an layer does not need it for its first hearers.
@@ -160,15 +166,12 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - reported, since the proof of the messenger does not rest on it: Q43
 - **Q19 Raising the dead is possible** (quran, conclusion, known by reason, 16 arguments). Who began life can restore it, as dead land revives.
   - whoever began life can restore it: Q13
-- **Q39 The Maker has will and can address people** (quran, conclusion, known by reason, 2 arguments). The Maker acts by choice, and is able to make His will known to a human being.
+- **Q39 The Maker has will and can address people** (quran, conclusion, known by reason, 3 arguments). The Maker acts by choice, and is able to make His will known to a human being.
   - from selecting and ordering among equal possibilities: Q13, Q03
   - Note: Knowing and being able (Q13) give the ability to send, not yet a sender. al-Ghazali says that whoever denies divine speech must deny the very idea of a messenger.
 - **Q42 God lacks nothing** (quran, conclusion, known by reason, 5 arguments). Everything needs God, and God needs nothing and has no deficiency.
   - the maker of all things depends on none of them: Q13
   - Note: The premise that most schools use to show that God does not deceive or wrong anyone.
-- **O08 The text we have is the text he recited** (others, premise, known by history). The Qur'an read today is, in substance, what the messenger recited, with recognised variant readings.
-  - by mass transmission and early copies: O02
-  - Note: Needed only by those who were not there. The verse of preservation (15:9) cannot serve as the proof before the hinge, only after it.
 
 ## Level 5
 
@@ -192,6 +195,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - reported: Q43 _(Ash'ari)_
 - **Q24 He was sent, and the text is from God** (quran, conclusion, known by history, 7 arguments). The text comes from none of the created sources, it appeared with his claim to be sent, and so God has confirmed him as His messenger.
   - by the sign: from no created source, and answering his claim: Q08, Q37, Q38, Q39, Q44
+  - by the failure to answer it, whether or not it could have been matched: Q08, Q33, Q01, Q38, Q39, Q44 _(Ash'ari; Mu'tazili)_
   - by the man: neither lying nor deceived in what he claimed: Q23, Q36, Q39
   - made more plausible by, but not needing: Q22, Q25
   - Note: Where the two halves of the testimony of faith meet. Best described as an inference to the best explanation, whose strength varies with what one already grants, or, for many theologians, as certain once the sign is recognised.
@@ -212,7 +216,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **Q43 What he delivered is true** (quran, conclusion, known by revelation, 5 arguments). The message, being from One who does not deceive, is true and to be followed.
   - sent by One who does not deceive: Q24, Q09
   - Note: al-Juwayni and al-Ghazali separate this from being sent: an appointment can be known before the truth of all that is delivered.
-- **Q44 A confirming sign shows that a claimant was sent** (quran, premise, known by reason, 5 arguments). When what no created power can do appears in answer to one who says he is sent, it counts as God confirming him.
+- **Q44 A confirming sign shows that a claimant was sent** (quran, premise, known by reason, 12 arguments). When what no created power can do appears in answer to one who says he is sent, it counts as God confirming him.
   - it is an appointment, and an appointment is not a statement that could be false: Q39 _(Ash'ari)_
   - to confirm a liar would be to deceive: Q39, Q09 _(The Qur'an's own arguments; Maturidi; Mu'tazili; Athari; A reader today)_
   - Note: Ibn Rushd objects that a token works only if people already know what the token means. The schools explain differently why no liar could be given one.
@@ -242,7 +246,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **Q28 Acts of worship** (quran, practice, known by revelation, 2 arguments). Prayer, giving, fasting and pilgrimage express submission and purify the one who does them.
   - worship is owed, and revelation gives its form: Q16, Q43
   - Note: This gives the duty and its purposes. The exact form of each act is learned from the messenger (H01).
-- **Q29 Justice and care among people** (quran, practice, known by revelation, 25 arguments). Honest dealing, care for the weak, family duty, restraint in conflict and brotherhood.
+- **Q29 Justice and care among people** (quran, practice, known by revelation, 26 arguments). Honest dealing, care for the weak, family duty, restraint in conflict and brotherhood.
   - reported: Q43
   - made more plausible by, but not needing: Q05
 - **Q30 Life is a test** (quran, conclusion, known by revelation, 9 arguments). Ease and hardship sort people; worldly success is no proof of favour.
@@ -251,7 +255,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **Q32 Forgiveness stays open** (quran, conclusion, known by revelation, 2 arguments). A person who turns back is forgiven; despair is not allowed.
   - reported: Q43
   - Note: Mu'tazili scholars also hold that a just God must accept sincere repentance.
-- **Q35 God and people are bound by a covenant** (quran, report, known by revelation, 1 arguments). God has undertaken to act towards people in stated ways, and people have acknowledged Him as Lord and owe Him faithfulness.
+- **Q35 God and people are bound by a covenant** (quran, report, known by revelation, 2 arguments). God has undertaken to act towards people in stated ways, and people have acknowledged Him as Lord and owe Him faithfulness.
   - reported: Q43
   - Note: R. W. Gwynne holds that all the Qur'an's arguments rest, directly or at a remove, on the covenant (2004, p. 205). That is a claim about where the text gets its premises and obligations. In the order of knowing it needs a known Creator, a sense that favours and promises bind, and a messenger to report it.
 - **Q41 Everything is known and measured beforehand** (quran, report, known by revelation, 3 arguments). God knows all things before they are and has recorded them; how His will and creation extend to human acts is disputed.
