@@ -404,7 +404,7 @@
   needs_independent_premise: true
   note: 'Needs an epistemic rule: do not assert about God what you do not know.'
 - id: QA022
-  node: Q13
+  node: Q50
   name: God knows, you do not
   claim: Objections to God's choices or rulings fail because his knowledge is complete and human knowledge is only
     what he gives.
@@ -875,7 +875,7 @@
   note: Needs God's justice; 'wise creator' supports it only if wisdom includes justice. Mostly stated; reasoned
     at 3:182 and 4:123.
 - id: QA046
-  node: Q13
+  node: Q50
   name: Nothing is hidden from God
   claim: Since God knows what is concealed and disclosed, concealment and show are futile and conduct should be
     sincere.
@@ -2679,7 +2679,7 @@
   needs_independent_premise: true
   note: The praise is said to be not understood by hearers (17:44), so that part rests on revelation.
 - id: QA135
-  node: Q13
+  node: Q50
   name: All knowledge belongs to God
   claim: Nothing hidden or open escapes Allah, so deeds cannot be concealed and schemes against Him fail.
   premises:
@@ -5126,7 +5126,7 @@
   root: oneness_of_creator
   needs_independent_premise: false
 - id: QA245
-  node: Q13
+  node: Q50
   name: Nothing lost to His knowledge
   claim: Scattered or buried remains and deeds are not lost, since God knows and records all.
   premises:
@@ -6298,7 +6298,7 @@
   note: Mostly stated as principle; counts as argument where it is the reason given for why ties, proxies or excuses
     do not help.
 - id: QA295
-  node: Q13
+  node: Q50
   name: All deeds are known and recorded
   claim: Nothing hidden escapes, so denial and secrecy are futile and account is certain.
   premises:
@@ -7219,7 +7219,7 @@
   needs_independent_premise: false
   note: The rebuttal is mostly by consequence rather than direct reasoning.
 - id: QA332
-  node: Q13
+  node: Q50
   name: Unseen knowledge is God's alone
   claim: The timing of the Hour and of punishment is known only to God, so demanding it is no test of truth.
   premises:

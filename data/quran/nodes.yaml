@@ -5,10 +5,12 @@
   verses:
   - '17:36'
   - 2:111
-  statement: Nothing is to be asserted or followed without knowledge; guesswork and inherited custom are not proof.
-  note: Applies to creed. In practical law, jurists accept strong probability.
+  statement: What is asserted without a warrant is not known, and gives no one a reason to accept it; guesswork
+    and inherited custom are not proof.
+  note: A rule about knowledge. That it is also wrong to assert what one does not know is a further, moral claim
+    (Q05), or a command. In practical law, jurists accept strong probability.
   routes:
-  - by: knowing is possible, so claiming without it is blameworthy
+  - by: to suppose is not to know
     needs:
     - Q02
 - id: Q02
@@ -61,7 +63,7 @@
     - Q02
 - id: Q06
   name: People turn to one Lord in danger
-  kind: starting-point
+  kind: premise
   warrant: experience
   verses:
   - '30:33'
@@ -70,7 +72,10 @@
   note: Turning to God in danger is observed; that it shows an inborn disposition is an interpretation. The event
     of 7:172, taken as an event, is known only by report and belongs with the covenant (Q35). Schools differ on
     whether the disposition is itself knowledge of God or only a readiness for it.
-  routes: []
+  routes:
+  - by: seen in how people turn in danger, and known in oneself
+    needs:
+    - Q02
 - id: Q07
   name: Good and wrong are not fully repaid in this life
   kind: premise
@@ -112,6 +117,12 @@
     readings:
     - today
     layer: others
+  - by: from outside notices and early manuscripts
+    needs:
+    - Q01
+    - Q02
+    readings:
+    - today
 - id: Q09
   name: The Maker does not deceive
   kind: conclusion
@@ -120,13 +131,13 @@
   - 4:87
   - 4:122
   statement: What the Maker says, or confirms, is true.
-  note: Without this a message could come from God and not be true. Most scholars of every school can reach it without
-    first settling whether reason knows good and evil, by the argument that deceit is a deficiency and God lacks
-    nothing; al-Iji doubts that the two can be kept apart.
+  note: Without this a message could come from God and not be true. No author holds all these routes, and several
+    reject one another's. Al-Ghazali and al-Iji also rest it on the word of one already known to be sent; al-Razi
+    calls that a circle, and it is not drawn.
   routes:
-  - by: deceit is a deficiency, and God lacks nothing
+  - by: deceit is a deficiency, and God has none
     needs:
-    - Q42
+    - Q46
     readings:
     - argument
     - ashari
@@ -135,9 +146,9 @@
     - today
   - by: deceit is wrong, and one who knows this and needs nothing does not do it
     needs:
-    - Q13
+    - Q50
     - Q42
-    - Q05
+    - Q49
     readings:
     - argument
     - maturidi
@@ -150,13 +161,8 @@
     - athari
   - by: what is in the mind of one who knows cannot be false
     needs:
-    - Q13
+    - Q50
     - Q39
-    readings:
-    - ashari
-  - by: on the word of one already known to be sent
-    needs:
-    - Q24
     readings:
     - ashari
   - by: His truthfulness has no beginning, and so cannot cease
@@ -179,6 +185,7 @@
     needs:
     - Q03
     - Q04
+    - Q45
   - by: from the proof of origination
     needs:
     - O09
@@ -219,9 +226,9 @@
   - 23:91
   statement: Two independent gods would wreck the order; there is one Lord.
   routes:
-  - by: two with total power would hinder each other, and the world is ordered
+  - by: two with unlimited power would hinder each other, and the world is ordered
     needs:
-    - Q13
+    - Q50
     - Q03
   - by: what cannot be otherwise cannot be two
     needs:
@@ -254,19 +261,19 @@
     needs:
     - Q43
 - id: Q13
-  name: The Maker knows all and can do all
+  name: The Maker has the knowledge and power to make this world
   kind: conclusion
   warrant: reason
   verses:
-  - '59:22'
   - '67:14'
-  statement: Whoever made the world knows it wholly and nothing is beyond the Maker.
+  - 36:81
+  statement: Whoever made the world has the power it took and knows what was made.
   routes:
   - by: from making and ordering the world
     needs:
     - Q10
     - Q03
-  note: The step from making this world to being able to do all things is wider than the evidence of the world alone.
+  note: This is less than knowing and being able to do all things (Q50), and most later steps need only this.
 - id: Q14
   name: 'The Maker is wise: nothing is aimless'
   kind: conclusion
@@ -279,7 +286,7 @@
   routes:
   - by: only need or ignorance leads to pointless acts
     needs:
-    - Q13
+    - Q50
     - Q42
     readings:
     - argument
@@ -304,9 +311,9 @@
   routes:
   - by: one who knows wrong as wrong, and needs nothing, does none
     needs:
-    - Q13
+    - Q50
     - Q42
-    - Q05
+    - Q49
     readings:
     - argument
     - maturidi
@@ -363,21 +370,21 @@
   - '76:3'
   statement: People can choose, carry only their own burden, and cannot blame fate, fathers or leaders.
   routes:
-  - by: people know right from wrong, and find in themselves that they choose
+  - by: people know right from wrong, and choose
     needs:
-    - Q02
     - Q05
+    - Q51
     readings:
     - argument
     - maturidi
     - mutazili
+    - athari
     - today
   - by: answerable because addressed by revelation
     needs:
-    - Q02
+    - Q51
     - Q43
-  note: The Ash'ari and other schools explain human choice alongside divine decree differently. That people choose
-    is taken from inner experience; no earlier step supplies it.
+  note: The Ash'ari and other schools explain human choice alongside divine decree differently (Q41, H08).
 - id: Q18
   name: No one is judged unwarned
   note: Al-Maturidi and al-Zamakhshari hold people answerable for knowing God even before a messenger; others make
@@ -514,9 +521,10 @@
   - 26:192
   - 4:166
   - '13:43'
-  statement: The text comes from none of the created sources, it appeared with his claim to be sent, and so God
+  statement: The text comes from no creature, it appeared with his claim to be sent, and so the uncreated Maker
     has confirmed him as His messenger.
-  note: Where the two halves of the testimony of faith meet. Best described as an inference to the best explanation,
+  note: Where the two trunks meet. That the source is the one Maker of all is completed by oneness (Q11), which
+    al-Razi holds can then be learned from the message. Best described as an inference to the best explanation,
     whose strength varies with what one already grants, or, for many theologians, as certain once the sign is recognised.
   routes:
   - by: 'by the sign: from no created source, and answering his claim'
@@ -529,8 +537,7 @@
   - by: by the failure to answer it, whether or not it could have been matched
     needs:
     - Q08
-    - Q33
-    - Q01
+    - Q47
     - Q38
     - Q39
     - Q44
@@ -543,6 +550,7 @@
     - Q36
     - Q38
     - Q39
+    partial: it tells against lying; against sincere error it leans on the route from the sign
   helped_by:
   - Q22
 - id: Q25
@@ -740,7 +748,7 @@
   note: The Qur'an says this to opponents who could have denied it. Fuller accounts of his life come from later
     reports, so this is weaker for a historian than Q08.
   routes:
-  - by: witnessed by those present
+  - by: known to those present
     needs:
     - Q02
     readings:
@@ -749,13 +757,14 @@
     - maturidi
     - mutazili
     - athari
-  - by: from the text as it has reached us, and later reports
+  - by: from what the text says to his opponents
     needs:
     - O08
-    - H15
     readings:
     - today
     layer: others
+  helped_by:
+  - H15
 - id: Q37
   name: No human being could have composed it
   kind: conclusion
@@ -771,22 +780,20 @@
     from matching it (al-Nazzam; also Ibn Hazm), this step is false and a sign remains; al-Razi prefers an argument
     that works either way. That path goes straight to Q24.
   routes:
-  - by: from the unmet challenge
+  - by: from the unanswered challenge
     needs:
-    - Q08
     - Q33
-    - Q01
+    - Q47
     readings:
     - argument
     - ashari
     - maturidi
     - mutazili
     - athari
-  - by: from the unmet challenge, on the text as it has reached us
+  - by: from the unanswered challenge, on the text as it has reached us
     needs:
-    - Q08
     - Q33
-    - Q01
+    - Q47
     - O08
     readings:
     - today
@@ -808,6 +815,7 @@
     needs:
     - Q33
     - Q01
+    partial: it tells against a spirit hostile to the message; of any other it says only that there is no evidence
   - by: a wise Maker who does not deceive would not let such a fraud stand
     needs:
     - Q14
@@ -830,10 +838,10 @@
   note: Knowing and being able (Q13) give the ability to send, not yet a sender. al-Ghazali says that whoever denies
     divine speech must deny the very idea of a messenger.
   routes:
-  - by: choosing among equal possibilities shows will, and power reaches to addressing people
+  - by: what could have been otherwise was chosen, and power reaches to addressing people
     needs:
     - Q10
-    - Q03
+    - Q52
     - Q13
 - id: Q40
   name: 'The aim: faith shown in deeds, ending in God''s pleasure'
@@ -868,12 +876,12 @@
     acts is disputed.
   note: How this stands with human responsibility (Q17) is one of the oldest disputes in Islamic theology.
   routes:
-  - by: reported
+  - by: reported, with knowledge of all things
     needs:
     - Q43
-    - Q13
+    - Q50
 - id: Q42
-  name: God lacks nothing
+  name: God needs nothing
   kind: conclusion
   warrant: reason
   verses:
@@ -881,14 +889,14 @@
   - '47:38'
   - '112:2'
   - '14:8'
-  statement: Everything needs God, and God needs nothing and has no deficiency.
-  note: The premise that most schools use to show that God does not deceive or wrong anyone. That He needs nothing
-    follows more directly than that He has no defect of any kind, which takes a further premise about perfection.
+  statement: The Maker was not made and depends on no other, while everything He made depends on Him.
+  note: Said often in the Qur'an and easily passed over. With knowledge of what is wrong, it is how several schools
+    show that God wrongs no one. That He has no defect of any kind is a further step (Q46).
   routes:
-  - by: the maker of all things, Himself made by none, depends on nothing
+  - by: unmade, and so dependent on nothing
     needs:
     - Q10
-  - by: what cannot be otherwise lacks nothing
+  - by: what cannot be otherwise depends on nothing
     needs:
     - O04
     readings:
@@ -905,12 +913,13 @@
   - '53:3'
   statement: The message, being from One who does not deceive, is true and to be followed.
   note: 'al-Juwayni and al-Ghazali separate this from being sent: an appointment can be known before the truth of
-    all that is delivered. It also takes for granted that he passed the message on faithfully.'
+    all that is delivered.'
   routes:
-  - by: sent by One who does not deceive
+  - by: sent by One who does not deceive, and passed on faithfully
     needs:
     - Q24
     - Q09
+    - Q48
 - id: Q44
   name: A confirming sign shows that a claimant was sent
   kind: premise
@@ -946,3 +955,146 @@
     - mutazili
     - athari
     - today
+- id: Q45
+  name: Dependence comes to an end
+  kind: premise
+  warrant: reason
+  verses:
+  - '53:42'
+  - '57:3'
+  statement: What depends on another depends in the end on something that depends on nothing; the line of causes
+    does not go back for ever.
+  note: The premise that turns "each thing has a cause" into "there is a Maker who was not made". Philosophers who
+    accept brute facts or an endless series deny it.
+  routes:
+  - by: self-evident to those who hold it
+    needs:
+    - Q02
+- id: Q46
+  name: God has no defect
+  kind: conclusion
+  warrant: reason
+  verses:
+  - '59:23'
+  - 37:180
+  statement: The Maker, who needs nothing, is free of every deficiency.
+  note: '"Needs nothing" follows from being unmade. "Has no defect" takes a further premise about perfection. Most
+    Ash''ari, Maturidi and Athari authors read here use it to show that God does not deceive.'
+  routes:
+  - by: only what lacks something can be defective
+    needs:
+    - Q42
+  - by: what cannot be otherwise lacks nothing
+    needs:
+    - O04
+    readings:
+    - ashari
+    - today
+    layer: others
+- id: Q47
+  name: The challenge was known and went unanswered
+  kind: premise
+  warrant: history
+  verses:
+  - '2:24'
+  - 17:88
+  statement: Opponents who were able and eager to answer knew of the challenge and did not meet it.
+  note: A negative. Mass transmission carries what was seen and heard; that something did not happen is inferred
+    from the silence of friends and enemies. Historians regard this as the hardest part to show.
+  routes:
+  - by: known to those present
+    needs:
+    - Q08
+    readings:
+    - argument
+    - ashari
+    - maturidi
+    - mutazili
+    - athari
+  - by: inferred from the silence of friends and enemies
+    needs:
+    - Q08
+    - O08
+    readings:
+    - today
+    layer: others
+- id: Q48
+  name: He passed the message on as he received it
+  kind: premise
+  warrant: history
+  verses:
+  - 5:67
+  - '53:3'
+  - '69:44'
+  statement: He neither added to the message, nor hid any of it, nor confused it.
+  note: Argued from his known character, or, once he is accepted as sent, from the purpose of sending him.
+  routes:
+  - by: from his known character
+    needs:
+    - Q36
+  - by: one whom God sends is kept from corrupting what he is sent with
+    needs:
+    - Q24
+- id: Q49
+  name: Wrong is wrong for any agent
+  kind: premise
+  warrant: reason
+  verses:
+  - '7:28'
+  - '68:36'
+  statement: What reason knows to be wrong would be wrong of God too, and so He does not do it.
+  note: The step the schools really dispute. The Mu'tazila, the Imamis and al-Maturidi hold it; Ash'aris deny it;
+    Ibn Taymiyya refuses to judge God by what is good or bad for creatures.
+  not_held_in:
+  - ashari
+  - athari
+  routes:
+  - by: wrong is wrong in itself, whoever does it
+    needs:
+    - Q05
+    readings:
+    - argument
+    - maturidi
+    - mutazili
+    - today
+- id: Q50
+  name: The Maker knows all things and can do all things
+  kind: conclusion
+  warrant: reason
+  verses:
+  - '59:22'
+  - '67:14'
+  - '2:20'
+  statement: There is nothing the Maker does not know and nothing possible that He cannot do.
+  note: The world shows great power and knowledge. That they have no limit takes a further principle, such as "a
+    limit needs a reason". It cannot simply be taken from the text where the proof of the text already uses it.
+  routes:
+  - by: nothing marks where such power and knowledge would stop
+    needs:
+    - Q13
+- id: Q51
+  name: People find that they choose
+  kind: premise
+  warrant: experience
+  verses:
+  - '18:29'
+  - '76:3'
+  statement: Everyone knows the difference between a tremor and an act they meant to do.
+  note: What this experience shows about the act itself is disputed (Q41, H08).
+  routes:
+  - by: known by everyone in themselves
+    needs:
+    - Q02
+- id: Q52
+  name: The world could have been otherwise
+  kind: premise
+  warrant: reason
+  verses:
+  - '25:45'
+  - 28:71
+  statement: Nothing in the world has to be as it is, or to be at all.
+  note: Used to show that the Maker acts by choice, and by the proof from possibility.
+  routes:
+  - by: seen in how things vary and change
+    needs:
+    - Q03

@@ -4,7 +4,8 @@
     python3 scripts/check.py                            # structure
     python3 scripts/check.py --museum ../islam-museum   # also every verse and hadith reference
 
-A step has one or more ROUTES. Everything a route needs is required; any one route is enough.
+A step has one or more ROUTES. A route lists the earlier steps an argument uses together; any one route is counted as enough.
+Premises a chapter states but the drawing leaves out are not counted.
 A route without `readings` holds in every reading; a route may be limited to some of them:
 
     argument  the order drawn from the Qur'an's own arguments
@@ -14,6 +15,8 @@ A route without `readings` holds in every reading; a route may be limited to som
     athari    after Ibn Taymiyya and Ibn Abi al-Izz
     today     the first reading, for someone who meets the messenger only through transmission
 
+A route marked `partial` is one its chapter says does not go the whole way alone; it is still counted.
+`not_held_in` names readings that reject a step.
 `helped_by` names steps that make a step more plausible without being needed; it is not counted.
 
 Needs PyYAML.
@@ -179,15 +182,39 @@ def report(nodes, arguments):
             out.append(f"- **{i} {n['name']}** ({n['layer']}, {n['kind']}, known by {n['warrant']}{count}). {n['statement']}")
             for r in n["routes"]:
                 only = f" _({'; '.join(READINGS[x] for x in r['readings'])})_" if r.get("readings") else ""
-                out.append(f"  - {r['by']}: {', '.join(r['needs'])}{only}")
+                partial = f" _(partial: {r['partial']})_" if r.get("partial") else ""
+                out.append(f"  - {r['by']}: {', '.join(r['needs'])}{only}{partial}")
             if n.get("helped_by"):
                 out.append(f"  - made more plausible by, but not needing: {', '.join(n['helped_by'])}")
             if n.get("note"):
                 out.append(f"  - Note: {n['note']}")
     (ROOT / "docs" / "layers.md").write_text("\n".join(out) + "\n")
-    graph = [dict(n, arguments=behind[i], levels={r: levels[r][i] for r in READINGS}) for i, n in nodes.items()]
+    graph = [dict(n, arguments=behind[i], levels={r: levels[r].get(i) for r in READINGS}) for i, n in nodes.items()]
     (ROOT / "site" / "graph.js").write_text(
         "window.READINGS = " + json.dumps(READINGS) + ";\nwindow.GRAPH = " + json.dumps(graph, ensure_ascii=False) + ";\n")
+
+
+# How single authors reach "the Maker does not deceive" (Q09.md gives the citations): reading, and the routes each accepts.
+AUTHORS = {
+    "al-Ghazali": ("ashari", ["what is in the mind of one who knows cannot be false"]),
+    "al-Razi": ("ashari", ["deceit is a deficiency, and God has none"]),
+    "al-Maturidi": ("maturidi", ["deceit is wrong, and one who knows this and needs nothing does not do it"]),
+    "Ibn al-Humam": ("maturidi", ["deceit is a deficiency, and God has none"]),
+    "the *Sharh al-Usul al-Khamsa*": ("mutazili", ["deceit is wrong, and one who knows this and needs nothing does not do it"]),
+    "Ibn Taymiyya": ("athari", ["deceit is a deficiency, and God has none", "from wisdom"]),
+}
+
+
+def author_table(nodes):
+    rows = ["| Author | Moral knowledge (Q05) | Wrong is wrong for any agent (Q49) | God needs nothing (Q42) | God has no defect (Q46) |",
+            "|---|---|---|---|---|"]
+    for author, (reading, kept) in AUTHORS.items():
+        own = dict(nodes, Q09=dict(nodes["Q09"], routes=[r for r in nodes["Q09"]["routes"] if r["by"] in kept]))
+        assert len(own["Q09"]["routes"]) == len(kept), author
+        rows.append(f"| {author} | " + " | ".join(
+            "denied" if reading in nodes[s].get("not_held_in", []) else str(len(falls_with(own, reading, s)))
+            for s in ("Q05", "Q49", "Q42", "Q46")) + " |")
+    return "\n".join(rows)
 
 
 def fill_statement(nodes):
@@ -199,6 +226,8 @@ def fill_statement(nodes):
 
     if path.exists():
         path.write_text(re.sub(r"^\| ([^|]*)\((\w\d\d)\) \|[\d| ]+\|$", row, path.read_text(), flags=re.M))
+        path.write_text(re.sub(r"(?s)(<!-- authors -->\n).*?(\n<!-- /authors -->)",
+                               lambda m: m[1] + author_table(nodes) + m[2], path.read_text()))
 
 
 def main():
@@ -217,7 +246,8 @@ def main():
             if cycle:
                 errors.append(f"{r}: circle " + " -> ".join(cycle))
             else:
-                errors += [f"{r}: {i} cannot be reached" for i in set(nodes) - set(derive(nodes, r))]
+                errors += [f"{r}: {i} cannot be reached" for i in set(nodes) - set(derive(nodes, r))
+                           if r not in nodes[i].get("not_held_in", [])]
     if args.museum and not errors:
         errors += check_refs(nodes, arguments, args.museum)
     if errors:

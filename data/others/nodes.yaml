@@ -49,7 +49,7 @@
   routes:
   - by: analysis
     needs:
-    - Q03
+    - Q52
     - Q04
 - id: O05
   name: Five necessities the law protects
@@ -98,6 +98,7 @@
     needs:
     - Q01
     - Q02
+    partial: it reaches a written text within a generation or so of him; the last step back is by transmission
 - id: O09
   name: The proof from origination
   kind: conclusion
@@ -113,3 +114,15 @@
     needs:
     - Q03
     - Q04
+    - O10
+- id: O10
+  name: An endless past is impossible
+  kind: premise
+  warrant: reason
+  statement: A series of past events without a beginning could never have reached today.
+  note: The contested heart of the proof from origination. Ibn Taymiyya and the philosophers deny it for different
+    reasons.
+  routes:
+  - by: argued from what "endless" means
+    needs:
+    - Q02

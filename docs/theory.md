@@ -88,13 +88,13 @@ are lost if one is rejected?
 
 | Rejected | Qur'an's own arguments | Ash'ari | Maturidi | Mu'tazili | Athari | A reader today |
 |---|---|---|---|---|---|---|
-| People can perceive and understand (Q02) | 68 | 68 | 68 | 68 | 63 | 68 |
-| There is a Maker (Q10) | 47 | 43 | 47 | 47 | 48 | 42 |
-| He recited this text, claimed it, and challenged (Q08) | 33 | 42 | 35 | 34 | 39 | 33 |
-| God lacks nothing (Q42) | 38 | 0 | 3 | 38 | 39 | 38 |
-| No other hidden agent produced the text (Q38) | 30 | 38 | 31 | 31 | 35 | 30 |
-| The Maker does not deceive (Q09) | 30 | 37 | 31 | 31 | 35 | 30 |
-| People know good from harm (Q05) | 2 | 1 | 2 | 40 | 1 | 2 |
+| People can perceive and understand (Q02) | 78 | 77 | 78 | 78 | 77 | 78 |
+| There is a Maker (Q10) | 49 | 44 | 49 | 49 | 49 | 43 |
+| He recited this text, claimed it, and challenged (Q08) | 34 | 43 | 36 | 35 | 36 | 34 |
+| God needs nothing (Q42) | 39 | 0 | 4 | 39 | 39 | 3 |
+| No other hidden agent produced the text (Q38) | 30 | 38 | 31 | 31 | 31 | 30 |
+| The Maker does not deceive (Q09) | 30 | 37 | 31 | 31 | 31 | 30 |
+| People know good from harm (Q05) | 3 | 1 | 3 | 41 | 1 | 3 |
 
 Five things can be read from this.
 

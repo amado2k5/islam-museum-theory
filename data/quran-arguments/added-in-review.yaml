@@ -155,3 +155,97 @@
   - '81:29'
   root: oneness_of_creator
   note: Added in the review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR11
+  node: Q45
+  name: Everything ends at your Lord
+  claim: The search for what things come from ends with God, who is first and last.
+  premises:
+  - 'stated: to Him is the end of all'
+  - 'assumed: a chain of dependence must end somewhere'
+  verses:
+  - '53:42'
+  - '57:3'
+  root: oneness_of_creator
+  note: Added in the review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR12
+  node: Q46
+  name: Far above what they ascribe
+  claim: God is holy and sound, beyond the faults people attach to Him.
+  premises:
+  - 'stated: He is free of what they ascribe'
+  - 'assumed: what is ascribed would be a defect'
+  verses:
+  - '59:23'
+  - 37:180
+  root: oneness_of_creator
+  note: Added in the review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR13
+  node: Q47
+  name: You have not done it, and will not
+  claim: After calling on opponents to bring a sura like it, the text says that they have not and will not.
+  premises:
+  - 'stated: they have not done it'
+  - 'assumed: they knew of the challenge and wished to meet it'
+  verses:
+  - '2:23'
+  - '2:24'
+  - 17:88
+  root: revelation
+  note: Added in the review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR14
+  node: Q48
+  name: Deliver what was sent down to you
+  claim: If he did not pass on the message he would have failed it; and had he invented anything, he would have
+    been cut off.
+  premises:
+  - 'stated: he is told to deliver all of it'
+  - 'stated: he does not speak from desire'
+  - 'assumed: he did as he was told'
+  verses:
+  - 5:67
+  - '53:3'
+  - '53:4'
+  - '69:44'
+  - '69:45'
+  - '69:46'
+  root: revelation
+  note: Added in the review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR15
+  node: Q49
+  name: How do you judge?
+  claim: Treating those who submit like the guilty is put to the hearer as an absurdity, and God is said never to
+    command indecency.
+  premises:
+  - 'stated: God does not command what is shameful'
+  - 'assumed: the hearer''s sense of wrong applies to what God would do'
+  verses:
+  - '68:35'
+  - '68:36'
+  - '7:28'
+  root: moral_order
+  note: Added in the review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR16
+  node: Q51
+  name: Whoever wills, let him believe
+  claim: People are shown the way and told that they may be thankful or not.
+  premises:
+  - 'stated: the way has been shown'
+  - 'assumed: those addressed can take it or leave it'
+  verses:
+  - '18:29'
+  - '76:3'
+  root: moral_order
+  note: Added in the review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR17
+  node: Q52
+  name: Had He willed, He could have made it still
+  claim: The shadow could have stood still, and night or day could have gone on without end.
+  premises:
+  - 'stated: things could have been arranged otherwise'
+  - 'stated: God arranged them as they are'
+  verses:
+  - '25:45'
+  - 28:71
+  - 28:72
+  root: oneness_of_creator
+  note: Added in the review of 20 December 2026; verses read in the frozen text and its English translation.
