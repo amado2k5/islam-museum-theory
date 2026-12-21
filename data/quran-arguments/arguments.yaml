@@ -90,7 +90,7 @@
   needs_independent_premise: false
   note: Voiced as the reflection of people of understanding rather than as a direct argument.
 - id: QA006
-  node: Q23
+  node: Q37
   name: Produce a chapter like it
   claim: If you doubt that the text is from God, produce one chapter like it with any helpers; failure shows its
     source.
@@ -107,7 +107,7 @@
   needs_independent_premise: true
   note: Exegetes differ on what the inimitability consists in (language, content, or both).
 - id: QA007
-  node: Q01
+  node: Q23
   name: Freedom from incongruity
   claim: A text from other than God would contain much inconsistency; reflection shows it does not.
   premises:
@@ -238,7 +238,7 @@
   note: 3:183 is addressed to a group among earlier-scripture people; 2:118 is read by some as about idolaters,
     by others about scripture-holders.
 - id: QA013
-  node: Q23
+  node: Q44
   name: Signs as credentials
   claim: A sign that humans cannot produce authenticates the one who brings it or is appointed.
   premises:
@@ -521,7 +521,7 @@
   needs_independent_premise: true
   note: Also reaches hypocrites (4:60). Some targets are ancestors' acts attributed to the group.
 - id: QA028
-  node: Q24
+  node: Q43
   name: Partial acceptance is incoherent
   claim: One cannot consistently accept some revelation or messengers and reject others from the same source.
   premises:
@@ -626,7 +626,7 @@
   needs_independent_premise: false
   note: 3:19 and 3:85 state the conclusion rather than argue for it.
 - id: QA034
-  node: Q23
+  node: Q24
   name: God is witness
   claim: The truth of oneness and of the messenger is attested by God himself, with angels and people of knowledge.
   premises:
@@ -681,7 +681,7 @@
   root: revelation
   needs_independent_premise: true
 - id: QA037
-  node: Q24
+  node: Q43
   name: Obeying the messenger follows from loving God
   claim: If one believes in and loves God, one follows and obeys the messenger, since obeying him is obeying God.
   premises:
@@ -700,7 +700,7 @@
   root: revelation
   needs_independent_premise: true
 - id: QA038
-  node: Q24
+  node: Q43
   name: Revelation settles human differences
   claim: Because people differ, God sent messengers and scripture to judge between them.
   premises:
@@ -779,7 +779,7 @@
   needs_independent_premise: false
   note: Much of it states purpose rather than argues; 2:214 and 3:142 are rhetorical questions.
 - id: QA042
-  node: Q30
+  node: Q17
   name: Misfortune comes from your own acts
   claim: Blaming God or the messenger for a setback is wrong, since it came through one's own conduct.
   premises:
@@ -899,7 +899,7 @@
   needs_independent_premise: false
   note: A recurring closing formula ('Allah is Knower/Seer') gives the same reason for many rulings.
 - id: QA047
-  node: Q13
+  node: Q42
   name: Disbelief harms God not at all
   claim: God needs nothing from people, so refusal and ingratitude only harm the refuser.
   premises:
@@ -1590,7 +1590,7 @@
   needs_independent_premise: true
   note: Some of these are narration or statement; the argumentative force is precedent.
 - id: QA082
-  node: Q23
+  node: Q39
   name: Who revealed the book of Moses
   claim: The denial that God reveals anything to a human being is refuted by the book Moses brought.
   premises:
@@ -1623,7 +1623,7 @@
   root: revelation
   needs_independent_premise: true
 - id: QA084
-  node: Q23
+  node: Q24
   name: God is the witness
   claim: God Himself, with the angels, testifies to what He has revealed.
   premises:
@@ -1780,7 +1780,7 @@
   root: revelation
   needs_independent_premise: true
 - id: QA091
-  node: Q23
+  node: Q44
   name: Signs given to Moses defeat sorcery
   claim: The staff swallowed the illusion, and the experts in magic believed despite threats.
   premises:
@@ -1825,7 +1825,7 @@
   needs_independent_premise: true
   note: Addressed also to the Prophet.
 - id: QA093
-  node: Q24
+  node: Q43
   name: Judge by what God revealed
   claim: Each community should judge by its revelation; seeking another judgement is inconsistent, for none judges
     better than God.
@@ -2426,7 +2426,7 @@
   note: Exegetes commonly disagree whether the sought way is one of rivalry or of drawing near to Him; only the
     first reading gives a proof of oneness.
 - id: QA122
-  node: Q12
+  node: Q42
   name: A son implies need
   claim: Allah has no need of a son, for everything already belongs to Him, and those who say otherwise have no
     warrant.
@@ -2973,7 +2973,7 @@
   root: oneness_of_creator
   needs_independent_premise: false
 - id: QA148
-  node: Q30
+  node: Q40
   name: True and false like water and foam; good and bad tree
   claim: Truth endures and benefits while falsehood passes like scum; a good word is a rooted fruitful tree and
     a bad one is uprooted.
@@ -2993,7 +2993,7 @@
   needs_independent_premise: true
   note: 14:18 likens the works of deniers to ashes in wind.
 - id: QA149
-  node: Q30
+  node: Q40
   name: Building on a crumbling edge
   claim: What is founded on duty to God is better than what is founded on a collapsing brink, shown by the mosque
     built to cause division.
@@ -3118,7 +3118,7 @@
   root: revelation
   needs_independent_premise: false
 - id: QA155
-  node: Q23
+  node: Q37
   name: Challenge to produce its like
   claim: If the Qur'an were invented, others could produce one surah or ten like it; even humans and jinn together
     cannot, so it is from God.
@@ -3139,7 +3139,7 @@
   note: Needs an independent, checkable premise of inimitability. 11:14 draws from failure both divine origin and
     that there is no god but Him. 13:31 is sometimes read with these.
 - id: QA156
-  node: Q08
+  node: Q36
   name: A lifetime without it before
   claim: The messenger lived a whole life among them without reciting such a thing, so its sudden appearance is
     not his own doing.
@@ -3188,7 +3188,7 @@
   needs_independent_premise: true
   note: Depends on facts about a particular person.
 - id: QA159
-  node: Q08
+  node: Q36
   name: He asks no wage
   claim: A messenger who seeks no payment or worldly gain, and does himself what he asks of others, has no motive
     to deceive.
@@ -3230,7 +3230,7 @@
   needs_independent_premise: true
   note: Some of these verses rebuke or reassure the messenger more than they argue.
 - id: QA161
-  node: Q23
+  node: Q24
   name: God and those with scripture are witnesses
   claim: God suffices as witness, and those who know the earlier scripture recognise and confirm what is revealed.
   premises:
@@ -3312,7 +3312,7 @@
   needs_independent_premise: true
   note: Explains why no sign is given; it does not itself prove the message.
 - id: QA164
-  node: Q23
+  node: Q44
   name: Magic does not prosper
   claim: Calling the truth magic fails, since magicians do not succeed and God makes their work vain.
   premises:
@@ -3330,7 +3330,7 @@
   needs_independent_premise: true
   note: Rests on the reported event with Moses.
 - id: QA165
-  node: Q24
+  node: Q43
   name: Scripture sent to settle differences and guide
   claim: Humanity was one and fell to differing, so a clear book in the people's own tongue was needed to explain,
     guide and heal.
@@ -3428,7 +3428,7 @@
   needs_independent_premise: true
   note: Historical premise.
 - id: QA169
-  node: Q13
+  node: Q42
   name: Turning away cannot harm God
   claim: If people reject or are ungrateful, God can replace them with others and loses nothing.
   premises:
@@ -4169,7 +4169,7 @@
   needs_independent_premise: true
   note: 23:24-47 and 26 report the objection; the answer is chiefly 21:7-8 and 25:20.
 - id: QA200
-  node: Q08
+  node: Q36
   name: The messenger seeks no reward
   claim: A messenger who asks no payment has no self-interested motive to deceive.
   premises:
@@ -4189,7 +4189,7 @@
   needs_independent_premise: true
   note: The inference about motive is implicit in most of these verses.
 - id: QA201
-  node: Q08
+  node: Q36
   name: Known character and no madness
   claim: People know their messenger, he is not mad, and what he brings is truth, so rejection is not justified.
   premises:
@@ -4319,7 +4319,7 @@
   root: revelation
   needs_independent_premise: true
 - id: QA207
-  node: Q23
+  node: Q37
   name: Bring a better scripture
   claim: If the deniers are truthful let them bring a scripture from God that guides better; failure shows they
     follow desire.
@@ -4337,7 +4337,7 @@
   needs_independent_premise: true
   note: Differs from the challenges elsewhere to produce a like text; here the demand is for better guidance.
 - id: QA208
-  node: Q23
+  node: Q37
   name: The scripture is sign enough; demanded miracles would not convert
   claim: 'More portents are not needed: earlier peoples saw them and disbelieved, and the recited scripture suffices.'
   premises:
@@ -4363,7 +4363,7 @@
   needs_independent_premise: true
   note: '26:198-199 is read variously: non-Arab recipient or non-Arabic text.'
 - id: QA209
-  node: Q23
+  node: Q44
   name: Signs overcome magic and experts concede
   claim: Moses' signs were unlike sorcery, and the sorcerers themselves believed even under threat.
   premises:
@@ -4489,7 +4489,7 @@
   needs_independent_premise: true
   note: Needs the premise of a lasting hereafter.
 - id: QA214
-  node: Q30
+  node: Q40
   name: Deeds without faith come to nothing
   claim: Effort that rejects God and the meeting with him is like a mirage or scattered dust.
   premises:
@@ -4905,7 +4905,7 @@
   needs_independent_premise: true
   note: Needs the moral premise that gratitude is owed to a benefactor.
 - id: QA233
-  node: Q16
+  node: Q42
   name: Thanks profits the thanker, God needs nothing
   claim: Gratitude and goodness benefit the person who shows them, not God, so refusal harms only oneself.
   premises:
@@ -5386,7 +5386,7 @@
   needs_independent_premise: true
   note: Historical report plus moral premise.
 - id: QA257
-  node: Q30
+  node: Q17
   name: Harm follows human deeds
   claim: Calamity and corruption arise from what people do, so that they may turn back.
   premises:
@@ -5550,7 +5550,7 @@
   needs_independent_premise: false
   note: '29:56-57: the wide earth and certain death give reason not to compromise worship.'
 - id: QA264
-  node: Q08
+  node: Q36
   name: Messenger seeks no fee
   claim: One who asks nothing for himself has no motive of gain and should be heeded.
   premises:
@@ -5567,7 +5567,7 @@
   needs_independent_premise: true
   note: Needs a premise about witness credibility.
 - id: QA265
-  node: Q08
+  node: Q36
   name: 'Reflect: your companion is not mad'
   claim: Calm reflection, alone or in pairs, shows the warner is neither insane nor a fabricator.
   premises:
@@ -5600,7 +5600,7 @@
   needs_independent_premise: true
   note: 32:3 is mostly counter-assertion; exegetes read 42:24 in differing ways.
 - id: QA267
-  node: Q08
+  node: Q36
   name: Messenger had no prior craft of it
   claim: He was taught no poetry and did not know scripture or faith before, so the message is not his own composition.
   premises:
@@ -5715,7 +5715,7 @@
   needs_independent_premise: true
   note: Needs historical fulfilment. The text states the promise; the evidential use is drawn by exegetes.
 - id: QA273
-  node: Q21
+  node: Q24
   name: Signs still to come
   claim: Further signs on the horizons and in themselves will make the truth plain.
   premises:
@@ -6553,7 +6553,7 @@
   needs_independent_premise: true
   note: Exegetes read it as a specific challenge to particular contemporaries, some as a mutual imprecation.
 - id: QA303
-  node: Q23
+  node: Q37
   name: Produce speech like it
   claim: If the messenger invented the Qur'an, let the deniers produce speech like it.
   premises:
@@ -6601,7 +6601,7 @@
   note: '51:52-53: the same charge against every messenger is put down to shared obstinacy, not handed-down knowledge.
     Much of this is denial backed by oath.'
 - id: QA305
-  node: Q23
+  node: Q44
   name: An invention would have been cut off
   claim: Had the messenger forged sayings about God, God would have seized him and none could have prevented it.
   premises:
@@ -6645,7 +6645,7 @@
   root: revelation
   needs_independent_premise: true
 - id: QA307
-  node: Q08
+  node: Q36
   name: No fee asked and no self-interest
   claim: The messenger asks no payment and is not greedy for the unseen, so the rejection cannot be excused and
     the motive is not gain.
@@ -7009,7 +7009,7 @@
   needs_independent_premise: true
   note: 107 ties denial of religion to treatment of orphan and needy. 47:4 states that conflict is a test.
 - id: QA323
-  node: Q16
+  node: Q42
   name: God needs nothing; generosity benefits the giver
   claim: God is not enriched or harmed by people; obedience and spending serve themselves, and he can replace them.
   premises:

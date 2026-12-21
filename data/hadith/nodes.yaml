@@ -9,7 +9,7 @@
   routes:
   - by: the text commands it, and it reaches us by report
     needs:
-    - Q24
+    - Q43
     - H15
   verses:
   - 4:80
@@ -21,11 +21,15 @@
   statement: A deed is weighed by its intention, and the soundness of the heart and the guarding of the tongue govern
     the rest.
   hadith:
-  - muslim 1904
+  - muslim 2564
   routes:
-  - by: reported
+  - by: reported in hadith
     needs:
     - H01
+  - by: stated directly in the Qur'an
+    needs:
+    - Q43
+  note: The report on intentions is Bukhari 1 and Muslim 1907.
 - id: H03
   name: Three levels and five supports
   kind: report
@@ -81,9 +85,13 @@
   hadith:
   - muslim 2759
   routes:
-  - by: reported
+  - by: reported in hadith
     needs:
     - H01
+    - Q32
+  - by: stated directly in the Qur'an
+    needs:
+    - Q43
     - Q32
 - id: H08
   name: Decree is written and effort still required
@@ -108,10 +116,12 @@
   note: Some reports argue from the inborn disposition, lost and needing recall, to the sending of messengers (support
     for Q22).
   routes:
-  - by: reported, and felt
+  - by: reported in hadith
     needs:
     - H01
-    - Q05
+  - by: stated directly in the Qur'an
+    needs:
+    - Q43
 - id: H10
   name: The social rules in detail
   kind: practice
@@ -123,9 +133,13 @@
   - muslim 45
   - muslim 49
   routes:
-  - by: reported
+  - by: reported in hadith
     needs:
     - H01
+    - Q29
+  - by: stated directly in the Qur'an
+    needs:
+    - Q43
     - Q29
 - id: H11
   name: Worship in detail and what it does
@@ -136,9 +150,13 @@
   - muslim 1015
   - muslim 667
   routes:
-  - by: reported
+  - by: reported in hadith
     needs:
     - H01
+    - Q28
+  - by: stated directly in the Qur'an
+    needs:
+    - Q43
     - Q28
 - id: H12
   name: More about God
@@ -151,9 +169,14 @@
   note: One report gives a further ground for sending messengers, that God loves to leave no excuse (support for
     Q18).
   routes:
-  - by: reported
+  - by: reported in hadith
     needs:
     - H01
+    - Q12
+    - Q34
+  - by: stated directly in the Qur'an
+    needs:
+    - Q43
     - Q12
     - Q34
 - id: H13
@@ -211,9 +234,13 @@
   - Abu Dawud 4681
   note: Numbers are those of the data file.
   routes:
-  - by: reported
+  - by: reported in hadith
     needs:
     - H01
+    - Q16
+  - by: stated directly in the Qur'an
+    needs:
+    - Q43
     - Q16
 - id: H17
   name: Knowledge is sought and passed on

@@ -8,9 +8,11 @@ A step has one or more ROUTES. Everything a route needs is required; any one rou
 A route without `readings` holds in every reading; a route may be limited to some of them:
 
     argument  the order drawn from the Qur'an's own arguments
-    ashari    obligation, justice and wisdom known by report (after al-Ghazali's al-Mustasfa and al-Razi's commentary)
-    athari    the inborn disposition is itself a route to the Maker (after Ibn Taymiyya and Ibn Abi al-Izz)
-    today     the argument reading, for someone who meets the messenger only through transmission
+    ashari    after al-Juwayni, al-Ghazali, al-Razi and al-Iji
+    maturidi  after al-Maturidi, Abu al-Mu'in al-Nasafi and Ibn al-Humam
+    mutazili  after the Sharh al-Usul al-Khamsa and al-Zamakhshari; the Imami works read follow nearly the same order
+    athari    after Ibn Taymiyya and Ibn Abi al-Izz
+    today     the first reading, for someone who meets the messenger only through transmission
 
 `helped_by` names steps that make a step more plausible without being needed; it is not counted.
 
@@ -28,13 +30,15 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 LAYERS = ["quran", "hadith", "others"]
 READINGS = {
     "argument": "The Qur'an's own arguments",
-    "ashari": "Ash'ari ordering",
-    "athari": "Athari ordering",
+    "ashari": "Ash'ari",
+    "maturidi": "Maturidi",
+    "mutazili": "Mu'tazili",
+    "athari": "Athari",
     "today": "A reader today",
 }
 KINDS = {"condition", "starting-point", "premise", "conclusion", "report", "practice", "goal"}
 WARRANTS = {"reason", "experience", "history", "revelation"}
-MAKER, HINGE, GOAL = "Q10", "Q24", "Q40"
+MAKER, CLAIM, HINGE, TRUE, GOAL = "Q10", "Q08", "Q24", "Q43", "Q40"
 
 
 def load():
@@ -160,7 +164,7 @@ def report(nodes, arguments):
            "| Step | " + " | ".join(READINGS.values()) + " |", "|---|" + "---|" * len(READINGS)]
     for i in sorted(nodes, key=lambda i: -max(len(lost[r][i]) for r in READINGS))[:18]:
         out.append(f"| {i} {nodes[i]['name']} | " + " | ".join(str(len(lost[r][i])) for r in READINGS) + " |")
-    for target in (MAKER, HINGE, GOAL):
+    for target in (MAKER, HINGE, TRUE, GOAL):
         out += ["", f"## What cannot be missing for {target} ({nodes[target]['name']})", ""]
         for r, label in READINGS.items():
             need = [i for i in nodes if target in lost[r][i]]

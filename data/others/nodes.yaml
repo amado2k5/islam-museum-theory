@@ -38,15 +38,13 @@
     - Q02
   note: Read in the opening of the translation only.
 - id: O04
-  name: Proofs from possibility and origination
+  name: The proof from possibility
   kind: conclusion
   warrant: reason
-  statement: Theologians and philosophers restate the step to a Maker as what could be otherwise needing a cause
-    that could not.
-  note: A route to Q10. al-Ghazali outlines it in al-Mustasfa; Ibn Taymiyya (Dar' al-ta'arud) denies that faith
-    needs it.
+  statement: What could be otherwise needs a cause, and all such things together need one that could not be otherwise.
+  note: Ibn Sina's proof, taken up by later theologians. It does not need the world to have begun.
   sources:
-  - work/al-mustasfa
+  - work/al-iqtisad-fil-itiqad
   routes:
   - by: analysis
     needs:
@@ -82,21 +80,6 @@
     - O03
   helped_by:
   - Q27
-- id: O07
-  name: A sign beyond human power confirms a claimed messenger
-  kind: premise
-  warrant: reason
-  statement: Theologians state a step the chain uses silently, that whoever can do all things would not confirm
-    a false claimant with such a sign.
-  note: al-Ghazali's way of showing a messenger's truth (al-Mustasfa). The unmatched text is itself taken as such
-    a sign.
-  sources:
-  - work/al-mustasfa
-  routes:
-  - by: analysis
-    needs:
-    - Q13
-    - Q09
 - id: O08
   name: The text we have is the text he recited
   kind: premise
@@ -108,3 +91,17 @@
   - by: by mass transmission and early copies
     needs:
     - O02
+- id: O09
+  name: The proof from origination
+  kind: conclusion
+  warrant: reason
+  statement: What begins has a cause; the world is never free of things that begin, and an endless past is impossible;
+    so the world began and has a cause.
+  note: The usual kalam proof. Ibn Taymiyya (Dar' al-ta'arud) denies that faith needs it.
+  sources:
+  - work/al-iqtisad-fil-itiqad
+  routes:
+  - by: analysis
+    needs:
+    - Q03
+    - Q04

@@ -5,7 +5,7 @@
 """
 import copy
 
-from check import GOAL, HINGE, MAKER, READINGS, derive, falls_with, load, routes_in
+from check import GOAL, HINGE, MAKER, READINGS, CLAIM, falls_with, load
 
 nodes, _ = load()
 total = len(nodes) - 1
@@ -16,15 +16,15 @@ print("Needed for the final step in every reading:",
       ", ".join(i for i in nodes if all(GOAL in falls_with(nodes, r, i) for r in READINGS)))
 
 maker = falls_with(nodes, "argument", MAKER)
-text = falls_with(nodes, "argument", "Q23")
-print(f"\nReject the Maker: {len(maker)} of {total} fall. Reject the evidence for the text: {len(text)} fall.",
-      f"Both hold up {len(maker & text)}. Only the Maker: {len(maker - text)}. Only the text: {len(text - maker)}.")
-print("Does the evidence for the text need the Maker?", "yes" if "Q23" in maker else "no")
-print("Does the Maker need the evidence for the text?", "yes" if MAKER in text else "no")
+text = falls_with(nodes, "argument", CLAIM)
+print(f"\nReject the Maker: {len(maker)} of {total} fall. Reject that he recited the text and made the claim: {len(text)} fall.",
+      f"Both hold up {len(maker & text)}. Only the Maker: {len(maker - text)}. Only that: {len(text - maker)}.")
+print("Does that need the Maker?", "yes" if CLAIM in maker else "no")
+print("Does the Maker need it?", "yes" if MAKER in text else "no")
 
 print("\nSensitivity: with any one arrow removed, how many steps fall with each of these (lowest to highest):")
 for reading in READINGS:
-    seen = {i: [] for i in (MAKER, "Q23", HINGE, "Q05")}
+    seen = {i: [] for i in (MAKER, CLAIM, HINGE, "Q05")}
     trials = 0
     for i in nodes:
         for k, route in enumerate(nodes[i]["routes"]):

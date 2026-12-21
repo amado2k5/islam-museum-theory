@@ -84,14 +84,15 @@
     - Q02
     - Q05
 - id: Q08
-  name: Facts about the messenger and the text
+  name: He recited this text, claimed it was from God, and challenged others to match it
   kind: premise
   warrant: history
   verses:
-  - '10:16'
-  - '29:48'
-  statement: He was known to his people for forty years, had not written scripture, asked no fee; the text was offered
-    openly with a challenge.
+  - 7:158
+  - '10:38'
+  - '52:33'
+  statement: A man known to history recited this text, said that God had sent him with it, and openly challenged
+    opponents to produce its like.
   routes:
   - by: witnessed by those present
     needs:
@@ -99,6 +100,8 @@
     readings:
     - argument
     - ashari
+    - maturidi
+    - mutazili
     - athari
   - by: received by mass transmission
     needs:
@@ -114,21 +117,43 @@
   - 4:87
   - 4:122
   statement: What the Maker says, or confirms, is true.
-  note: 'The hidden premise of the hinge: without it, a message could come from God and still not be true. The two
-    verses state it, but quoting them as proof would be circular. Whether it can be known without first knowing
-    good from evil is the point on which the schools'' orderings part; the Ash''ari route here is from general knowledge
-    and still needs a page citation.'
+  note: Without this a message could come from God and not be true. Most scholars of every school can reach it without
+    first settling whether reason knows good and evil, by the argument that deceit is a deficiency and God lacks
+    nothing; al-Iji doubts that the two can be kept apart.
   routes:
-  - by: a just and merciful maker does not deceive
+  - by: deceit is a deficiency, and God lacks nothing
     needs:
-    - Q15
+    - Q42
     readings:
     - argument
+    - ashari
+    - maturidi
     - athari
     - today
-  - by: deceit is a deficiency, and the Maker has none
+  - by: deceit is wrong, and one who knows this and needs nothing does not do it
     needs:
     - Q13
+    - Q42
+    - Q05
+    readings:
+    - argument
+    - maturidi
+    - mutazili
+    - today
+  - by: from wisdom
+    needs:
+    - Q14
+    readings:
+    - athari
+  - by: what is in the mind of one who knows cannot be false
+    needs:
+    - Q13
+    - Q39
+    readings:
+    - ashari
+  - by: on the word of one already known to be sent
+    needs:
+    - Q24
     readings:
     - ashari
 - id: Q10
@@ -145,19 +170,35 @@
     needs:
     - Q03
     - Q04
-  - by: by the inborn disposition, unless obstructed
+  - by: from the proof of origination
+    needs:
+    - O09
+    readings:
+    - ashari
+    - maturidi
+    - mutazili
+    - today
+    layer: others
+  - by: from the proof of possibility
+    needs:
+    - O04
+    readings:
+    - ashari
+    - today
+    layer: others
+  - by: by the inborn disposition, unless it is spoiled
     needs:
     - Q06
     readings:
     - athari
-  - by: from possibility and origination
+  - by: a sign can show the Maker and the messenger together
     needs:
-    - O04
+    - Q08
+    - Q37
+    - Q38
     readings:
-    - argument
-    - ashari
-    - today
-    layer: others
+    - maturidi
+    - athari
   helped_by:
   - Q06
 - id: Q11
@@ -169,13 +210,20 @@
   - 23:91
   statement: Two independent gods would wreck the order; there is one Lord.
   routes:
-  - by: from the order of the world
+  - by: two with total power would hinder each other, and the world is ordered
     needs:
-    - Q10
+    - Q13
     - Q03
-  - by: by report, since the proof of the messenger does not rest on it
+  - by: what cannot be otherwise cannot be two
     needs:
-    - Q24
+    - O04
+    readings:
+    - ashari
+    - today
+    layer: others
+  - by: reported, since the proof of the messenger does not rest on it
+    needs:
+    - Q43
 - id: Q12
   name: Nothing else is divine
   kind: conclusion
@@ -189,6 +237,9 @@
   - by: what creates nothing and answers to another is not divine
     needs:
     - Q11
+  - by: reported
+    needs:
+    - Q43
 - id: Q13
   name: The Maker knows all and can do all
   kind: conclusion
@@ -213,17 +264,19 @@
   - '44:38'
   statement: Creation is not play; it has a purpose.
   routes:
-  - by: one who knows and can do all, and orders the world, does not act in vain
+  - by: only need or ignorance leads to pointless acts
     needs:
     - Q13
-    - Q03
+    - Q42
     readings:
     - argument
+    - maturidi
+    - mutazili
     - athari
     - today
-  - by: by report
+  - by: reported
     needs:
-    - Q24
+    - Q43
     readings:
     - ashari
   note: al-Razi denies that God's acts have aims in the human sense, so for his school this rests on report.
@@ -236,17 +289,24 @@
   - '68:35'
   statement: A wise Maker does not wrong anyone or treat the good and the wrongdoer alike.
   routes:
-  - by: a wise maker does not do what is known to be wrong
+  - by: one who knows wrong as wrong, and needs nothing, does none
     needs:
-    - Q14
+    - Q13
+    - Q42
     - Q05
     readings:
     - argument
-    - athari
+    - maturidi
+    - mutazili
     - today
-  - by: by report
+  - by: from wisdom
     needs:
-    - Q24
+    - Q14
+    readings:
+    - athari
+  - by: reported
+    needs:
+    - Q43
     readings:
     - ashari
 - id: Q16
@@ -266,12 +326,13 @@
     - Q05
     readings:
     - argument
-    - athari
+    - maturidi
+    - mutazili
     - today
   - by: owed because commanded
     needs:
     - Q12
-    - Q24
+    - Q43
 - id: Q17
   name: Each person is responsible for what they choose
   kind: conclusion
@@ -287,12 +348,13 @@
     - Q05
     readings:
     - argument
-    - athari
+    - maturidi
+    - mutazili
     - today
   - by: answerable because addressed by revelation
     needs:
     - Q02
-    - Q24
+    - Q43
   note: The Ash'ari and other schools explain human choice alongside divine decree differently.
 - id: Q18
   name: No one is judged unwarned
@@ -312,11 +374,10 @@
     - Q20
     readings:
     - argument
-    - athari
     - today
-  - by: 'by report: it is what God has done'
+  - by: 'reported: it is what God has done'
     needs:
-    - Q24
+    - Q43
 - id: Q19
   name: Raising the dead is possible
   kind: conclusion
@@ -359,9 +420,10 @@
     needs:
     - Q19
     - Q20
-  - by: reported
+  - by: reported, and possible
     needs:
-    - Q24
+    - Q19
+    - Q43
 - id: Q22
   name: God guides through human messengers
   kind: conclusion
@@ -371,67 +433,76 @@
   - 4:165
   statement: The warning comes through human messengers, whom people can hear and follow.
   routes:
-  - by: guidance is due before judgment
+  - by: warning is due before judgment
     needs:
     - Q18
     readings:
     - argument
-    - athari
     - today
-  - by: by report
+  - by: people need guidance and a wise Maker does not leave them without it
     needs:
-    - Q24
+    - Q14
+    readings:
+    - maturidi
+    - athari
+  - by: guidance is a help that is owed
+    needs:
+    - Q15
+    readings:
+    - mutazili
+  - by: reported
+    needs:
+    - Q43
   note: The hinge does not need this step, only that sending is possible (Q13). Expecting guidance makes the hinge
     more plausible.
 - id: Q23
-  name: The text is not his own work
+  name: Muhammad did not compose it
   kind: conclusion
   warrant: history
   verses:
   - '10:16'
   - 4:82
   - '2:23'
-  statement: The unmatched text, its coherence, its agreement with earlier scripture, and what was known of him
-    and his lack of self-interest show that he did not invent it.
+  statement: What was known of him, and the text itself, tell against his having made it up, knowingly or not.
   routes:
-  - by: from the evidence, judged by those who understand the text
+  - by: from what was known of him
     needs:
     - Q08
+    - Q36
     - Q01
-    - Q33
-    readings:
-    - argument
-    - ashari
-    - athari
-  - by: from the evidence, judged on the text as it has reached us
+  - by: because no human being could have
     needs:
-    - Q08
-    - Q01
-    - Q33
-    - O08
-    readings:
-    - today
-    layer: others
-  note: Rests on evidence only. It does not need the Maker, and by itself says only what the text is not.
+    - Q37
+  note: Sincerity rules out lying, not error; the case against error rests on the whole pattern of his life and
+    on the text.
 - id: Q24
-  name: The Qur'an is from God, so he is His messenger
+  name: He was sent, and the text is from God
   kind: conclusion
   warrant: history
   verses:
-  - 4:82
   - 26:192
-  statement: The text is revelation, which makes the one who brought it a truthful messenger, to be followed.
-  note: 'Where the two halves of the testimony of faith meet: that there is no god but God, and that Muhammad is
-    His messenger. Commentators such as al-Razi argue from the text to the messenger.'
+  - 4:166
+  - '13:43'
+  statement: The text comes from none of the created sources, it appeared with his claim to be sent, and so God
+    has confirmed him as His messenger.
+  note: Where the two halves of the testimony of faith meet. Best described as an inference to the best explanation,
+    whose strength varies with what one already grants, or, for many theologians, as certain once the sign is recognised.
   routes:
-  - by: it is not his own work, the Maker is able to send it, and the Maker does not deceive
+  - by: 'by the sign: from no created source, and answering his claim'
+    needs:
+    - Q08
+    - Q37
+    - Q38
+    - Q39
+    - Q44
+  - by: 'by the man: neither lying nor deceived in what he claimed'
     needs:
     - Q23
-    - Q13
-    - Q09
+    - Q36
+    - Q39
   helped_by:
   - Q22
-  - O07
+  - Q25
 - id: Q25
   name: One religion through all the prophets
   kind: report
@@ -444,7 +515,7 @@
   routes:
   - by: reported
     needs:
-    - Q24
+    - Q43
 - id: Q26
   name: Belief in the unseen
   kind: report
@@ -452,11 +523,12 @@
   verses:
   - 2:285
   - 4:136
-  statement: Angels, books, messengers, the Last Day and divine measure are believed on the report.
+  statement: Angels, scriptures, messengers and the Last Day are believed on the report; divine measure is added
+    in the report of Gabriel.
   routes:
   - by: reported
     needs:
-    - Q24
+    - Q43
 - id: Q27
   name: Commands are wise and serve people
   kind: conclusion
@@ -468,11 +540,11 @@
   routes:
   - by: commanded by one who is wise and just
     needs:
-    - Q24
+    - Q43
     - Q15
   - by: by induction from the reasons the text itself gives
     needs:
-    - Q24
+    - Q43
 - id: Q28
   name: Acts of worship
   kind: practice
@@ -485,7 +557,7 @@
   - by: worship is owed, and revelation gives its form
     needs:
     - Q16
-    - Q24
+    - Q43
   note: This gives the duty and its purposes. The exact form of each act is learned from the messenger (H01).
 - id: Q29
   name: Justice and care among people
@@ -497,9 +569,9 @@
   - 4:135
   statement: Honest dealing, care for the weak, family duty, restraint in conflict and brotherhood.
   routes:
-  - by: commanded
+  - by: reported
     needs:
-    - Q24
+    - Q43
   helped_by:
   - Q05
 - id: Q30
@@ -518,7 +590,7 @@
     - Q07
   - by: reported
     needs:
-    - Q24
+    - Q43
 - id: Q31
   name: History shows the pattern
   kind: report
@@ -530,7 +602,13 @@
   routes:
   - by: reported; the ruins are visible, their cause is not
     needs:
-    - Q24
+    - Q43
+  - by: offered to doubters as precedents they already know
+    needs:
+    - Q01
+    - Q02
+  note: The second route only gives a warning, not proof. Ibn Abi al-Izz also argues the other way, from this history
+    to the truth of the messengers.
 - id: Q32
   name: Forgiveness stays open
   kind: conclusion
@@ -540,9 +618,9 @@
   - 4:110
   statement: A person who turns back is forgiven; despair is not allowed.
   routes:
-  - by: reported; reason can hope for mercy but not count on it
+  - by: reported
     needs:
-    - Q24
+    - Q43
   note: Mu'tazili scholars also hold that a just God must accept sincere repentance.
 - id: Q33
   name: The text can be understood
@@ -579,7 +657,121 @@
     - Q11
   - by: reported
     needs:
-    - Q24
+    - Q43
+- id: Q35
+  name: God and people are bound by a covenant
+  kind: report
+  warrant: revelation
+  verses:
+  - 7:172
+  - '2:40'
+  - 36:60
+  - '48:10'
+  - '6:12'
+  statement: God has undertaken to act towards people in stated ways, and people have acknowledged Him as Lord and
+    owe Him faithfulness.
+  note: R. W. Gwynne holds that all the Qur'an's arguments rest, directly or at a remove, on the covenant (2004,
+    p. 205). That is a claim about where the text gets its premises and obligations. In the order of knowing it
+    needs a known Creator, a sense that favours and promises bind, and a messenger to report it.
+  routes:
+  - by: reported
+    needs:
+    - Q43
+- id: Q36
+  name: What his people knew of him
+  kind: premise
+  warrant: history
+  verses:
+  - '10:16'
+  - '29:48'
+  - '34:46'
+  statement: His people had known him for a lifetime, knew of no scripture he had read or written before, and he
+    asked no payment.
+  note: The Qur'an says this to opponents who could have denied it. Fuller accounts of his life come from later
+    reports, so this is weaker for a historian than Q08.
+  routes:
+  - by: witnessed by those present
+    needs:
+    - Q02
+    readings:
+    - argument
+    - ashari
+    - maturidi
+    - mutazili
+    - athari
+  - by: from the text as it has reached us, and later reports
+    needs:
+    - O08
+    - H15
+    readings:
+    - today
+    layer: others
+- id: Q37
+  name: No human being could have composed it
+  kind: conclusion
+  warrant: history
+  verses:
+  - 17:88
+  - '2:23'
+  - '10:38'
+  - '52:34'
+  statement: The text was offered with an open challenge to produce its like, those best able and most eager to
+    answer did not, and so it is beyond human power.
+  note: Where its excellence lies is disputed among those who affirm it. A minority held that people were turned
+    away from matching it; al-Razi argues that either way there is a sign.
+  routes:
+  - by: from the unmet challenge
+    needs:
+    - Q08
+    - Q33
+    - Q01
+    readings:
+    - argument
+    - ashari
+    - maturidi
+    - mutazili
+    - athari
+  - by: from the unmet challenge, on the text as it has reached us
+    needs:
+    - Q08
+    - Q33
+    - Q01
+    - O08
+    readings:
+    - today
+    layer: others
+- id: Q38
+  name: No other hidden agent produced it
+  kind: conclusion
+  warrant: reason
+  verses:
+  - 26:210
+  - 26:211
+  - '81:25'
+  statement: 'The text did not come from devils or any other created agent: it works against them.'
+  note: 'The weakest support in the second trunk. al-Razi raises the circle himself: that devils are barred from
+    it is known only through the messenger.'
+  routes:
+  - by: its message is against them, and they come to liars
+    needs:
+    - Q33
+    - Q01
+- id: Q39
+  name: The Maker has will and can address people
+  kind: conclusion
+  warrant: reason
+  verses:
+  - '42:51'
+  - 6:91
+  - '7:54'
+  statement: The Maker acts by choice, and is able to make His will known to a human being.
+  note: Knowing and being able (Q13) give the ability to send, not yet a sender. al-Ghazali says that whoever denies
+    divine speech must deny the very idea of a messenger.
+  routes:
+  - by: from selecting and ordering among equal possibilities
+    needs:
+    - Q13
+    - Q03
 - id: Q40
   name: 'The aim: faith shown in deeds, ending in God''s pleasure'
   kind: goal
@@ -600,16 +792,77 @@
     - Q32
   note: Schools differ on whether deeds are part of faith or its fruit.
 - id: Q41
-  name: Everything is measured and known beforehand
+  name: Everything is known and measured beforehand
   kind: report
   warrant: revelation
   verses:
   - '54:49'
   - '57:22'
-  statement: All things happen by the Maker's measure and knowledge.
+  statement: God knows all things before they are and has recorded them; how His will and creation extend to human
+    acts is disputed.
   note: How this stands with human responsibility (Q17) is one of the oldest disputes in Islamic theology.
   routes:
-  - by: reported, with knowledge of all things
+  - by: reported
+    needs:
+    - Q43
+    - Q13
+- id: Q42
+  name: God lacks nothing
+  kind: conclusion
+  warrant: reason
+  verses:
+  - '35:15'
+  - '47:38'
+  - '112:2'
+  - '14:8'
+  statement: Everything needs God, and God needs nothing and has no deficiency.
+  note: The premise that most schools use to show that God does not deceive or wrong anyone.
+  routes:
+  - by: the maker of all things depends on none of them
+    needs:
+    - Q13
+- id: Q43
+  name: What he delivered is true
+  kind: conclusion
+  warrant: revelation
+  verses:
+  - 4:87
+  - '10:37'
+  - '53:3'
+  statement: The message, being from One who does not deceive, is true and to be followed.
+  note: 'al-Juwayni and al-Ghazali separate this from being sent: an appointment can be known before the truth of
+    all that is delivered.'
+  routes:
+  - by: sent by One who does not deceive
     needs:
     - Q24
-    - Q13
+    - Q09
+- id: Q44
+  name: A confirming sign shows that a claimant was sent
+  kind: premise
+  warrant: reason
+  verses:
+  - 7:105
+  - 7:106
+  - '28:32'
+  - '69:44'
+  statement: When what no created power can do appears in answer to one who says he is sent, it counts as God confirming
+    him.
+  note: Ibn Rushd objects that a token works only if people already know what the token means. The schools explain
+    differently why no liar could be given one.
+  routes:
+  - by: it is an appointment, and an appointment is not a statement that could be false
+    needs:
+    - Q39
+    readings:
+    - ashari
+  - by: to confirm a liar would be to deceive
+    needs:
+    - Q39
+    - Q09
+    readings:
+    - argument
+    - maturidi
+    - mutazili
+    - athari
+    - today

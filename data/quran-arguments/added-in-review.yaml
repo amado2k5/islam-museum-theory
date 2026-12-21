@@ -72,3 +72,86 @@
   - 4:122
   root: oneness_of_creator
   note: Added in the arrow review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR06
+  node: Q38
+  name: Devils did not bring it
+  claim: It does not suit devils, they are unable, and they come down on liars and wrongdoers, which he was not
+    known to be.
+  premises:
+  - 'stated: devils visit sinful liars'
+  - 'stated: they are kept from hearing it'
+  - 'assumed: the second is known apart from the text'
+  verses:
+  - 26:210
+  - 26:211
+  - 26:212
+  - 26:221
+  - 26:222
+  - '81:25'
+  root: revelation
+  note: Added in the review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR07
+  node: Q08
+  name: He says he is sent and invites a rival
+  claim: He tells people that he is God's messenger to them all, and meets the charge of invention by inviting them
+    to bring something like it.
+  premises:
+  - 'stated: he claims to be sent'
+  - 'stated: opponents say he invented it'
+  verses:
+  - 7:158
+  - '10:37'
+  - '10:38'
+  - '52:33'
+  - '52:34'
+  root: revelation
+  note: Added in the review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR08
+  node: Q39
+  name: How God speaks to a human being
+  claim: God addresses people by inspiration, from behind a veil, or by sending a messenger, so that no one is spoken
+    to in any other way.
+  premises:
+  - 'stated: these are the ways'
+  - 'assumed: God wills to make Himself known'
+  verses:
+  - '42:51'
+  root: oneness_of_creator
+  note: Added in the review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR09
+  node: Q35
+  name: Keep your covenant and I will keep mine
+  claim: People gave their word, and God gave His; whoever breaks it harms himself, and whoever keeps it is rewarded.
+  premises:
+  - 'stated: God has bound Himself by a promise'
+  - 'stated: people accepted Him as Lord'
+  - 'assumed: a promise binds'
+  verses:
+  - '2:40'
+  - '2:27'
+  - '5:7'
+  - 7:172
+  - 9:111
+  - '13:20'
+  - 16:91
+  - 36:60
+  - 36:61
+  - '48:10'
+  - 33:72
+  root: moral_order
+  note: Added in the review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR10
+  node: Q41
+  name: You will only as God wills
+  claim: The reminder is there for whoever wills to take the way, and people do not will unless God wills.
+  premises:
+  - 'stated: people choose to take the way or not'
+  - 'stated: their willing depends on God''s'
+  verses:
+  - '76:29'
+  - '76:30'
+  - '81:27'
+  - '81:28'
+  - '81:29'
+  root: oneness_of_creator
+  note: Added in the review of 20 December 2026; verses read in the frozen text and its English translation.
