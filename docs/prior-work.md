@@ -29,6 +29,19 @@ does not take the Qur'an as its source, and says its central claims still need v
 | I. R. al-Faruqi, *al-Tawhid: Its Implications for Thought and Life* | Builds an account of Islam outward from tawhid. | listing |
 | I. Mageed, "The Axioms of Divine Unity", 2026 ([DOI](https://doi.org/10.5281/zenodo.18777370)) | A self-published mathematical framing of belief. Not assessed. | listing |
 
+## Theories of the Qur'an's unity
+
+These look for what holds the text together, by other means than its arguments. Each answers a different question from the one
+asked here, and none orders claims by what must be known first. They were added on the founder's lead and are known here through
+articles and summaries, not read in full.
+
+| Author | What is held to unify the text | What it orders |
+|---|---|---|
+| Al-Khattabi (d. 998), al-Jurjani (d. 1078) | *Nazm*: meaning comes from how words are joined, not from words alone | words in a sentence (see [Q37](steps/Q37.md)) |
+| Hamiduddin Farahi and Amin Ahsan Islahi, *Tadabbur-i Qur'an* ([on Mir's study](https://archive.org/stream/MustansirMir-DictionaryOfQuranicTermsCoherenceVerbalIdioms/coherence-quran_djvu.txt)) | Each sura has a central theme; most suras form pairs (one count gives 82 of 114); all fall into seven groups | the text as it is arranged |
+| Toshihiko Izutsu, *God and Man in the Koran*, 1964 ([review article](https://ajis.org/index.php/ajiss/article/download/387/2110)) | A network of key words, with *God* as the highest focus-word over all of it. Critics say that he assumes the coherence he finds. **This is a claim to a single centre.** | concepts in a vocabulary |
+| Fazlur Rahman, *Major Themes of the Qur'an* and *Islam and Modernity* | A moral outlook centred on God's oneness, human responsibility and social justice; read back to its first setting for its principles, then forward to the present | moral principles |
+
 ## Computation, logic and AI
 
 | Work | What it does, as far as seen | Seen |

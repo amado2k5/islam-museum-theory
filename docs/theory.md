@@ -86,7 +86,9 @@ the Qur'an's arguments rest, directly or at a remove, on the **covenant**: God h
 stated ways, and people have acknowledged Him as Lord (*Logic, Rhetoric, and Legal Reasoning in the Qur'an*, 2004, p. 205).
 Much inside the text does take its force from there. But on her own pages the covenant needs a Creator already known,
 favours that create a debt, a word that God is shown to keep, and prophets to report it. It is the root of what the text
-*asks*, not of how a person comes to *accept* the text ([Q35](steps/Q35.md)).
+*asks*, not of how a person comes to *accept* the text ([Q35](steps/Q35.md)). Toshihiko Izutsu, who mapped the Qur'an's key
+words instead of its arguments, is reported to reach a single centre as well: *God* is the highest focus-word, which presides
+over every field of its vocabulary (*God and Man in the Koran*, 1964). That too is an order of meaning within the text.
 
 **3. The order of coming to know: two trunks and a hinge.** This is the order drawn here. The table shows how many of the
 other 78 steps are lost if one is rejected. (Two readings hold only 78 steps in all, since they deny one,
