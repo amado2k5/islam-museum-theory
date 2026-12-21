@@ -60,6 +60,11 @@ jobs:
             dist/sitemap.xml
           retention-days: 14
 
+  graph:
+    needs: deploy
+    uses: ./.github/workflows/graph.yml
+    secrets: inherit
+
   livenow:
     name: Tell search engines (IndexNow)
     needs: deploy

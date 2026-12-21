@@ -21,7 +21,7 @@
 | Answer. / Still open. | جواب۔ / ابھی کھلا ہے۔ |
 | Claim. | **دعویٰ۔** |
 | step / route / reading | مرحلہ (جمع مراحل) / راستہ (جمع راستے) / قراءت |
-| trunk / hinge / ground | تنا / قبضہ / بنیاد |
+| trunk / hinge / ground | تنا / محور / بنیاد |
 | Maker | صانع |
 | claim / premise / conclusion | دعویٰ / مقدمہ / نتیجہ |
 | the text / the messenger / the challenge | نص / رسول / چیلنج (تحدّی) |

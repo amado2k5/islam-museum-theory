@@ -1,0 +1,35 @@
+name: Load the theory into Neo4j
+
+# Rebuilds the theory's own AuraDB instance from data/. It refuses a database that holds anything else.
+# Runs by hand, or after a deploy. Without the secrets it says so and does nothing.
+#
+# Secrets, from the credentials file Aura gives when the instance is made: NEO4J_URI, NEO4J_USERNAME, NEO4J_PASSWORD, NEO4J_DATABASE.
+on:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: graph
+  cancel-in-progress: false
+
+jobs:
+  load:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      NEO4J_URI: ${{ secrets.NEO4J_URI }}
+      NEO4J_USERNAME: ${{ secrets.NEO4J_USERNAME }}
+      NEO4J_PASSWORD: ${{ secrets.NEO4J_PASSWORD }}
+      NEO4J_DATABASE: ${{ secrets.NEO4J_DATABASE }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Load
+        run: |
+          if [ -z "$NEO4J_URI" ] || [ -z "$NEO4J_PASSWORD" ]; then echo "::warning::The Neo4j secrets are not set: nothing was loaded."; exit 0; fi
+          pip install -q pyyaml neo4j
+          python scripts/load_neo4j.py

@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Load the theory into its own Neo4j, replacing what is there: the local one, or an online one named in an env file.
+"""Load the theory into its own Neo4j, replacing what is there: the local one, or an online one named in an env file
+or in the environment (NEO4J_URI, NEO4J_USERNAME, NEO4J_PASSWORD, NEO4J_DATABASE), as the workflow does.
 
     ./.venv/bin/python scripts/load_neo4j.py [--env .env.aura]
 """
 import argparse
+import os
 import pathlib
 
 import yaml
@@ -16,9 +18,11 @@ OURS = {"Step", "Route", "Argument", "Verse", "Hadith", "Part"}
 ap = argparse.ArgumentParser()
 ap.add_argument("--env", type=pathlib.Path, help="file with NEO4J_URI, NEO4J_USERNAME and NEO4J_PASSWORD")
 args_ = ap.parse_args()
-if args_.env:
-    env = dict(line.split("=", 1) for line in args_.env.read_text().splitlines() if "=" in line and not line.startswith("#"))
-    URI, USER, PASSWORD = env["NEO4J_URI"], env.get("NEO4J_USERNAME", "neo4j"), env["NEO4J_PASSWORD"]
+DATABASE = None
+if args_.env or os.environ.get("NEO4J_URI"):
+    env = dict(line.split("=", 1) for line in args_.env.read_text().splitlines() if "=" in line and not line.startswith("#")) if args_.env else os.environ
+    env = {k: v.strip().strip('"') for k, v in env.items() if k.startswith("NEO4J_")}
+    URI, USER, PASSWORD, DATABASE = env["NEO4J_URI"], env.get("NEO4J_USERNAME") or "neo4j", env["NEO4J_PASSWORD"], env.get("NEO4J_DATABASE") or None
 else:
     URI, USER, PASSWORD = "bolt://127.0.0.1:7688", "neo4j", (ROOT / ".env").read_text().strip().split("=", 1)[1]
 
@@ -44,7 +48,7 @@ arg_rows = [{"id": a["id"], "node": a["node"], "name": a["name"], "claim": a["cl
 
 with GraphDatabase.driver(URI, auth=(USER, PASSWORD)) as driver:
     def run(query, **kw):
-        return driver.execute_query(query, **kw).records
+        return driver.execute_query(query, database_=DATABASE, **kw).records
 
     strange = {l for r in run("MATCH (n) UNWIND labels(n) AS l RETURN DISTINCT l") for l in r.values()} - OURS
     if strange:
