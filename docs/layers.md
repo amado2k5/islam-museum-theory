@@ -9,7 +9,7 @@ route is enough. Levels below follow the Qur'an's own arguments.
 
 How many of the other steps are lost if one step is rejected, in each reading:
 
-| Step | The Qur'an's own arguments | Ash'ari | Maturidi | Mu'tazili | Athari | A reader today |
+| Step | From the Qur'an's arguments | Ash'ari | Maturidi | Mu'tazili | Athari | A reader today |
 |---|---|---|---|---|---|---|
 | Q02 People can perceive and understand | 78 | 77 | 78 | 78 | 77 | 78 |
 | Q03 An ordered, providing world is there | 53 | 54 | 46 | 53 | 46 | 53 |
@@ -32,7 +32,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 
 ## What cannot be missing for Q10 (There is a Maker)
 
-- **The Qur'an's own arguments** (4): Q02, Q03, Q04, Q45.
+- **From the Qur'an's arguments** (4): Q02, Q03, Q04, Q45.
 - **Ash'ari** (3): Q02, Q03, Q04.
 - **Maturidi** (1): Q02.
 - **Mu'tazili** (3): Q02, Q03, Q04.
@@ -41,7 +41,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 
 ## What cannot be missing for Q24 (He was sent, and the text is from God)
 
-- **The Qur'an's own arguments** (10): Q02, Q03, Q04, Q08, Q10, Q13, Q38, Q39, Q45, Q52.
+- **From the Qur'an's arguments** (10): Q02, Q03, Q04, Q08, Q10, Q13, Q38, Q39, Q45, Q52.
 - **Ash'ari** (11): Q01, Q02, Q03, Q04, Q08, Q10, Q13, Q33, Q38, Q39, Q52.
 - **Maturidi** (10): Q01, Q02, Q03, Q08, Q10, Q13, Q33, Q38, Q39, Q52.
 - **Mu'tazili** (9): Q02, Q03, Q04, Q08, Q10, Q13, Q38, Q39, Q52.
@@ -50,7 +50,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 
 ## What cannot be missing for Q43 (What he delivered is true)
 
-- **The Qur'an's own arguments** (14): Q02, Q03, Q04, Q08, Q09, Q10, Q13, Q24, Q38, Q39, Q42, Q45, Q48, Q52.
+- **From the Qur'an's arguments** (14): Q02, Q03, Q04, Q08, Q09, Q10, Q13, Q24, Q38, Q39, Q42, Q45, Q48, Q52.
 - **Ash'ari** (14): Q01, Q02, Q03, Q04, Q08, Q09, Q10, Q13, Q24, Q33, Q38, Q39, Q48, Q52.
 - **Maturidi** (13): Q01, Q02, Q03, Q08, Q09, Q10, Q13, Q24, Q33, Q38, Q39, Q48, Q52.
 - **Mu'tazili** (16): Q02, Q03, Q04, Q05, Q08, Q09, Q10, Q13, Q24, Q38, Q39, Q42, Q48, Q49, Q50, Q52.
@@ -59,7 +59,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 
 ## What cannot be missing for Q40 (The aim: faith shown in deeds, ending in God's pleasure)
 
-- **The Qur'an's own arguments** (23): Q02, Q03, Q04, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q38, Q39, Q42, Q43, Q45, Q48, Q52.
+- **From the Qur'an's arguments** (23): Q02, Q03, Q04, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q38, Q39, Q42, Q43, Q45, Q48, Q52.
 - **Ash'ari** (23): Q01, Q02, Q03, Q04, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q33, Q38, Q39, Q43, Q48, Q52.
 - **Maturidi** (22): Q01, Q02, Q03, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q33, Q38, Q39, Q43, Q48, Q52.
 - **Mu'tazili** (25): Q02, Q03, Q04, Q05, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q38, Q39, Q42, Q43, Q48, Q49, Q50, Q52.
@@ -86,11 +86,11 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - seen in how people turn in danger, and known in oneself: Q02
   - Note: Turning to God in danger is observed; that it shows an inborn disposition is an interpretation. The event of 7:172, taken as an event, is known only by report and belongs with the covenant (Q35). Schools differ on whether the disposition is itself knowledge of God or only a readiness for it.
 - **Q08 He recited this text, claimed it was from God, and challenged others to match it** (quran, premise, known by history, 2 arguments). A man known to history recited this text, said that God had sent him with it, and openly challenged opponents to produce its like.
-  - witnessed by those present: Q02 _(The Qur'an's own arguments; Ash'ari; Maturidi; Mu'tazili; Athari)_
+  - witnessed by those present: Q02 _(From the Qur'an's arguments; Ash'ari; Maturidi; Mu'tazili; Athari)_
   - received by mass transmission: O02 _(A reader today)_
   - from outside notices and early manuscripts: Q01, Q02 _(A reader today)_
 - **Q36 What his people knew of him** (quran, premise, known by history, 8 arguments). His people had known him for a lifetime, knew of no scripture he had read or written before, and he asked no payment.
-  - known to those present: Q02 _(The Qur'an's own arguments; Ash'ari; Maturidi; Mu'tazili; Athari)_
+  - known to those present: Q02 _(From the Qur'an's arguments; Ash'ari; Maturidi; Mu'tazili; Athari)_
   - from what the text says to his opponents: O08 _(A reader today)_
   - made more plausible by, but not needing: H15
   - Note: The Qur'an says this to opponents who could have denied it. Fuller accounts of his life come from later reports, so this is weaker for a historian than Q08.
@@ -117,7 +117,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - made more plausible by, but not needing: Q06
   - Note: Commentators differ on the aim of 52:35, with some directing it to worship more than to existence.
 - **Q17 Each person is responsible for what they choose** (quran, conclusion, known by reason, 15 arguments). People can choose, carry only their own burden, and cannot blame fate, fathers or leaders.
-  - people know right from wrong, and choose: Q05, Q51 _(The Qur'an's own arguments; Maturidi; Mu'tazili; Athari; A reader today)_
+  - people know right from wrong, and choose: Q05, Q51 _(From the Qur'an's arguments; Maturidi; Mu'tazili; Athari; A reader today)_
   - answerable because addressed by revelation: Q51, Q43
   - Note: The Ash'ari and other schools explain human choice alongside divine decree differently (Q41, H08).
 - **Q23 Muhammad did not compose it** (quran, conclusion, known by history, 35 arguments). What was known of him, and the text itself, tell against his having made it up, knowingly or not.
@@ -132,7 +132,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - it was given in a known language to people who used it: Q02, Q08
   - Note: Without this the text could be neither judged nor followed. How the less clear passages are read is disputed (3:7).
 - **Q47 The challenge was known and went unanswered** (quran, premise, known by history, 1 arguments). Opponents who were able and eager to answer knew of the challenge and did not meet it.
-  - known to those present: Q08 _(The Qur'an's own arguments; Ash'ari; Maturidi; Mu'tazili; Athari)_
+  - known to those present: Q08 _(From the Qur'an's arguments; Ash'ari; Maturidi; Mu'tazili; Athari)_
   - inferred from the silence of friends and enemies: Q08, O08 _(A reader today)_
   - Note: A negative. Mass transmission carries what was seen and heard; that something did not happen is inferred from the silence of friends and enemies. Historians regard this as the hardest part to show.
 - **Q48 He passed the message on as he received it** (quran, premise, known by history, 1 arguments). He neither added to the message, nor hid any of it, nor confused it.
@@ -140,7 +140,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - one whom God sends is kept from corrupting what he is sent with: Q24
   - Note: Argued from his known character, or, once he is accepted as sent, from the purpose of sending him.
 - **Q49 Wrong is wrong for any agent** (quran, premise, known by reason, 1 arguments). What reason knows to be wrong would be wrong of God too, and so He does not do it.
-  - wrong is wrong in itself, whoever does it: Q05 _(The Qur'an's own arguments; Maturidi; Mu'tazili; A reader today)_
+  - wrong is wrong in itself, whoever does it: Q05 _(From the Qur'an's arguments; Maturidi; Mu'tazili; A reader today)_
   - Note: The step the schools really dispute. The Mu'tazila, the Imamis and al-Maturidi hold it; Ash'aris deny it; Ibn Taymiyya refuses to judge God by what is good or bad for creatures.
 - **Q52 The world could have been otherwise** (quran, premise, known by reason, 1 arguments). Nothing in the world has to be as it is, or to be at all.
   - seen in how things vary and change: Q03
@@ -173,12 +173,12 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - reported: Q43
   - Note: Agreed as a statement. How it bears on the attributes named in the texts is a main point of difference between Athari, Ash'ari and Maturidi scholars.
 - **Q37 No human being could have composed it** (quran, conclusion, known by history, 5 arguments). The text was offered with an open challenge to produce its like, those best able and most eager to answer did not, and so it is beyond human power.
-  - from the unanswered challenge: Q33, Q47 _(The Qur'an's own arguments; Ash'ari; Maturidi; Mu'tazili; Athari)_
+  - from the unanswered challenge: Q33, Q47 _(From the Qur'an's arguments; Ash'ari; Maturidi; Mu'tazili; Athari)_
   - from the unanswered challenge, on the text as it has reached us: Q33, Q47, O08 _(A reader today)_
   - Note: Where its excellence lies is disputed among those who affirm it. On the view that people were turned away from matching it (al-Nazzam; also Ibn Hazm), this step is false and a sign remains; al-Razi prefers an argument that works either way. That path goes straight to Q24.
 - **Q38 No other hidden agent produced it** (quran, conclusion, known by reason, 1 arguments). The text did not come from devils or any other created agent: it works against them.
   - its message works against them: Q33, Q01 _(partial: it tells against a spirit hostile to the message; of any other it says only that there is no evidence)_
-  - a wise Maker who does not deceive would not let such a fraud stand: Q14, Q09 _(The Qur'an's own arguments; Mu'tazili; A reader today)_
+  - a wise Maker who does not deceive would not let such a fraud stand: Q14, Q09 _(From the Qur'an's arguments; Mu'tazili; A reader today)_
   - made more plausible by, but not needing: Q36
   - Note: The weakest support in the second trunk. al-Razi raises the circle himself: that devils are barred from it is known only through the messenger. The second route borrows from the first trunk, and would be a circle in the Maturidi and Athari readings, where a sign can itself lead to the Maker.
 - **Q42 God needs nothing** (quran, conclusion, known by reason, 5 arguments). The Maker was not made and depends on no other, while everything He made depends on Him.
@@ -214,8 +214,8 @@ How many of the other steps are lost if one step is rejected, in each reading:
 ## Level 5
 
 - **Q09 The Maker does not deceive** (quran, conclusion, known by reason, 1 arguments). What the Maker says, or confirms, is true.
-  - deceit is a deficiency, and God has none: Q46 _(The Qur'an's own arguments; Ash'ari; Maturidi; Athari; A reader today)_
-  - deceit is wrong, and one who knows this and needs nothing does not do it: Q50, Q42, Q49 _(The Qur'an's own arguments; Maturidi; Mu'tazili; A reader today)_
+  - deceit is a deficiency, and God has none: Q46 _(From the Qur'an's arguments; Ash'ari; Maturidi; Athari; A reader today)_
+  - deceit is wrong, and one who knows this and needs nothing does not do it: Q50, Q42, Q49 _(From the Qur'an's arguments; Maturidi; Mu'tazili; A reader today)_
   - from wisdom: Q14 _(Athari)_
   - what is in the mind of one who knows cannot be false: Q50, Q39 _(Ash'ari)_
   - His truthfulness has no beginning, and so cannot cease: Q39 _(Maturidi; Ash'ari)_
@@ -225,17 +225,17 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - what cannot be otherwise cannot be two: O04 _(Ash'ari; A reader today)_
   - reported, since the proof of the messenger does not rest on it: Q43
 - **Q14 The Maker is wise: nothing is aimless** (quran, conclusion, known by reason, 5 arguments). Creation is not play, and nothing the Maker does is foolish or idle.
-  - only need or ignorance leads to pointless acts: Q50, Q42 _(The Qur'an's own arguments; Maturidi; Mu'tazili; Athari; A reader today)_
+  - only need or ignorance leads to pointless acts: Q50, Q42 _(From the Qur'an's arguments; Maturidi; Mu'tazili; Athari; A reader today)_
   - reported: Q43 _(Ash'ari)_
   - Note: al-Razi denies that God's acts have aims in the human sense, so for his school this rests on report.
 - **Q15 The Maker is just and merciful** (quran, conclusion, known by reason, 5 arguments). A wise Maker does not wrong anyone or treat the good and the wrongdoer alike.
-  - one who knows wrong as wrong, and needs nothing, does none: Q50, Q42, Q49 _(The Qur'an's own arguments; Maturidi; Mu'tazili; A reader today)_
+  - one who knows wrong as wrong, and needs nothing, does none: Q50, Q42, Q49 _(From the Qur'an's arguments; Maturidi; Mu'tazili; A reader today)_
   - from wisdom: Q14 _(Athari)_
   - wrong cannot be said of one who owns everything and is under no command: Q12 _(Ash'ari)_
   - reported: Q43 _(Ash'ari)_
   - Note: Reason is offered for "wrongs no one". That God is merciful is argued from the care seen in the world, and rests more on report.
 - **Q16 Worship and thanks are owed to the Maker alone** (quran, conclusion, known by reason, 17 arguments). Whoever created and provides is owed gratitude and sole worship.
-  - the one who makes and provides is owed thanks: Q12, Q05 _(The Qur'an's own arguments; Maturidi; Mu'tazili; Athari; A reader today)_
+  - the one who makes and provides is owed thanks: Q12, Q05 _(From the Qur'an's arguments; Maturidi; Mu'tazili; Athari; A reader today)_
   - owed because commanded: Q12, Q43
   - Note: Whether reason alone creates an obligation is disputed. al-Ghazali (al-Mustasfa) holds that obligation comes from revelation; al-Razi reports the same of his school but argues otherwise for humans.
 - **Q24 He was sent, and the text is from God** (quran, conclusion, known by history, 4 arguments). The text comes from no creature, it appeared with his claim to be sent, and so the uncreated Maker has confirmed him as His messenger.
@@ -248,7 +248,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 ## Level 6
 
 - **Q20 A reckoning is required** (quran, conclusion, known by reason, 4 arguments). Accounts are not settled here; justice, or purpose, needs a return.
-  - from justice: Q15, Q17, Q07 _(The Qur'an's own arguments; Maturidi; Mu'tazili; Athari; A reader today)_
+  - from justice: Q15, Q17, Q07 _(From the Qur'an's arguments; Maturidi; Mu'tazili; Athari; A reader today)_
   - from purpose: Q14, Q17
 - **Q43 What he delivered is true** (quran, conclusion, known by revelation, 6 arguments). The message, being from One who does not deceive, is true and to be followed.
   - sent by One who does not deceive, and passed on faithfully: Q24, Q09, Q48
@@ -256,13 +256,13 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **Q44 A confirming sign shows that a claimant was sent** (quran, premise, known by reason, 12 arguments). When what no created power can do appears in answer to one who says he is sent, it counts as God confirming him.
   - it is an appointment, and an appointment is not a statement that could be false: Q39 _(Ash'ari)_
   - otherwise God could not make a true messenger known: Q13, Q39 _(Ash'ari)_
-  - to confirm a liar would be to deceive: Q39, Q09 _(The Qur'an's own arguments; Maturidi; Mu'tazili; Athari; A reader today)_
+  - to confirm a liar would be to deceive: Q39, Q09 _(From the Qur'an's arguments; Maturidi; Mu'tazili; Athari; A reader today)_
   - Note: Ibn Rushd objects that a token works only if people already know what the token means. The schools explain differently why no liar could be given one.
 
 ## Level 7
 
 - **Q18 No one is judged unwarned** (quran, conclusion, known by reason, 5 arguments). A just judge does not condemn people who had no way to know, so a way to know is to be expected.
-  - it would be unjust to judge the unwarned: Q15, Q17, Q20 _(The Qur'an's own arguments; A reader today)_
+  - it would be unjust to judge the unwarned: Q15, Q17, Q20 _(From the Qur'an's arguments; A reader today)_
   - reported: it is what God has done: Q43
   - Note: Al-Maturidi and al-Zamakhshari hold people answerable for knowing God even before a messenger; others make the warning general, and rest that on report.
 - **Q21 There is a Last Day** (quran, conclusion, known by revelation, 3 arguments). All return and are judged by what they did, to the weight of an atom.
@@ -270,7 +270,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - reported, and possible: Q19, Q43
   - made more plausible by, but not needing: Q35
 - **Q22 God guides through human messengers** (quran, conclusion, known by reason, 9 arguments). The warning comes through human messengers, whom people can hear and follow.
-  - warning is due before judgment: Q18 _(The Qur'an's own arguments; A reader today)_
+  - warning is due before judgment: Q18 _(From the Qur'an's arguments; A reader today)_
   - people need guidance and a wise Maker does not leave them without it: Q14 _(Maturidi; Athari)_
   - guidance is a help that is owed: Q15 _(Mu'tazili)_
   - reported: Q43

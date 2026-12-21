@@ -32,7 +32,7 @@ import yaml
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LAYERS = ["quran", "hadith", "others"]
 READINGS = {
-    "argument": "The Qur'an's own arguments",
+    "argument": "From the Qur'an's arguments",
     "ashari": "Ash'ari",
     "maturidi": "Maturidi",
     "mutazili": "Mu'tazili",
