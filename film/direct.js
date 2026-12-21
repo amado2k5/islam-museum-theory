@@ -15,7 +15,7 @@ window.film = (() => {
     name = n; rows = timing.rows; length = timing.length; G = S.grown;
     rows.forEach((r, k) => { r.end = k + 1 < rows.length ? rows[k + 1].from : length; });
     const box = document.createElement('div'); box.id = 'film';
-    box.innerHTML = `<div id="f-dim"></div><div id="f-title">${MARK}<b>${SAY.brand}</b><span></span></div><div id="f-line"></div><div id="f-sub"></div><div id="f-year"></div><div id="f-who"></div><div id="f-what"></div><div id="f-time"></div><div id="f-bar"></div><div id="f-made">${SAY.made}</div>`;
+    box.innerHTML = `<div id="f-dim"></div><div id="f-title">${MARK}<b>${SAY.brand}</b><span></span></div><div id="f-line"></div><div id="f-sub"></div><div id="f-year"></div><div id="f-who"></div><div id="f-what"></div><div id="f-time"></div><div id="f-bar"></div><div id="f-made">${SAY.made}</div><div id="f-site">https://theory.islam.museum</div>`;
     document.body.append(box);
     if (name === 'long') {
       const steps = {}, cards = [];
@@ -45,7 +45,7 @@ window.film = (() => {
     const o = by('open-0'), title = 1 - E((t - (o.to + .2)) / 1), last = by('close-4'), bye = E((t - last.from) / 1);
     $('words').style.setProperty('--in', words); $('words').style.visibility = words > .002 ? 'visible' : 'hidden';
     show('f-title', Math.max(title, bye)); show('f-dim', Math.max(title * .8, bye * .75, intro ? E((t - start + 1.6) / 1.4) : 1 - E((t - start - .1) / 1)));
-    $('f-title').querySelector('span').textContent = bye > 0 ? 'theory.islam.museum' : SAY.long;
+    $('f-title').querySelector('span').textContent = bye > 0 ? 'https://theory.islam.museum' : SAY.long;
     const note = rows.find(r => r.key.startsWith('open') && r.key !== 'open-0' && t >= r.from - .4 && t < r.end - .4);
     $('f-line').textContent = note ? SAY.notes[note.key] ?? '' : k === 'close-1' ? (t < (row.from + row.to) / 2 ? SAY.maker : SAY.text) : k === 'close-2' ? SAY.weak : k === 'close-3' ? SAY.open : '';
     show('f-line', note ? within(t, note) : k === 'close-1' || k === 'close-2' || k === 'close-3' ? within(t, row) : 0);
@@ -53,7 +53,7 @@ window.film = (() => {
     const lost = struck ? S.falls(struck).length : 0, since = struck === 'Q10' ? t - row.from - 1 : t - (row.from + row.to) / 2;
     $('f-sub').textContent = struck ? lose(Math.round(lost * E(since / 2.4))) : ''; show('f-sub', struck ? 1 : 0);
     const bars = $('f-bar').querySelectorAll('b'); film.cards.forEach((c, i) => { const e = film.cards[i + 1]?.[0] ?? by('close-0').from; bars[i].style.transform = `scaleX(${Math.max(0, Math.min(1, (t - c[0]) / (e - c[0])))})`; });
-    show('f-bar', 1 - bye); show('f-made', 1);
+    show('f-bar', 1 - bye); show('f-made', 1); show('f-site', 1);
   }
 
   function short(t) {
@@ -76,20 +76,20 @@ window.film = (() => {
       return S.whole();
     };
     S.set(v + (k === 'grow' ? 0 : 1), t);
-    const lose = fall && S.falls(fall).length, [a, b, c] = (row.show ?? '').split(' | ');
+    const gone = fall && S.falls(fall).length, [a, b, c] = (row.show ?? '').split(' | ');
     const o = by('opening'), mark = 1 - E((t - 4.2) / 1.1), end = k === 'end' ? E((into + .3) / 1) : 0, past = history ? within(t, row, .6, .5) : 0, anyPast = history ? 1 : 0;
     const h0 = by('history-1012'), h1 = by('history-2026'), veil = E((t - h0.from + .6) / .8) * (1 - E((t - h1.end + .4) / .9));
     show('f-title', Math.max(mark, end)); show('f-dim', Math.max(mark * .8, end * .75, veil * .84));
-    $('f-title').querySelector('span').textContent = end ? 'theory.islam.museum' : SAY.short;
+    $('f-title').querySelector('span').textContent = end ? 'https://theory.islam.museum' : SAY.short;
     $('f-line').textContent = history ? '' : a; show('f-line', history || !row.show ? 0 : within(t, row));
-    $('f-sub').textContent = fall ? (lose ? lose(Math.round(lose * E((into - 1.4) / 2.4))) : SAY.none) : '';
-    show('f-sub', fall ? within(t, row) * (lose ? E((into - 1.2) / .4) : E((into - 5.2) / .5)) : 0);
+    $('f-sub').textContent = fall ? (gone ? lose(Math.round(gone * E((into - 1.4) / 2.4))) : SAY.none) : '';
+    show('f-sub', fall ? within(t, row) * (gone ? E((into - 1.2) / .4) : E((into - 5.2) / .5)) : 0);
     $('f-year').textContent = history ? a : ''; $('f-who').textContent = b ?? ''; $('f-what').textContent = c ?? '';
     ['f-year', 'f-who', 'f-what'].forEach(i => show(i, past)); show('f-time', veil);
     const past0 = rows.filter(r => r.key.startsWith('history-') && t >= r.from - .35), y1 = +(past0.at(-1)?.key.slice(8) ?? 1000), y0 = +(past0.at(-2)?.key.slice(8) ?? 1000), at = past0.length ? y0 + (y1 - y0) * E((t - past0.at(-1).from + .35) / 1.2) : 1000;
     $('f-time').querySelector('i').style.width = film.x(at) + '%';
     $('f-time').querySelectorAll('s').forEach(e => { const on = +e.dataset.y <= at + 1; e.style.opacity = on ? 1 : .25; e.nextElementSibling.style.opacity = on ? 1 : .45; });
-    show('f-bar', 0); show('f-made', 1);
+    show('f-bar', 0); show('f-made', 1); show('f-site', 1);
   }
   const film = { begin, at: t => (name === 'long' ? long : short)(t) };
   return film;

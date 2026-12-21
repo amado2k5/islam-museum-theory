@@ -1,0 +1,88 @@
+# Film pendek: apa itu Teori Islam, mengapa penting, dan siapa yang sudah mencoba sebelumnya. Bahasa Indonesia, sekitar empat menit.
+# Setiap butir adalah satu rentang tuturan (say) dan apa yang dilakukan gambar selama tuturan itu (see).
+- see: opening
+  say: |
+    Sekitar dua miliar orang mengikuti Islam. Kebanyakan dari kita pernah mengenal sebagian darinya: sebuah salat, sebuah puasa, sebuah kata di berita. Sedikit dari kita yang pernah melihat bagaimana bagian-bagian itu saling bertaut.
+- see: grow
+  show: "81 gagasan, dan pada apa masing-masing bertumpu"
+  say: |
+    Inilah peta tentang hal itu. Setiap titik adalah satu gagasan. Setiap garis berkata bahwa gagasan ini bertumpu pada gagasan itu. Di bawah ada gagasan yang tidak bertumpu pada apa pun. Di atas ada gagasan yang membutuhkan apa yang ada di bawahnya. Jumlahnya delapan puluh satu.
+- see: whole
+  show: "Pada apa ia berdiri?"
+  say: |
+    Maka Anda dapat bertanya satu hal sederhana tentang bagian mana pun dari Islam. Pada apa ia berdiri? Dan kalau ia tiada, apa lagi yang kehilangan penopangnya?
+- see: whole
+  show: "Dua batang"
+  say: |
+    Wajar bila kita mengira sebuah agama bergantung pada satu gagasan. Tetapi ikutilah urutan yang dapat ditempuh seseorang untuk mengetahuinya, dan Islam tidak bergantung pada satu. Ia berdiri di atas dua batang.
+- see: Q10
+  show: "Batang pertama: Sang Pencipta"
+  say: |
+    Batang pertama bermula dari dunia. Dunia ini ada. Ia tertata. Ia bisa saja berbeda. Jadi pada apa ia bergantung? Alur pikir ini menuntun kepada seorang Pencipta.
+- see: Q08
+  show: "Batang kedua: teks"
+  say: |
+    Batang kedua bermula dari seorang manusia dan sebuah teks. Di Arabia, pada abad ketujuh, Muhammad membacakan Al-Qur'an. Ia mengatakan bahwa Allah mengutusnya dengan teks itu, dan ia menantang orang-orang yang menyangkalnya untuk mendatangkan yang serupa. Itu sebuah klaim tentang sejarah.
+- see: Q24
+  show: "Engsel"
+  say: |
+    Tak satu pun dari kedua batang itu dapat diturunkan dari yang lain. Keduanya bertemu pada satu titik, dan kami menyebutnya engsel. Bila ada Pencipta yang dapat berbicara kepada manusia, dan bila teks ini tidak datang dari siapa pun selain-Nya, maka orang ini diutus.
+- see: crown
+  show: "Pesan itu, dan kehidupan yang dituntutnya"
+  say: |
+    Dari sanalah tumbuh segala yang dikatakan pesan itu, dan segala yang dituntutnya. Salat. Sedekah. Keadilan. Pengampunan. Kehidupan yang akan datang.
+- see: history-1012
+  show: "1012 | Al-Halimi | Pasal-pasal akidah dari satu kalimat"
+  say: |
+    Orang sudah berusaha melihat keseluruhan ini selama seribu tahun. Al-Halimi, yang wafat pada tahun seribu dua belas, menarik pasal-pasal akidah dari satu kalimat saja, yaitu kesaksian iman.
+- see: history-1111
+  show: "1111 | Al-Ghazali | Apa yang harus diketahui sebelum sebuah pesan dapat dipercaya"
+  say: |
+    Al-Ghazali, yang wafat pada tahun seribu seratus sebelas, bertanya hal apa saja yang harus diketahui lewat akal sebelum sebuah pesan dapat dipercaya sama sekali.
+- see: history-1236
+  show: "1236 | Ibnu al-Hanbali | Argumen Al-Qur'an sendiri, ditata berurutan"
+  say: |
+    Ibnu al-Hanbali dari Damaskus, yang wafat pada tahun seribu dua ratus tiga puluh enam, mengumpulkan argumen-argumen Al-Qur'an sendiri dan menatanya berurutan.
+- see: history-1355
+  show: "1355 | Al-Iji | Pesan tidak dapat membuktikan apa yang menjadi tumpuannya"
+  say: |
+    Al-Iji, yang wafat pada tahun seribu tiga ratus lima puluh lima, merumuskan kaidahnya dengan tajam. Apa yang menjadi tumpuan pesan tidak dapat dibuktikan oleh pesan itu sendiri.
+- see: history-1490
+  show: "1490 | As-Sanusi | Setiap keyakinan diberi buktinya"
+  say: |
+    As-Sanusi dari Tlemcen, yang wafat pada tahun seribu empat ratus sembilan puluh, memberi setiap keyakinan buktinya, dan memperlihatkan bagaimana yang satu bersandar pada yang lain.
+- see: history-2004
+  show: "2004 | Rosalind Ward Gwynne | Bagaimana Al-Qur'an berargumen"
+  say: |
+    Dan pada tahun dua ribu empat, Rosalind Ward Gwynne menerbitkan sebuah kajian tentang cara Al-Qur'an berargumen, dan menelusuri argumen-argumennya sampai kepada perjanjian antara Allah dan manusia.
+- see: history-2026
+  show: "2026 | islam.museum | Peta tentang keseluruhannya"
+  say: |
+    Masing-masing menggambar satu bagian. Kami mencari peta terdahulu tentang keseluruhannya, dari gagasan pertama sampai kehidupan sehari-hari, dengan mazhab-mazhab berdampingan, yang dapat dibuka dan diuji siapa saja. Kami tidak menemukannya.
+- see: whole
+  show: "6.236 ayat dibaca untuk alasan-alasannya"
+  say: |
+    Maka islam.museum, museum Islam yang gratis dan terbuka, membuatnya. Model-model AI membaca seluruh enam ribu dua ratus tiga puluh enam ayat, dalam terjemahan, untuk mencari alasan yang diberikannya. Mereka menelusuri kumpulan-kumpulan hadis utama, dan membaca buku-buku para ulama dari beberapa mazhab. Dan sebuah program memeriksa bahwa tidak ada gagasan yang dipakai untuk membuktikan dirinya sendiri.
+- see: fall-Q10
+  show: "Singkirkan Sang Pencipta"
+  say: |
+    Dan Anda dapat mengujinya. Singkirkan Sang Pencipta, dan {Q10} gagasan lain kehilangan setiap jalur di peta ini.
+- see: fall-O09
+  show: "Singkirkan dalil dari kebaruan alam"
+  say: |
+    Sekarang singkirkan salah satu argumen paling terkenal bagi Sang Pencipta itu, bahwa dunia memiliki awal. Tidak ada yang lain bergeser. Jalur-jalur lain masih ada.
+- see: Q09
+  show: "Bagaimana kita tahu bahwa Allah tidak menipu?"
+  say: |
+    Anda juga dapat melihat di mana mazhab-mazhab berpisah. Sering kali semuanya bermuara pada satu pertanyaan: bagaimana kita tahu bahwa Allah tidak menipu?
+- see: whole
+  show: "Bukan bukti. Sebuah peta. Belum ada ulama yang menelaahnya."
+  say: |
+    Sekarang, apa yang bukan ini. Ini tidak membuktikan bahwa Islam benar, atau bahwa ia salah. Ini menunjukkan apa bertumpu pada apa. Belum ada ulama yang menelaahnya. Pasti ada kesalahannya, dan setiap garis terbuka, agar kesalahan itu dapat ditemukan.
+- see: whole
+  show: "Tempat yang sama, di peta yang sama"
+  say: |
+    Mengapa ini penting? Bila Anda beriman, Anda dapat melihat pada apa iman Anda berdiri. Bila Anda ragu, Anda dapat melihat tepatnya di mana. Dan dua orang yang berbeda pendapat dapat menunjuk tempat yang sama, di peta yang sama.
+- see: end
+  say: |
+    Teori Islam. Saksikan ia tumbuh, dan berhentilah di mana pun Anda mau, di theory titik islam titik museum.

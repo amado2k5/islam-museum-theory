@@ -1,0 +1,87 @@
+# Türkçe kısa film. Her bölüm: söylenen (say), o sırada görüntünün yaptığı (see) ve üzerine yazılan (show). Bölümler short.yaml'dakilerle aynıdır.
+- see: opening
+  say: |
+    Yaklaşık iki milyar insan İslâm'a mensuptur. Çoğumuz ondan parçalar gördük: bir namaz, bir oruç, haberlerde geçen bir kelime. Çok azımız bu parçaların nasıl bir araya geldiğini gördü.
+- see: grow
+  show: "81 fikir ve her birinin neye dayandığı"
+  say: |
+    Bu, onun bir haritasıdır. Her nokta bir fikirdir. Her çizgi, şu fikrin bunun üzerine dayandığını söyler. En altta, başka hiçbir şeye dayanmayan fikirler var. En üstte, altındakilere ihtiyaç duyanlar. Hepsi seksen bir tane.
+- see: whole
+  show: "Neye dayanır?"
+  say: |
+    Böylece İslâm'ın herhangi bir parçası hakkında basit bir soru sorabilirsiniz. Neye dayanır? Ve ortadan kalksaydı, başka neler dayanaksız kalırdı?
+- see: whole
+  show: "İki gövde"
+  say: |
+    Bir dinin tek bir fikirden sarktığını düşünmek doğaldır. Ama bir insanın onu bilmeye varabileceği sırayı izleyin, İslâm tek bir fikirden sarkmaz. İki gövde üzerinde durur.
+- see: Q10
+  show: "Birinci gövde: Yaratıcı"
+  say: |
+    Birinci gövde evrenle başlar. O burada. Düzenli. Başka türlü de olabilirdi. Öyleyse neye bağlıdır? Bu düşünce çizgisi bir Yaratıcı'ya çıkar.
+- see: Q08
+  show: "İkinci gövde: metin"
+  say: |
+    İkincisi bir adam ve bir metinle başlar. Yedinci yüzyılda Arabistan'da Muhammed Kur'an'ı okudu. Allah'ın kendisini onunla gönderdiğini söyledi ve onu inkâr edenlere benzerini getirmeleri için meydan okudu. Bu, tarihe dair bir iddiadır.
+- see: Q24
+  show: "Menteşe"
+  say: |
+    İki gövdeden hiçbiri ötekinden türetilemez. Tek bir noktada buluşurlar ve biz ona menteşe diyoruz. İnsanlara konuşabilen bir Yaratıcı varsa ve bu metin başka hiç kimseden gelmediyse, o halde bu adam gönderilmiştir.
+- see: crown
+  show: "Mesaj ve istediği hayat"
+  say: |
+    Mesajın söylediği her şey ve istediği her şey oradan filizlenir. Namaz. Sadaka. Adalet. Bağışlama. Gelecek bir hayat.
+- see: history-1012
+  show: "1012 | Halîmî | Tek bir cümleden çıkarılan iman esasları"
+  say: |
+    İnsanlar bu bütünü görmeye bin yıldır çalışıyor. Bin on iki yılında vefat eden Halîmî, iman esaslarını tek bir cümleden, şehadet kelimesinden çıkardı.
+- see: history-1111
+  show: "1111 | Gazâlî | Bir mesaja güvenilmeden önce neyin bilinmesi gerekir"
+  say: |
+    Bin yüz on bir yılında vefat eden Gazâlî, bir mesaja güvenilebilmesi için önce hangi şeylerin akılla bilinmesi gerektiğini sordu.
+- see: history-1236
+  show: "1236 | İbnü'l-Hanbelî | Kur'an'ın kendi delilleri, sıraya konmuş"
+  say: |
+    Bin iki yüz otuz altı yılında vefat eden Şamlı İbnü'l-Hanbelî, Kur'an'ın kendi delillerini topladı ve sıraya koydu.
+- see: history-1355
+  show: "1355 | Îcî | Mesaj, dayandığı şeyi ispatlayamaz"
+  say: |
+    Bin üç yüz elli beş yılında vefat eden Îcî kuralı keskin biçimde koydu. Mesajın dayandığı şey, mesajla ispatlanamaz.
+- see: history-1490
+  show: "1490 | Sünûsî | Her inanca delili verilmiş"
+  say: |
+    Bin dört yüz doksan yılında vefat eden Tilimsanlı Sünûsî, her inanca delilini verdi ve birinin ötekine nasıl yaslandığını gösterdi.
+- see: history-2004
+  show: "2004 | Rosalind Ward Gwynne | Kur'an nasıl delil getirir"
+  say: |
+    Ve iki bin dört yılında Rosalind Ward Gwynne, Kur'an'ın nasıl delil getirdiğine dair bir inceleme yayımladı ve delillerini Allah ile insanlar arasındaki ahde kadar götürdü.
+- see: history-2026
+  show: "2026 | islam.museum | Bütünün haritası"
+  say: |
+    Her biri bir parçayı çizdi. Biz bütünün, ilk fikirden gündelik hayata kadar, mezhepleri yan yana koyan ve herkesin açıp sınayabileceği daha önceki bir haritasını aradık. Bulamadık.
+- see: whole
+  show: "6.236 âyet gerekçeleri için okundu"
+  say: |
+    Böylece açık ve ücretsiz bir İslâm müzesi olan islam.museum bir tane yaptı. Yapay zekâ modelleri altı bin iki yüz otuz altı âyetin hepsini, çeviriden, verdikleri gerekçeler için okudu. Ana hadis mecmualarını taradılar ve çeşitli mezheplerden âlimlerin kitaplarını okudular. Ve bir program, hiçbir fikrin kendini ispatlamak için kullanılmadığını denetler.
+- see: fall-Q10
+  show: "Yaratıcı'yı çıkarın"
+  say: |
+    Ve bunu sınayabilirsiniz. Yaratıcı'yı çıkarın, haritada {Q10} başka fikir bütün yollarını kaybeder.
+- see: fall-O09
+  show: "Başlangıç delilini çıkarın"
+  say: |
+    Şimdi o Yaratıcı için en ünlü delillerden birini, evrenin bir başlangıcı olduğunu, çıkarın. Başka hiçbir şey kımıldamaz. Başka yollar kalır.
+- see: Q09
+  show: "Allah'ın aldatmadığını nasıl biliriz?"
+  say: |
+    Mezheplerin nerede ayrıldığını da görebilirsiniz. Çoğu zaman tek bir soruya varır: Allah'ın aldatmadığını nasıl biliriz?
+- see: whole
+  show: "Bir ispat değil. Bir harita. Henüz hiçbir âlim gözden geçirmedi."
+  say: |
+    Şimdi, bunun ne olmadığı. İslâm'ın doğru ya da yanlış olduğunu ispatlamaz. Neyin neye dayandığını gösterir. Henüz hiçbir âlim gözden geçirmedi. Hataları olacaktır ve her çizgi açıktır, bulunabilmeleri için.
+- see: whole
+  show: "Aynı harita üzerinde aynı yer"
+  say: |
+    Neden önemli? İnanıyorsanız, inancınızın neye dayandığını görebilirsiniz. Şüphe ediyorsanız, tam olarak nerede olduğunu. Ve aynı fikirde olmayan iki kişi, aynı harita üzerinde aynı yeri gösterebilir.
+- see: end
+  say: |
+    İslâm Kuramı. Büyümesini izleyin, istediğiniz yerde durun: theory nokta islam nokta museum.
