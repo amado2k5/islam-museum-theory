@@ -4,7 +4,7 @@
 
 1. **The Qur'an was read whole for its arguments.** Six readers went through all 6,236 verses in Pickthall's translation and
    recorded every place where the text gives a reason for a claim: 333 arguments, each with its premises, stated and assumed.
-   Forty more were added later: for steps that had too little behind them, and from two Arabic books on the Qur'an's arguments. With 66
+   Forty-four more were added later: for steps that had too little behind them, and from two Arabic books on the Qur'an's arguments. With 66
    from the hadith there are 443.
 2. **Hadith.** The museum's passage records and al-Nawawi's Forty gave the first layer. The six books and the Muwatta (35,982
    reports with text) were then searched by program, and the writers read chapters that bear on their steps.

@@ -14,8 +14,9 @@ exists.
 
 **The nearest neighbour in method** is a 2026 preprint that turns theological claims into an argument graph and lets
 weakness spread through it, with kalam as its proposed test case (Almodarresieh, below). It is close enough that this
-project should cite it and should not claim the idea of graphing Islamic theological argument as new. By its abstract it
-does not take the Qur'an as its source, and says its central claims still need validation.
+project should cite it and should not claim the idea of graphing Islamic theological argument as new. It is a proposal: it sets
+out the framework and names kalam as its first case, presents no finished graph of kalam, does not take the Qur'an as its source, and
+says that the framework has yet to be validated.
 
 ## The nearest ancestors
 
@@ -87,7 +88,7 @@ articles and summaries, not read in full.
 
 | Work | What it does, as far as seen | Seen |
 |---|---|---|
-| S. A. A. Almodarresieh, "A Fragility-Aware Argumentation Framework for Epistemic Risk Propagation: Formalization and a Case Study in Kalam Reasoning", preprint, 2026 ([record](https://philarchive.org/rec/ALHAFA-4)) | Breaks claims into an argument graph, labels why each link is uncertain, and spreads a fragility score through it; outlines kalam as the demonstration. | abstract |
+| S. A. A. Almodarresieh, "A Fragility-Aware Argumentation Framework for Epistemic Risk Propagation: Formalization and a Case Study in Kalam Reasoning", preprint, 2026 ([record](https://philarchive.org/rec/ALHAFA-4)) | Breaks claims into an argument graph, labels why each link is uncertain, and spreads a fragility score through it; outlines kalam as the demonstration. | read, all but the closing page |
 | GitHub user "larsbx", *hanbali-formalization* and related repositories, 2026 ([code](https://github.com/larsbx/hanbali-formalization)) | A programme to model Hanbali legal sciences in the Lean proof assistant, keeping disputes open. Law, not the order of belief. | opened (README) |
 | Kamran, Basharat and others, *SemanticTafsir*, Semantic Web, 2026 | A knowledge graph of al-Tabari's commentary: verses, interpretations and reports, not premises and conclusions. | listing |
 | J. A. Bergstra, "Real Islamic Logic", 2011 ([arXiv](https://arxiv.org/abs/1103.4515)) | On what a logic for Islamic reasoning would be. | listing |
@@ -132,4 +133,4 @@ other claims were not all checked, and nothing was copied from it into the table
 
 ## What to read before claiming anything is new
 
-Almodarresieh's preprint in full, then al-Tufi's *'Alam al-jadhal*, the Spinoza graph, and Albo on roots.
+Al-Tufi's *'Alam al-jadhal*, the Spinoza graph, and Albo on roots.
