@@ -15,6 +15,8 @@ religious rulings. Ordering the creed by dependence is an old idea; [what came b
 
 - [The theory as a whole](docs/theory.md): start here
 - [The 81 chapters](docs/steps/), and [every step with its routes](docs/layers.md)
+- The white paper, [in English](paper/theory-of-islam.en.md) and [in Arabic](paper/theory-of-islam.ar.md)
+- [The whole book in Arabic](docs/ar/)
 - [Hard questions](docs/challenges.md) and [where it can be attacked](docs/gaps.md)
 - [Method, and what was and was not checked](docs/method.md), [experiments](docs/experiments.md), [data](docs/data.md),
   [an independent attempt](docs/independent-check.md), [the graph database](docs/neo4j.md)
@@ -29,6 +31,9 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python scripts/build_book.py
 .venv/bin/python scripts/build_site.py       # writes dist/
 ```
+
+A language is `docs/<lang>/`, `data/<lang>/` and `data/words/<lang>.yaml`, written by `data/ar/GUIDE.md`; it is published once it stands in `LANGS` in
+`scripts/words.py`. A translation paraphrases scripture and never types it: `scripts/check_quotes.py` finds the runs that slipped in.
 
 Every push is checked and built. **Only the founder deploys**, by starting *Deploy to theory.islam.museum* in the Actions tab. It publishes the site,
 checks the live address, and tells search engines through IndexNow which pages changed.

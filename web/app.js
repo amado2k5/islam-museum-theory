@@ -10,6 +10,12 @@ const $ = id => document.getElementById(id);
 const stage = $('stage'), ctx = stage.getContext('2d');
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const film = new URLSearchParams(location.search).has('film');
+const LANG = document.documentElement.lang, RTL = document.documentElement.dir === 'rtl', BASE = LANG === 'en' ? '' : '/' + LANG;
+
+/* ---- what the stage says by itself: data/words/<lang>.yaml ---- */
+const SAY = DATA.say, plural = new Intl.PluralRules(LANG);
+const say = (text, n, k) => (typeof text === 'string' ? text : text['=' + n] ?? text[plural.select(n)] ?? text.other).replace('{n}', n).replace('{x}', n).replace('{k}', k);
+const [SANS, SERIF, SIZE] = RTL ? ['"Noto Naskh Arabic", Inter, sans-serif', 'Amiri, "Source Serif 4", serif', 23] : ['Inter, system-ui, sans-serif', '"Source Serif 4", Georgia, serif', 21];
 
 const HUE = {
   ground: '#c9935a', maker: '#e3bd68', follows: '#efd08b', text: '#7cc3cc', hinge: '#fff3d6',
@@ -22,7 +28,7 @@ parts.forEach((p, k) => p.steps.forEach(s => { partOf[s] = k; colorOf[s] = HUE[K
 /* ---- time ---- */
 // Each scene stays as long as its words take to read without hurry, for someone meeting the idea for the first time.
 const count = (...texts) => texts.join(' ').split(/\s+/).filter(Boolean).length;
-const read = (...texts) => 3.2 + count(...texts) * .4; // a look at the picture, then about 150 words a minute
+const read = (...texts) => 3.2 + count(...texts) * (RTL || LANG === 'tr' ? .5 : .4); // a look at the picture, then about 150 words a minute; where a word carries more, 120
 let OPENING = film ? 5.2 : 8; const GROW = 1.15;
 const at = {}, cards = [];
 let clock = OPENING;
@@ -83,7 +89,9 @@ let follow = true, target = null;
 const inset = () => {
   const side = $('detail').hidden ? 0 : (W > 760 ? $('detail').offsetWidth : 0);
   const words = !film && !side && W > 980 ? Math.min(590, W * .4) : 0; // room for the words on the left
-  return film ? { t: 60, b: 60, l: window.theory?.left ?? 60, r: window.theory?.right ?? 60 } : { t: 66, b: W > 980 ? 118 : side || W > 760 ? 150 : $('detail').hidden ? 330 : H * .62 + 10, l: 16 + words, r: 16 + side };
+  if (film) return { t: 60, b: 60, l: window.theory?.left ?? 60, r: window.theory?.right ?? 60 };
+  const [l, r] = RTL ? [side, words] : [words, side]; // words stand where reading begins, the chosen step where it ends
+  return { t: 66, b: W > 980 ? 118 : side || W > 760 ? 150 : $('detail').hidden ? 330 : H * .62 + 10, l: 16 + l, r: 16 + r };
 };
 function frame(ids, pad = 170, most = 1.05) {
   const pts = ids.map(place), i = inset();
@@ -171,7 +179,7 @@ function wrap(text, width) {
   }
   return lines;
 }
-const LABEL = '600 21px Inter, system-ui, sans-serif';
+const LABEL = `600 ${SIZE}px ${SANS}`;
 let labels = null;
 
 function draw(t) {
@@ -256,11 +264,11 @@ function draw(t) {
   // names of the great parts, when the camera is too far away to read the steps
   const far = 1 - show;
   if (far > 0 && tree > .5 && !focus) {
-    ctx.font = `600 ${Math.min(150, 17 / cam.z)}px "Source Serif 4", Georgia, serif`; ctx.textAlign = 'center';
-    for (const [text, x, y, k, id] of [['The ground', 0, 1960, 0, 'Q02'], ['The Maker', -1130, 1085, 1, 'Q10'], ['The text', 1010, 1010, 3, 'Q08'], ['The hinge', 330, 60, 4, 'Q43'], ['The message', -1180, -760, 5, 'Q25'], ['The life', 1240, -760, 8, 'H03']]) {
+    ctx.font = `600 ${Math.min(150, 17 / cam.z)}px ${SERIF}`; ctx.textAlign = 'center';
+    for (const [name, x, y, k, id] of [[0, 0, 1960, 0, 'Q02'], [1, -1130, 1085, 1, 'Q10'], [2, 1010, 1010, 3, 'Q08'], [3, 330, 60, 4, 'Q43'], [4, -1180, -760, 5, 'Q25'], [5, 1240, -760, 8, 'H03']]) {
       const g = ease((t - at[id]) / 1.2) * far; if (g <= 0) continue;
       ctx.globalAlpha = g * (fallen.size ? .4 : 1); ctx.lineWidth = 8 / cam.z; ctx.strokeStyle = 'rgba(7,27,39,.75)'; ctx.fillStyle = HUE[KEY[k]];
-      ctx.strokeText(text, x, y); ctx.fillText(text, x, y);
+      ctx.strokeText(SAY.names[name], x, y); ctx.fillText(SAY.names[name], x, y);
     }
     ctx.globalAlpha = 1;
   }
@@ -271,9 +279,9 @@ let shade = 0;
 function behind(tree, z) {
   if (shade > 0) {
     ctx.setTransform(1, 0, 0, 1, 0, 0);
-    const w = shadeWidth() * dpr, g = ctx.createLinearGradient(0, 0, w, 0);
+    const w = shadeWidth() * dpr, g = RTL ? ctx.createLinearGradient(W * dpr, 0, W * dpr - w, 0) : ctx.createLinearGradient(0, 0, w, 0);
     g.addColorStop(0, `rgba(0,0,0,${.97 * shade})`); g.addColorStop(.66, `rgba(0,0,0,${.97 * shade})`); g.addColorStop(1, 'rgba(0,0,0,0)');
-    ctx.globalCompositeOperation = 'destination-out'; ctx.fillStyle = g; ctx.fillRect(0, 0, w, H * dpr);
+    ctx.globalCompositeOperation = 'destination-out'; ctx.fillStyle = g; ctx.fillRect(RTL ? W * dpr - w : 0, 0, w, H * dpr);
   }
   ctx.globalCompositeOperation = 'destination-over';
   ctx.setTransform(z, 0, 0, z, W * dpr / 2 - cam.x * z, H * dpr / 2 - cam.y * z);
@@ -303,11 +311,11 @@ function caption(t) {
   box.classList.remove('in'); void box.offsetWidth; box.classList.add('in');
   const set = (k, title, body, rest = '') => { $('w-k').textContent = k; $('w-t').textContent = title; $('w-b').textContent = body; $('w-r').textContent = rest; };
   if (key === 'open') return set('', '', '');
-  if (key === 'end') return set('The whole', 'Two trunks and one hinge', 'What can be known of a Maker, and what can be known of a man and a text, meet at one point. Everything the message says and asks grows from there.', 'Choose any step to see what it rests on, or take it away to see what else loses its support.');
-  if (card) return set(`Part ${card.k + 1} of ${parts.length}`, parts[card.k].title, parts[card.k].about);
+  if (key === 'end') return set(...SAY.end);
+  if (card) return set(say(SAY.part, parts.length, card.k + 1), parts[card.k].title, parts[card.k].about);
   const s = steps[order[i]], r = routes(s)[0];
   box.style.setProperty('--c', colorOf[s.id]);
-  set(`${s.id} · ${parts[partOf[s.id]].title}`, s.name, s.statement[0].toUpperCase() + s.statement.slice(1), r ? 'Rests on: ' + r.needs.map(d => steps[d].name).join(' · ') : 'Rests on nothing before it.');
+  set(`${s.id} · ${parts[partOf[s.id]].title}`, s.name, s.statement[0].toUpperCase() + s.statement.slice(1), r ? SAY.rests + r.needs.map(d => steps[d].name).join(' · ') : SAY.bare);
 }
 
 /* ---- the player ---- */
@@ -316,7 +324,7 @@ if (calm) t = END;
 function press(state) {
   if (state && t >= END) { t = 0; follow = true; clear(); }
   playing = state;
-  $('play').setAttribute('aria-label', playing ? 'Pause' : 'Play'); $('play').dataset.on = playing;
+  $('play').setAttribute('aria-label', playing ? SAY.pause : SAY.play); $('play').dataset.on = playing;
 }
 function seek(to, stop = true) { t = Math.max(0, Math.min(END, to)); follow = true; clear(); if (stop && calm) playing = false; }
 const bounds = [0, ...order.map(s => at[s] + GROW), END];
@@ -335,8 +343,8 @@ function tick(ms) {
   caption(t);
   draw(t);
   $('seek').value = t / END * 1000; $('seek').style.setProperty('--p', t / END * 100 + '%');
-  const left = Math.ceil((END - t) / rate / 60), text = t >= END ? '' : left > 1 ? `${left} min left` : 'last minute';
-  if ($('left').textContent !== text) { $('left').textContent = text; $('seek').setAttribute('aria-valuetext', text || 'The end'); }
+  const left = Math.ceil((END - t) / rate / 60), text = t >= END ? '' : left > 1 ? say(SAY.left, left) : SAY.last;
+  if ($('left').textContent !== text) { $('left').textContent = text; $('seek').setAttribute('aria-valuetext', text || SAY.over); }
   $('follow').hidden = follow || !!chosen || t >= GROWN;
   if (!film) requestAnimationFrame(tick);
 }
@@ -352,29 +360,29 @@ function choose(id, quiet) {
   const s = steps[id], box = $('detail'), body = $('d-body'), list = routes(s), down = falls(id), direct = order.filter(i => routes(steps[i]).some(r => r.needs.includes(id)));
   box.hidden = false; body.replaceChildren(); body.style.setProperty('--c', colorOf[id]);
   body.append(el('p', `${id} · ${parts[partOf[id]].title}`, 'kicker'), el('h2', s.name), el('p', s.statement, 'claim'));
-  if (!held(s)) body.append(el('p', `Not held in this reading (${readings[reading]}).`, 'note'));
-  const go = el('a', 'Read the chapter', 'read'); go.href = `/steps/${id.toLowerCase()}/`; body.append(go);
+  if (!held(s)) body.append(el('p', say(SAY.notHeld, readings[reading]), 'note'));
+  const go = el('a', SAY.chapter, 'read'); go.href = `${BASE}/steps/${id.toLowerCase()}/`; body.append(go);
   if (held(s)) {
-    const label = down.length ? `Take it away: ${down.length} other${down.length > 1 ? 's lose' : ' loses'} every route` : 'Take it away: every other step still stands';
+    const label = down.length ? say(SAY.away, down.length) : SAY.stands;
     const away = el('button', label, 'away');
     away.disabled = !down.length;
     away.onclick = () => {
       if (fallen.size) { fallen = new Map(); away.textContent = label; target = near; return; }
       t = Math.max(t, GROWN); fallClock = 0; fallen = new Map([[id, 0]]);
       order.filter(i => down.includes(i)).forEach((i, k) => fallen.set(i, .5 + k * 1.6 / down.length * 1.0));
-      away.textContent = 'Put it back';
-      target = whole; $('live').textContent = `Without this step, ${down.length} others lose every route drawn here.`;
+      away.textContent = SAY.back;
+      target = whole; $('live').textContent = say(SAY.without, down.length);
       if (W < 760) box.classList.add('low');
     };
     body.append(away);
   }
-  body.append(el('h3', list.length > 1 ? `It can be reached ${list.length} ways` : list.length ? 'What it rests on' : 'It rests on nothing before it'));
+  body.append(el('h3', say(SAY.ways, list.length)));
   for (const r of list) {
-    const p = el('div', '', 'route'); p.append(el('p', r.by + (r.partial ? `. Partial: ${r.partial}.` : '.')));
+    const p = el('div', '', 'route'); p.append(el('p', r.by + '.' + (r.partial ? say(SAY.partial, r.partial) : '')));
     const c = el('div', '', 'chips'); r.needs.forEach(d => c.append(link(d))); p.append(c); body.append(p);
   }
-  if (direct.length) { body.append(el('h3', 'What uses it directly')); const c = el('div', '', 'chips'); direct.forEach(d => c.append(link(d))); body.append(c); }
-  if (s.note) { body.append(el('h3', 'Note'), el('p', s.note, 'note')); }
+  if (direct.length) { body.append(el('h3', SAY.uses)); const c = el('div', '', 'chips'); direct.forEach(d => c.append(link(d))); body.append(c); }
+  if (s.note) { body.append(el('h3', SAY.note), el('p', s.note, 'note')); }
   box.classList.remove('low'); box.scrollTop = 0;
   target = near;
   function near() { return frame([id, ...routes(s).flatMap(r => r.needs), ...direct.slice(0, 5)], 190, .95); }
@@ -429,10 +437,10 @@ $('in').onclick = () => zoom(1.35); $('out').onclick = () => zoom(1 / 1.35); $('
 $('follow').onclick = () => { follow = true; target = null; };
 $('close').onclick = () => { clear(); follow = t < GROWN; if (!follow) target = whole; };
 $('seek').oninput = e => seek(e.target.value / 1000 * END);
-$('rate').onclick = () => { rate = { 1: 2, 2: 4, 4: .5, .5: 1 }[rate]; $('rate').textContent = rate + '×'; $('rate').setAttribute('aria-label', `Speed ${rate} times`); };
+$('rate').onclick = () => { rate = { 1: 2, 2: 4, 4: .5, .5: 1 }[rate]; $('rate').textContent = rate + '×'; $('rate').setAttribute('aria-label', say(SAY.speed, rate)); };
 $('shape').onclick = () => {
   from = Object.fromEntries(order.map(i => [i, [...spot[i]]])); morph = 0; shape = shape === 'tree' ? 'rings' : 'tree';
-  $('shape').textContent = shape === 'tree' ? 'Rings' : 'Tree'; $('shape').setAttribute('aria-label', shape === 'tree' ? 'Show as rings' : 'Show as a tree');
+  $('shape').textContent = shape === 'tree' ? SAY.rings : SAY.tree; $('shape').setAttribute('aria-label', shape === 'tree' ? SAY.asRings : SAY.asTree);
   if (!chosen && t >= GROWN) target = whole;
 };
 const wide = $('wide');
@@ -459,6 +467,7 @@ Object.assign(cam, whole());
 press(playing);
 const first = location.hash.slice(1).toUpperCase();
 document.fonts.ready.then(() => { labels = null; });
+if (RTL) for (const f of [LABEL, '700 40px Amiri']) document.fonts.load(f, 'نظرية').then(() => { labels = null; }); // the canvas does not wait for a font by itself
 if (film) {
   // For the film: put the stage at an exact moment. The camera's glide is run in fixed steps, so frames repeat exactly.
   document.body.dataset.film = 'on'; playing = false;

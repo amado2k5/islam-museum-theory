@@ -1,0 +1,165 @@
+name: The Theory of Islam
+brand: The Theory of <b>Islam</b>
+skip: Skip to the text
+main: Main
+line: Every step of Islam and what it rests on, from the roots outward.
+watch: Watch Islam unfold as 81 connected steps, from the roots outward. Stop anywhere, zoom in, and see what each belief rests on and what rests on it.
+image: 'The Theory of Islam: a tree of ideas with two trunks that meet at one hinge'
+nav:
+- The map
+- The theory
+- All steps
+- Hard questions
+- Paper
+- About
+made: Made by AI models from the sources. <b>No scholar has reviewed it.</b> It gives no religious rulings.
+foot:
+- What came before
+- Method
+- Where it can be attacked
+- Experiments
+- Data and sources
+- An independent attempt
+- White paper
+- The whole book on one page
+- Data (JSON)
+- Source and corrections
+project: A project of <a href="https://islam.museum/en/">islam.museum</a>. Text CC BY-SA 4.0, data CC0, code MIT.
+around: Steps around this one
+rests: Rests on
+nothing_before: Nothing before it.
+used: Used directly by
+nothing_after: Nothing after it.
+order: Reading order
+before: Before
+next: Next
+step: Step {k} of {n}
+onmap: See it on the map
+all: All {n} steps
+all_line: Every step of the theory in reading order, each with its claim in one sentence.
+all_intro: 'In reading order. Each has a chapter: what it means, what it rests on, its evidence in the Qur''an and hadith, how scholars argued it, where Muslims differ, and the strongest objections.'
+book: The whole book
+book_line: The complete Theory of Islam on one page, to read or print.
+contents: Contents
+part: Part {k}. {t}
+back: Back to
+languages: Language
+pages:
+  about.md:
+  - About
+  - What the Theory of Islam is, what it found, why it matters and what to be careful about.
+  theory.md:
+  - The theory as a whole
+  - 'The central chapter: two trunks, one hinge, and where the schools of Islam part.'
+  challenges.md:
+  - Hard questions
+  - Is it new? Whose order is it? Does it collapse if one step goes? The strongest objections, answered.
+  gaps.md:
+  - Where it can be attacked
+  - The joints under most strain, and the faults of the construction.
+  prior-work.md:
+  - What came before
+  - Earlier attempts to order Islam's teachings by what depends on what, from al-Halimi to today.
+  method.md:
+  - Method
+  - How the theory was made, what was checked and what was not.
+  experiments.md:
+  - Experiments
+  - What happens to the structure when steps, schools and arrows are changed.
+  independent-check.md:
+  - An independent attempt
+  - What another AI model reached when asked the same question.
+  data.md:
+  - Data and sources
+  - The texts and data this work read.
+paper:
+- 'A white paper: how Islam looks as a graph of 81 claims, what each rests on, and why there are two trunks and not one root.'
+- Download the paper (PDF)
+map:
+  tree: 'A tree of 81 connected ideas that grows from its roots: two trunks, a hinge where they meet, and a crown. The same steps are in the list of all steps.'
+  about_this: About the Theory of Islam
+  all_steps: All steps
+  read: Read the theory
+  questions: Hard questions
+  paper: Paper
+  about: About
+  tagline: Eighty-one ideas, and what each one rests on.
+  now: What is on the stage now
+  again: Follow the story again
+  chosen: The chosen step
+  close: Close
+  controls: Controls
+  place: Place in the story
+  step_before: Step before
+  pause: Pause
+  next_step: Next step
+  speed: Speed 1 times
+  drawn: Order drawn
+  as_rings: Show as rings
+  rings: Rings
+  zoom_out: Zoom out
+  zoom_in: Zoom in
+  whole: Whole
+  full: Full screen
+  made: Made by AI models from the sources. No scholar has reviewed it.
+  quran: Qur'an
+  hadith: hadith
+  later: later scholars
+  find: Find a step
+  no_script: 'The moving map needs JavaScript. Everything in it is also written out: '
+say:
+  names:
+  - The ground
+  - The Maker
+  - The text
+  - The hinge
+  - The message
+  - The life
+  end:
+  - The whole
+  - Two trunks and one hinge
+  - What can be known of a Maker, and what can be known of a man and a text, meet at one point. Everything the message says and asks grows from there.
+  - Choose any step to see what it rests on, or take it away to see what else loses its support.
+  part: Part {k} of {n}
+  rests: 'Rests on: '
+  bare: Rests on nothing before it.
+  pause: Pause
+  play: Play
+  left: '{n} min left'
+  last: last minute
+  over: The end
+  notHeld: Not held in this reading ({x}).
+  chapter: Read the chapter
+  away:
+    one: 'Take it away: {n} other loses every route'
+    other: 'Take it away: {n} others lose every route'
+  stands: 'Take it away: every other step still stands'
+  back: Put it back
+  without: Without this step, {n} others lose every route drawn here.
+  ways:
+    =0: It rests on nothing before it
+    =1: What it rests on
+    other: It can be reached {n} ways
+  partial: ' Partial: {x}.'
+  uses: What uses it directly
+  note: Note
+  speed: Speed {n} times
+  rings: Rings
+  tree: Tree
+  asRings: Show as rings
+  asTree: Show as a tree
+film:
+  brand: The Theory of <i>Islam</i>
+  made: Made by AI models from the sources. No scholar has reviewed it.
+  long: 81 connected ideas, from the first to the last
+  short: What rests on what
+  notes:
+    open-1: To know this, what must be known first?
+    open-2: A description, not a sermon
+    open-3: The ground
+  maker: Take away the Maker
+  text: Take away the text
+  weak: Where it is weakest
+  open: Not a proof. Every line is open.
+  lose: '{n} others lose every route'
+  none: Nothing else moves

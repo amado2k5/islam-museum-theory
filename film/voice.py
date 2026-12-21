@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Turn a film's script into its speech list, and measure when each stretch of speech begins and ends.
 
-    python film/voice.py short|long text            # the text to give to the speech service, one paragraph a stretch
-    python film/voice.py short|long draft           # a rough reading by the Mac's own voice, only to time the picture
+    python film/voice.py short|long[.<lang>] text            # the text to give to the speech service, one paragraph a stretch
+    python film/voice.py short|long[.<lang>] draft           # a rough reading by the Mac's own voice, only to time the picture
 """
 import concurrent.futures
 import json
@@ -17,10 +17,15 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from check import falls_with, load  # noqa: E402
 
 name, mode = sys.argv[1], sys.argv[2]
+is_short, lang = name.startswith("short"), (name.split(".") + ["en"])[1]
+VOICE = {"en": "Daniel", "ar": "Majed", "fr": "Thomas", "es": "Mónica", "tr": "Yelda", "id": "Damayanti", "ur": "Majed"}  # of the Mac, for a draft only
 out = ROOT / "film" / "build" / name
 out.mkdir(parents=True, exist_ok=True)
 nodes = load()[0]
 count = {i: str(len(falls_with(nodes, "argument", i))) for i in ("Q10", "Q08")}
+if lang == "ar":  # a voice reads a figure in the wrong case or gender, so the number is written out: two-digit numbers of steps
+    units, tens = "- إحدى اثنتان ثلاث أربع خمس ست سبع ثمانٍ تسع".split(), "- - عشرون ثلاثون أربعون خمسون ستون سبعون ثمانون تسعون".split()
+    count = {i: f"{units[int(n[1])]} و{tens[int(n[0])]}" for i, n in count.items()}
 
 
 def clean(text):
@@ -32,7 +37,7 @@ def clean(text):
 
 def stretches():
     s = yaml.safe_load((ROOT / "film" / f"{name}.yaml").read_text())
-    if name == "short":
+    if is_short:
         return [{"key": x["see"], "say": clean(x["say"]), **({"show": x["show"]} if x.get("show") else {})} for x in s]
     rows = [{"key": f"open-{k}", "say": clean(p)} for k, p in enumerate(s["open"].strip().split("\n"))]
     for k, part in enumerate(yaml.safe_load((ROOT / "data" / "parts.yaml").read_text())):
@@ -42,7 +47,7 @@ def stretches():
 
 
 def gap(a, b):  # the silence after a stretch: longer where a part ends
-    if name == "short":
+    if is_short:
         return .75
     return 2.2 if b.startswith(("part", "close")) or a.startswith("part") else 1.5
 
@@ -54,7 +59,7 @@ if mode == "text":
 else:
     def speak(k):
         f = out / f"{k:03}.aiff"
-        subprocess.run(["say", "-v", "Daniel", "-r", "150", "-o", str(f), rows[k]["say"]], check=True)
+        subprocess.run(["say", "-v", VOICE[lang], "-r", "150", "-o", str(f), rows[k]["say"]], check=True)
         return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)], capture_output=True, text=True, check=True).stdout)
 
     with concurrent.futures.ThreadPoolExecutor(6) as pool:

@@ -33,6 +33,8 @@ jobs:
         run: |
           python scripts/check.py
           git diff --exit-code -- docs/theory.md docs/layers.md site/graph.js || { echo "::error::Generated files are out of date: run scripts/check.py and commit."; exit 1; }
+      - name: Translations keep every step, number, link and reference of the English
+        run: python scripts/check_arabic.py
       - name: Build the book and the site
         run: |
           python scripts/build_book.py

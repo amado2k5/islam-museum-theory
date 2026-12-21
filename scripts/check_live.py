@@ -34,6 +34,11 @@ for _ in range(24):  # a new address can take some minutes to get its certificat
 else:
     sys.exit(f"the live front page is not this build (status {status})")
 bad = [f"{p}: {s}" for p in ["/theory/", "/steps/q10/", "/robots.txt", "/sitemap.xml", "/llms.txt", "/paper/", "/ar/paper/", "/paper/theory-of-islam.en.pdf", "/paper/theory-of-islam.ar.pdf", "/data/theory.json", "/card.png"] if (s := get(p)[0]) != 200]
+for lang in ("en", "ar", "ur", "fr", "es", "tr", "id"):  # the museum links to each of these; one that is not written yet leads to the English map
+    status, body, _ = get(f"/{lang}/")
+    here = lang if (dist / lang / "index.html").exists() else "en"
+    if status != 200 or f'<html lang="{here}"'.encode() not in body:
+        bad.append(f"/{lang}/ does not lead to the {here} map ({status})")
 if get("/sitemap.xml")[1] != (dist / "sitemap.xml").read_bytes():
     bad.append("the live sitemap is not this build's")
 if get("/no-such-page/")[0] != 404:

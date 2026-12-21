@@ -1,43 +1,43 @@
 @@HEAD@@
 <body data-scene="open">
-<canvas id="stage" role="img" aria-label="A tree of 81 connected ideas that grows from its roots: two trunks, a hinge where they meet, and a crown. The same steps are in the list of all steps."></canvas>
+<canvas id="stage" role="img" aria-label="{{tree}}"></canvas>
 
 <header id="top">
-  <a class="brand" href="/about/" aria-label="About the Theory of Islam">@@MARK@@<span>The Theory of <b>Islam</b></span></a>
-  <nav aria-label="Main"><button id="list" type="button">All steps</button><a href="/theory/">Read the theory</a><a href="/questions/">Hard questions</a><a href="/paper/">Paper</a> <a href="/about/">About</a><a class="home" href="https://islam.museum/en/"><span aria-hidden="true">←</span><span class="long">Back to</span> islam.museum</a></nav>
+  <a class="brand" href="/about/" aria-label="{{about_this}}">@@MARK@@<span>{{brand}}</span></a>
+  <nav aria-label="{{main}}"><button id="list" type="button">{{all_steps}}</button><a href="/theory/">{{read}}</a><a href="/questions/">{{questions}}</a><a href="/paper/">{{paper}}</a><a href="/about/">{{about}}</a>@@LANGS@@{{home}}</nav>
 </header>
 
-<div id="opening"><div class="mark">@@MARK@@</div><h1>The Theory of <b>Islam</b></h1><p>Eighty-one ideas, and what each one rests on.</p></div>
+<div id="opening"><div class="mark">@@MARK@@</div><h1>{{brand}}</h1><p>{{tagline}}</p></div>
 
-<section id="words" aria-label="What is on the stage now"><p id="w-k"></p><h2 id="w-t"></h2><p id="w-b"></p><p id="w-r"></p></section>
+<section id="words" aria-label="{{now}}"><p id="w-k"></p><h2 id="w-t"></h2><p id="w-b"></p><p id="w-r"></p></section>
 
-<button id="follow" type="button" hidden>Follow the story again</button>
+<button id="follow" type="button" hidden>{{again}}</button>
 
-<aside id="detail" hidden aria-label="The chosen step"><button id="close" type="button" aria-label="Close">×</button><div id="d-body"></div></aside>
+<aside id="detail" hidden aria-label="{{chosen}}"><button id="close" type="button" aria-label="{{close}}">×</button><div id="d-body"></div></aside>
 
-<div id="bar" role="group" aria-label="Controls">
-  <div class="seek"><div id="segs" aria-hidden="true"></div><input id="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Place in the story"></div>
+<div id="bar" role="group" aria-label="{{controls}}">
+  <div class="seek"><div id="segs" aria-hidden="true"></div><input id="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="{{place}}"></div>
   <div class="row">
-    <button id="prev" type="button" aria-label="Step before"><svg viewBox="0 0 24 24"><path d="M7 5v14M19 5L10 12l9 7z"/></svg></button>
-    <button id="play" type="button" aria-label="Pause" data-on="true"><svg class="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg><svg class="go" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></button>
-    <button id="next" type="button" aria-label="Next step"><svg viewBox="0 0 24 24"><path d="M17 5v14M5 5l9 7-9 7z"/></svg></button>
-    <button id="rate" type="button" aria-label="Speed 1 times">1×</button>
+    <button id="prev" type="button" aria-label="{{step_before}}"><svg viewBox="0 0 24 24"><path d="M7 5v14M19 5L10 12l9 7z"/></svg></button>
+    <button id="play" type="button" aria-label="{{pause}}" data-on="true"><svg class="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg><svg class="go" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></button>
+    <button id="next" type="button" aria-label="{{next_step}}"><svg viewBox="0 0 24 24"><path d="M17 5v14M5 5l9 7-9 7z"/></svg></button>
+    <button id="rate" type="button" aria-label="{{speed}}">1×</button>
     <span id="left"></span>
     <span class="gap"></span>
-    <label class="pick"><span>Order drawn</span><select id="reading"></select></label>
-    <button id="shape" type="button" aria-label="Show as rings">Rings</button>
+    <label class="pick"><span>{{drawn}}</span><select id="reading"></select></label>
+    <button id="shape" type="button" aria-label="{{as_rings}}">{{rings}}</button>
     <span class="gap"></span>
-    <button id="out" type="button" aria-label="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
-    <button id="in" type="button" aria-label="Zoom in"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
-    <button id="fit" type="button">Whole</button>
-    <button id="wide" type="button" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    <button id="out" type="button" aria-label="{{zoom_out}}"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+    <button id="in" type="button" aria-label="{{zoom_in}}"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+    <button id="fit" type="button">{{whole}}</button>
+    <button id="wide" type="button" aria-label="{{full}}"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
   </div>
-  <p class="small">Made by AI models from the sources. No scholar has reviewed it. <span class="key"><i class="q"></i>Qur'an <i class="h"></i>hadith <i class="o"></i>later scholars</span></p>
+  <p class="small">{{made}} <span class="key"><i class="q"></i>{{quran}} <i class="h"></i>{{hadith}} <i class="o"></i>{{later}}</span></p>
 </div>
 
-<dialog id="index" aria-label="All steps"><div class="inner"><div class="find"><input id="find" type="search" placeholder="Find a step" aria-label="Find a step"><button id="index-x" type="button" aria-label="Close">×</button></div>@@INDEX@@</div></dialog>
+<dialog id="index" aria-label="{{all_steps}}"><div class="inner"><div class="find"><input id="find" type="search" placeholder="{{find}}" aria-label="{{find}}"><button id="index-x" type="button" aria-label="{{close}}">×</button></div>@@INDEX@@</div></dialog>
 <p id="live" class="sr" aria-live="polite"></p>
-<noscript><style>canvas,#bar,#opening,#words,#list{display:none!important}body{overflow:auto!important}.plain{position:static;max-width:46rem;margin:6rem auto;padding:1rem}</style><div class="plain"><h1>The Theory of Islam</h1><p>The moving map needs JavaScript. Everything in it is also written out: <a href="/theory/">the theory as a whole</a>, <a href="/steps/">all the steps</a> and <a href="/about/">what this is</a>.</p></div></noscript>
+<noscript><style>canvas,#bar,#opening,#words,#list{display:none!important}body{overflow:auto!important}.plain{position:static;max-width:46rem;margin:6rem auto;padding:1rem}</style><div class="plain"><h1>{{name}}</h1><p>{{no_script}}<a href="/theory/">{{read}}</a> · <a href="/steps/">{{all_steps}}</a> · <a href="/about/">{{about}}</a></p></div></noscript>
 <script id="data" type="application/json">@@DATA@@</script>
 <script type="module" src="@@APP@@"></script>
 </body>

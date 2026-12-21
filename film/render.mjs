@@ -1,5 +1,5 @@
 // Draw a film frame by frame from the site's own stage, in step with the measured speech, and join it to the voice.
-//   node film/render.mjs short|long [--from 10 --to 20] [--still 12.5,40 out-prefix] [--workers 8] [--out file.mp4]
+//   node film/render.mjs short|long[.<lang>] [--from 10 --to 20] [--still 12.5,40 out-prefix] [--workers 8] [--out file.mp4]
 // Needs: dist/ built and served (SITE, default http://localhost:8766), Chrome, ffmpeg, and puppeteer-core (PUPPETEER).
 import { spawn, execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -16,10 +16,10 @@ async function stage(browser) {
   const page = await browser.newPage();
   await page.setViewport({ width: W, height: H, deviceScaleFactor: 1 });
   page.on('pageerror', e => { console.error('page error:', e.message); process.exitCode = 1; });
-  await page.goto(SITE + '/?film', { waitUntil: 'networkidle0' });
+  await page.goto(SITE + (name.includes('.') ? `/${name.split('.')[1]}/?film` : '/?film'), { waitUntil: 'networkidle0' });
   await page.addStyleTag({ path: path.join(here, 'film.css') });
   await page.addScriptTag({ path: path.join(here, 'direct.js') });
-  await page.evaluate((n, t) => window.film.begin(n, t), name, timing);
+  await page.evaluate((n, t) => window.film.begin(n, t), name.split('.')[0], timing);
   await page.evaluate(() => document.fonts.ready);
   return page;
 }
