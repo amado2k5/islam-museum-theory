@@ -22,7 +22,7 @@ The OCR was made by the museum's own harvest (see its harvest register). It cont
 | Gwynne, *Logic, Rhetoric and Legal Reasoning in the Qur'an* (Routledge, 2004, ISBN 978-0415554190) | Closest earlier study | Purchase or library | Founder is looking |
 | al-Alma'i, *Manahij al-jadal fi al-Qur'an* | Arabic study of Qur'anic argument | turath.io, readable online | Not yet read |
 | al-Ghazali, *al-Qistas al-Mustaqim*, whole | Forms of inference | ghazali.org | Opening read only |
-| al-Nasafi's creed with al-Taftazani; al-Juwayni's *Irshad*; al-Ghazali's *Iqtisad* | The kalam ordering of steps | Scanned editions in public libraries (archive.org, waqfeya) | To confirm which are on the card |
+| al-Nasafi's creed with al-Taftazani; al-Juwayni's *Irshad*; al-Ghazali's *Iqtisad* | The kalam ordering of steps | Scanned editions in public libraries (archive.org, waqfeya) | Not found on the card |
 | Hadith grading for the four Sunan | A weak report should not carry an arrow | al-Albani's and al-Arna'ut's gradings; dorar.net | Not collected |
 | Qur'anic Arabic Corpus (word-by-word grammar) | Find "because", "so that", "if" in the Arabic, not a translation | corpus.quran.com (free, GNU licence) | Not collected |
 | Non-Sunni sources on their own ordering (for example the Shia five principles) | Needed to state those views fairly | Their primary works | Only summarised |

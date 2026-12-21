@@ -10,7 +10,7 @@ could draw the arrows differently, and several should be argued about ([gaps.md]
 a small set of roots.
 
 - **The trunk: there is one Maker.** Once that step is in place, almost every later step hangs from it. In the current
-  model 39 of the 53 nodes depend on it.
+  model 42 of the 57 nodes depend on it.
 - **The roots it stands on, and the roots beside it**, which do not follow from it: claims need a warrant; people can
   perceive and understand; there is an ordered world; nothing makes itself; people know justice and harm; there are
   observable facts about the messenger and the text. A further one, the inborn turn to God, is modelled as a second
@@ -34,7 +34,7 @@ The full list, level by level, is [layers.md](layers.md), generated from the dat
 
 Six readers went through all 6,236 verses of an English translation (Pickthall) and recorded every place where the
 text gives a reason for a claim. They recorded **333 arguments** (`data/quran-arguments/arguments.yaml`), each with its
-premises and verses; all are filed under the 31 Qur'an nodes.
+premises and verses; all are filed under the Qur'an nodes (32 in all).
 
 | What each argument mainly rests on (the reader's tag) | Arguments |
 |---|---|
@@ -81,9 +81,9 @@ not checked and are not used.
 
 ## Layer 3: later works
 
-Six steps that later scholarship states explicitly (`data/others/nodes.yaml`): the three channels of knowledge, mass
+Seven steps that later scholarship states explicitly (`data/others/nodes.yaml`): the three channels of knowledge, mass
 transmission, al-Ghazali's balances of inference, proofs from possibility and origination, the five necessities the
-law protects, and the extension of rules to new cases. One of them matters for the whole chain: **a reader today did
+law protects, the extension of rules to new cases, and the confirming sign. One of them matters for the whole chain: **a reader today did
 not witness the messenger**, so the facts about him and his text reach us only through transmission.
 
 ## The compression
