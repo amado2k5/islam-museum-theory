@@ -13,14 +13,15 @@ that anyone can see what each result rests on and what would fall without it. Ca
 it can, does everything hang from one first principle?
 
 The question is not foreign to the tradition. The Qur'an often gives a reason for what it says. Al-Ghazali drew the forms
-of valid inference out of its verses. The theologians ordered the creed so that each article leaned on the one before,
+of valid inference out of its verses. The theologians ordered the creed so that articles leaned on others already proved,
 and they had a name, *dawr*, for the fault of proving a thing by what depends on it.
 
 This work has two near ancestors. The first is a short book by Ibn al-Hanbali of Damascus (d. 1236), *Istikhraj al-jidal min al-Qur'an
 al-karim*, which gathers the Qur'an's own arguments and sets them in the order of a creed: the Maker, His oneness, resurrection, and the
 mission of Muhammad. The second is a creed of a few pages, *Umm al-Barahin* ("the mother of proofs") by the Ash'ari scholar
 Muhammad ibn Yusuf al-Sanusi of Tlemcen (d. 1490). He gives each article its proof, and the proofs lean on one another by name: the
-world began, so it has one who brought it about; so He has no beginning; so He has no end; so He is like nothing that began. What is
+world began, so it has one who brought it about; so He has no beginning; so He has no end; so He is like nothing that began. He does not
+always keep the order: his proof that God is one uses the reach of God's power, which he proves after it. What is
 attempted here differs in its breadth and its tests. It goes through every verse for its arguments, writes out their premises, carries
 the chain on through hadith to worship and conduct, sets the schools' different arrows side by side, and asks what falls when a step is
 refused. Neither starting from the Qur'an's own arguments nor ordering the creed by what depends on what is new, and both debts are
@@ -35,7 +36,7 @@ gladly owned.
   Maturidi, Mu'tazili and Athari. No single author need hold all the routes in his school's reading, and some reject one
   another's. The other two are not schools: one starts from the Qur'an's own arguments and fills their gaps from the
   theologians, and one asks what changes for a reader today, who was not there. The Imami Shia works consulted follow nearly
-  the Mu'tazili order up to the hinge. The imamate is treated in [H18](steps/H18.md) and [H14](steps/H14.md), and is not
+  the Mu'tazili order up to the hinge, except that Muhammad Baqir al-Sadr argues for the Maker, and for the messenger, by induction. The imamate is treated in [H18](steps/H18.md) and [H14](steps/H14.md), and is not
   drawn as a separate reading.
 - **No circles.** What the proof of the text rests on may not be proved from the text. A program checks this for every arrow
   that is drawn. It cannot see a circle hidden in a premise that is not drawn, so the chapters were also read for that.
@@ -131,8 +132,8 @@ What can fairly be drawn from it:
   one sent.
 - **The weakest step cannot be avoided.** That no other hidden agent produced the text ([Q38](steps/Q38.md)) has the thinnest
   support, and every way to the hinge that is drawn needs it.
-- **The testimony of faith has a similar shape**: no god but God, and Muhammad the messenger of God. Al-Sanusi saw this long ago,
-  and went further than this theory can (see below). As the steps are drawn here the likeness is loose: the first half is a step the
+- **The testimony of faith has a similar shape**: no god but God, and Muhammad the messenger of God. Al-Halimi (d. 1012)
+  already drew five articles from its first half, and al-Sanusi went further than this theory can (see below). As the steps are drawn here the likeness is loose: the first half is a step the
   hinge does not use ([Q12](steps/Q12.md)), and the second is the hinge itself.
 
 ### What the theologians said the message rests on
@@ -147,30 +148,37 @@ messengers does not depend on it, so it can be learned from them (*al-Mawaqif* w
 
 This is the hinge as it is drawn here. In every reading, what the first trunk supplies to it is that there is a Maker
 ([Q10](steps/Q10.md)), with knowledge and power ([Q13](steps/Q13.md)), who acts by will ([Q39](steps/Q39.md)), and in none is it oneness
-([Q11](steps/Q11.md)). The agreement is not an independent proof, since the arrows were drawn after reading these schools. It shows that
+([Q11](steps/Q11.md)). The agreement is with al-Iji and al-Razi, not with
+the whole school. Al-Sanusi is reported to hold that oneness too must be proved by reason first, since with two gods no act would come
+about, and so no sign (al-Dasuqi, *Hashiya*, pp. 53, 195). Nor is it an independent proof, since the arrows were drawn after reading these schools. It shows that
 the drawing is true to them. What the theory adds is the other side of the hinge, set out step by step: what has to be known about the man,
 the text and the challenge, and the two premises the old lists pass over, that no other hidden agent is at work ([Q38](steps/Q38.md)) and
-that the sender does not deceive ([Q09](steps/Q09.md)).
+that
+the sender does not deceive ([Q09](steps/Q09.md)). Al-Sanusi's own proof from the sign does rest on the second openly.
 
 ### Al-Sanusi's one root
 
 If anyone has shown the creed hanging from a single principle, it is al-Sanusi, at the end of the same creed. The whole of it, he says,
-is contained in the testimony. He takes *god* to mean one who needs nothing outside Himself, and whom everything else needs. From the
-first side, that He **needs nothing**, he draws that God exists, has no beginning and no end, is unlike what began, subsists by
-Himself and is free of every defect. From the second, that **everything needs Him**, he draws His life, the reach of His power, will
-and knowledge, and His oneness. From *Muhammad is the messenger of God* he draws the truthfulness of the messengers, and with it
-belief in the prophets, angels, scriptures and the Last Day.
+is contained in the testimony. He takes *god* to mean one who must exist and deserves worship, and, at the root of that, one who needs
+nothing outside Himself and whom everything else needs. From the first side, that He **needs nothing**, he draws that God exists, has no
+beginning and no end, is unlike what began, subsists by Himself, is free of every defect (and so hears, sees and speaks), acts for no aim
+and owes nothing. From the second, that **everything needs Him**, he draws His life, the unlimited reach of His power, will and
+knowledge, His oneness, that the whole world began, and that nothing created brings anything about by its own nature. From *Muhammad is
+the messenger of God* he draws first belief in the prophets, angels, scriptures and the Last Day, because the Prophet came confirming
+them, and then the messengers' truthfulness and faithfulness, and that human ills can befall them (his commentary, pp. 275-296).
 
 Two things follow for this theory.
 
 - **It supports what the analysis found on its own**: that God needs nothing ([Q42](steps/Q42.md)) carries far more than its quiet place
-  suggests, and that freedom from defect ([Q46](steps/Q46.md)) is reached through it.
+  suggests, and that freedom from defect ([Q46](steps/Q46.md)) is reached through it. But in his own chain of proof he calls the
+  rational argument from defect open to objection (p. 227), and rests God's truthfulness on His knowledge instead.
 - **It does not make the order of knowing one.** What he derives is what the testimony *contains*, once it is accepted. To show that
   there is such a being, he first argues from the world; and for the messengers he argues from the sign, which he takes as God
-  saying in effect, *My servant speaks truly in what he conveys from Me*. A world and a sign: the two starting points remain.
+  saying in effect, *My servant speaks truly in what he conveys from Me*. His commentary sends the reader back to those proofs at each
+  point. A world and a sign: the two starting points remain.
 
-The schools draw opposite things from the same root. Because God needs nothing, the Mu'tazila conclude that He never does wrong. Because
-God needs nothing, al-Sanusi concludes that He acts for no aim and that nothing is obligatory upon Him.
+The schools draw opposite things from the same root. Because God needs nothing and knows what is wrong, the Mu'tazila conclude
+that He never does it. Because God needs nothing, al-Sanusi concludes that He acts for no aim and that nothing is obligatory upon Him.
 
 So, in the order of coming to know, Islam does not hang from one step that belongs to it. It stands on two lines of
 argument, and turns on a hinge.
@@ -185,13 +193,23 @@ disputed arrows gather at one question: **how is it known that God does not dece
   it. So the Mu'tazili handbook read here, the Imami works, and al-Maturidi himself.
 - **Because deceit is a deficiency**, and God has none. So al-Razi, Ibn al-Humam and Ibn Taymiyya. All sides, they say, grant that
   reason knows perfection from deficiency, whatever they think about right and wrong.
-- **Because what is in the mind of one who knows cannot be false.** So al-Juwayni and al-Ghazali, who also hold that being *sent*
-  can be known before this question is settled, since an appointment is not a statement and cannot be false.
+- **Because what is in the mind of one who knows cannot be false.** So al-Juwayni, al-Ghazali and al-Sanusi. The first
+  two also hold that being *sent* can be known before this question is settled, since an appointment is not a statement and cannot be
+  false. Al-Sanusi takes the sign as a statement, and proves *sent* and *true* together.
 
 What each author then depends on is quite different. Taking each one's own way, this is how many steps fall when a premise is
 rejected:
 
 <!-- authors -->
+| Author | Moral knowledge (Q05) | Wrong is wrong for any agent (Q49) | God needs nothing (Q42) | God has no defect (Q46) | Dependence ends (Q45) |
+|---|---|---|---|---|---|
+| al-Ghazali | 1 | denied | 43 | 0 | 51 |
+| al-Sanusi | 1 | denied | 43 | 0 | 51 |
+| al-Razi | 1 | denied | 3 | 38 | 0 |
+| al-Maturidi | 40 | 33 | 43 | 0 | 0 |
+| Ibn al-Humam | 3 | 1 | 43 | 32 | 0 |
+| the *Sharh al-Usul al-Khamsa* | 41 | 34 | 43 | 0 | 50 |
+| Ibn Taymiyya | 1 | denied | 43 | 0 | 0 |
 <!-- /authors -->
 
 So the old dispute about whether reason knows good and evil is not a side question. For some authors most of the structure rests on
@@ -206,7 +224,8 @@ Each chapter states the strongest objections to its step. These joints bear the 
 1. **Dependence comes to an end** ([Q45](steps/Q45.md)). Why can the line of causes not simply go back for ever, or the world be a
    brute fact?
 2. **"No other hidden agent"** ([Q38](steps/Q38.md)). Nothing observable settles it, al-Razi himself points out the threatened
-   circle, and no way to the hinge goes round it.
+   circle, and no way to the hinge drawn here goes round it. An Ash'ari who holds that God alone brings anything about could pass it by,
+   at the price of that doctrine.
 3. **"The challenge went unanswered"** ([Q47](steps/Q47.md)), and from there to **"beyond human power"** ([Q37](steps/Q37.md)). The first
    is a negative, and historians doubt that it can be shown. For the second there is no agreed measure.
 4. **"Not mistaken"** ([Q23](steps/Q23.md), [Q24](steps/Q24.md)). What was known of him tells against lying. It does not exclude

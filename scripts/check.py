@@ -194,26 +194,31 @@ def report(nodes, arguments):
         "window.READINGS = " + json.dumps(READINGS) + ";\nwindow.GRAPH = " + json.dumps(graph, ensure_ascii=False) + ";\n")
 
 
-# How single authors reach "the Maker does not deceive" (Q09.md gives the citations): reading, and the routes each accepts.
+# How single authors reach "the Maker does not deceive" (Q09.md gives the citations): reading, the routes each accepts, and
+# whether the author uses the proof from possibility (O04).
 AUTHORS = {
-    "al-Ghazali": ("ashari", ["what is in the mind of one who knows cannot be false"]),
-    "al-Razi": ("ashari", ["deceit is a deficiency, and God has none"]),
-    "al-Maturidi": ("maturidi", ["deceit is wrong, and one who knows this and needs nothing does not do it"]),
-    "Ibn al-Humam": ("maturidi", ["deceit is a deficiency, and God has none"]),
-    "the *Sharh al-Usul al-Khamsa*": ("mutazili", ["deceit is wrong, and one who knows this and needs nothing does not do it"]),
-    "Ibn Taymiyya": ("athari", ["deceit is a deficiency, and God has none", "from wisdom"]),
+    "al-Ghazali": ("ashari", ["what is in the mind of one who knows cannot be false"], False),
+    "al-Sanusi": ("ashari", ["what is in the mind of one who knows cannot be false"], False),
+    "al-Razi": ("ashari", ["deceit is a deficiency, and God has none"], True),
+    "al-Maturidi": ("maturidi", ["deceit is wrong, and one who knows this and needs nothing does not do it"], True),
+    "Ibn al-Humam": ("maturidi", ["deceit is a deficiency, and God has none"], True),
+    "the *Sharh al-Usul al-Khamsa*": ("mutazili", ["deceit is wrong, and one who knows this and needs nothing does not do it"], True),
+    "Ibn Taymiyya": ("athari", ["deceit is a deficiency, and God has none", "from wisdom"], True),
 }
 
 
 def author_table(nodes):
-    rows = ["| Author | Moral knowledge (Q05) | Wrong is wrong for any agent (Q49) | God needs nothing (Q42) | God has no defect (Q46) |",
-            "|---|---|---|---|---|"]
-    for author, (reading, kept) in AUTHORS.items():
+    rows = ["| Author | Moral knowledge (Q05) | Wrong is wrong for any agent (Q49) | God needs nothing (Q42) | God has no defect (Q46) | Dependence ends (Q45) |",
+            "|---|---|---|---|---|---|"]
+    for author, (reading, kept, possibility) in AUTHORS.items():
         own = dict(nodes, Q09=dict(nodes["Q09"], routes=[r for r in nodes["Q09"]["routes"] if r["by"] in kept]))
         assert len(own["Q09"]["routes"]) == len(kept), author
+        if not possibility:
+            own = {i: dict(n, routes=[r for r in n["routes"] if "O04" not in r["needs"]]) if n["routes"] else n
+                   for i, n in own.items()}
         rows.append(f"| {author} | " + " | ".join(
             "denied" if reading in nodes[s].get("not_held_in", []) else str(len(falls_with(own, reading, s)))
-            for s in ("Q05", "Q49", "Q42", "Q46")) + " |")
+            for s in ("Q05", "Q49", "Q42", "Q46", "Q45")) + " |")
     return "\n".join(rows)
 
 
@@ -226,8 +231,8 @@ def fill_statement(nodes):
 
     if path.exists():
         path.write_text(re.sub(r"^\| ([^|]*)\((\w\d\d)\) \|[\d| ]+\|$", row, path.read_text(), flags=re.M))
-        path.write_text(re.sub(r"(?s)(<!-- authors -->\n).*?(\n<!-- /authors -->)",
-                               lambda m: m[1] + author_table(nodes) + m[2], path.read_text()))
+        path.write_text(re.sub(r"(?s)(<!-- authors -->\n).*?(<!-- /authors -->)",
+                               lambda m: m[1] + author_table(nodes) + "\n" + m[2], path.read_text()))
 
 
 def main():

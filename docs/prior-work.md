@@ -34,21 +34,29 @@ links used here, above all that resurrection is shown possible by reason and cer
 These two books supplied 24 arguments that our own reading of the Qur'an had missed or filed only elsewhere. They were added on
 20 December 2026, each with its page.
 
-**Al-Sanusi (d. 1490), *Umm al-Barahin*** ([text](https://www.arrabita.ma/%D9%85%D8%AA%D9%86-%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D9%85%D8%A7%D8%A9-%D8%A3%D9%85-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7/), from the edition of Khalid Zahri, Dar al-Kutub al-'Ilmiyya). Read in full.
+**Al-Halimi (d. 1012), *al-Minhaj fi shu'ab al-iman*** 1/183-187 (those pages read). Lists five articles about God, each set against an
+error, says that the one phrase *no god but God* contains them all, shows how for each, and sorts God's names under them. The earliest
+derivation of the creed from the testimony that we have seen. No chain of proofs.
 
-It is an ordered chain of proofs for the creed, in which later proofs cite earlier ones, followed by a derivation of the whole from the
-testimony of faith by way of one definition: God needs nothing, and everything needs Him. So **neither ordering the creed by
-dependence nor deriving it from one principle is new.** It covers God and the messengers. It does not work from the Qur'an's
-arguments, does not extend to worship, conduct or the evidence for the text, gives one school's order, and does not ask what falls if
-a step is denied. His longer creeds and his own commentary were not read.
+**Al-Sanusi (d. 1490), *Umm al-Barahin*, and his own commentary** (ed. Dar al-Taqwa, Damascus; the commentary printed with the Beirut
+edition is his pupil al-Mallali's). The creed was read in full; of the commentary, the argued part closely and the grammar and devotional
+chapters quickly. Every article about God and the messengers has a proof, and most proofs name the articles they use. The whole is then
+unfolded from the testimony, by way of one definition: God needs nothing, and everything needs Him. So **neither ordering the creed by
+dependence nor deriving it from one principle is new.** It covers God and the messengers. It does not work from the Qur'an's arguments,
+does not extend to worship, conduct or the evidence for the text, gives one school's order, and in what was read does not ask what falls
+if a step is denied. Al-Dasuqi (d. 1815), glossing it, sorts the creed into what only reason can show, what only report can show, and what
+either can: the "no circles" rule stated of this very creed.
 
 **Al-Ghazali (d. 1111) and al-Iji (d. 1355), with al-Jurjani (d. 1413)**, state the rule that no doctrine on which revelation depends may be
 proved from revelation, and list those doctrines (*al-Iqtisad*, p. 115; *al-Mawaqif* with the commentary, 1/205). Both passages were read. They
 are the classical source of the "no circles" rule used here.
 
-Muhammad Baqir al-Sadr, a modern Imami scholar, is reported to order his short theology from an inductive method to the Sender, the
-messenger and the message. Isma'il al-Faruqi is reported to write that no groundwork of Islam but *tawhid* will succeed. Both were
-found through a search by another AI model and have not been read.
+**Muhammad Baqir al-Sadr (d. 1980), *The Revealer, the Messenger, the Message*** (read in Ayoub's translation, not checked against the
+Arabic). A modern Imami scholar who reaches the Maker, and separately the messenger, by the same inductive method: two starting points, as
+here. He takes no step to end the line of causes, and passes from *an unseen factor* to *revelation* without excluding any other.
+
+Isma'il al-Faruqi is reported to write that no groundwork of Islam but *tawhid* will succeed. This was found through a search by another
+AI model and has not been read.
 
 ## Islam
 

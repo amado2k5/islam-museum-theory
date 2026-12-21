@@ -19,11 +19,11 @@ How many of the other steps are lost if one step is rejected, in each reading:
 | Q01 Claims need a warrant | 11 | 45 | 38 | 11 | 38 | 44 |
 | Q08 He recited this text, claimed it was from God, and challenged others to match it | 35 | 43 | 36 | 36 | 36 | 35 |
 | Q13 The Maker has the knowledge and power to make this world | 42 | 42 | 42 | 43 | 42 | 41 |
+| Q42 God needs nothing | 43 | 3 | 7 | 43 | 43 | 6 |
 | Q05 People know good from harm and injustice | 3 | 1 | 3 | 41 | 1 | 3 |
 | Q52 The world could have been otherwise | 33 | 41 | 34 | 34 | 34 | 33 |
 | Q33 The text can be understood | 32 | 40 | 33 | 33 | 33 | 32 |
 | Q39 The Maker has will and can address people | 31 | 39 | 32 | 32 | 32 | 31 |
-| Q42 God needs nothing | 39 | 0 | 4 | 39 | 39 | 3 |
 | Q50 The Maker knows all things and can do all things | 5 | 2 | 5 | 39 | 5 | 5 |
 | Q38 No other hidden agent produced it | 30 | 38 | 31 | 31 | 31 | 30 |
 | Q09 The Maker does not deceive | 30 | 37 | 31 | 31 | 31 | 30 |
@@ -138,7 +138,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **Q48 He passed the message on as he received it** (quran, premise, known by history, 1 arguments). He neither added to the message, nor hid any of it, nor confused it.
   - from his known character: Q36 _(partial: it tells against adding and hiding, not against honest confusion)_
   - one whom God sends is kept from corrupting what he is sent with: Q24 _(partial: it takes for granted that God, who sent him, would not let the message be spoiled (Q09, Q14))_
-  - Note: Argued from his known character, or, once he is accepted as sent, from the purpose of sending him.
+  - Note: Argued from his known character, or, once he is accepted as sent, from the purpose of sending him. Two claims are joined here. For al-Sanusi, that he falsified nothing is part of what the sign proves; that he hid nothing follows afterwards, from the command to follow him.
 - **Q49 Wrong is wrong for any agent** (quran, premise, known by reason, 1 arguments). What reason knows to be wrong would be wrong of God too, if He did it.
   - wrong is wrong in itself, whoever does it: Q05 _(From the Qur'an's arguments; Maturidi; Mu'tazili; A reader today)_
   - Note: The step the schools really dispute. The Mu'tazila and the Imamis hold it. Al-Maturidi argues from it, with limits of his own. Ash'aris deny it, and Ibn Taymiyya refuses to judge God by what is good or bad for creatures.
@@ -180,7 +180,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - its message works against them: Q33, Q01 _(partial: it tells against a spirit hostile to the message; of any other it says only that there is no evidence)_
   - a wise Maker who does not deceive would not let a fraud that no one can match stand unexposed: Q14, Q09, Q37 _(From the Qur'an's arguments; Mu'tazili; A reader today)_
   - made more plausible by, but not needing: Q36
-  - Note: The weakest support in the second trunk. al-Razi raises the circle himself: that devils are barred from it is known only through the messenger. The second route borrows from the first trunk, and would be a circle in the Maturidi and Athari readings, where a sign can itself lead to the Maker.
+  - Note: The weakest support in the second trunk. al-Razi raises the circle himself: that devils are barred from it is known only through the messenger. The second route borrows from the first trunk, and would be a circle in the Maturidi and Athari readings, where a sign can itself lead to the Maker. An Ash'ari who holds that God alone brings anything about can pass this step by, at the price of that doctrine; no author read here is found saying so.
 - **Q42 God needs nothing** (quran, conclusion, known by reason, 5 arguments). The Maker was not made and depends on no other, while everything He made depends on Him.
   - unmade, and so dependent on nothing: Q10
   - what cannot be otherwise depends on nothing: O04 _(Ash'ari; A reader today)_
@@ -208,8 +208,8 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - what cannot be otherwise lacks nothing: O04 _(Ash'ari; A reader today)_
   - Note: "Needs nothing" follows from being unmade. "Has no defect" takes a further premise about perfection. Most Ash'ari, Maturidi and Athari authors read here use it to show that God does not deceive. Some Ash'aris are reported to have held it known only by report; for them that use would be a circle.
 - **Q50 The Maker knows all things and can do all things** (quran, conclusion, known by reason, 6 arguments). There is nothing the Maker does not know and nothing possible that He cannot do.
-  - nothing marks where such power and knowledge would stop: Q13 _(partial: it needs a principle such as "a limit needs a reason", which no step supplies)_
-  - Note: The world shows great power and knowledge. That they have no limit takes a further principle, such as "a limit needs a reason". It cannot simply be taken from the text where the proof of the text already uses it. In the Mu'tazili reading, where people make their own acts, knowing what one has made does not yet cover those acts.
+  - a limit needs one who sets it, and what was not made has no one to set it: Q13, Q42
+  - Note: The world shows great power and knowledge. That they have no limit takes a principle of its own: that a limit needs one who sets it (al-Sanusi, in his commentary on Umm al-Barahin, p. 225). It cannot simply be taken from the text where the proof of the text already uses it. In the Mu'tazili reading, where people make their own acts, knowing what one has made does not yet cover those acts.
 
 ## Level 5
 
@@ -224,6 +224,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - two with unlimited power would hinder each other, and the world is ordered: Q50, Q03
   - what cannot be otherwise cannot be two: O04 _(Ash'ari; A reader today)_
   - reported, since the proof of the messenger does not rest on it: Q43
+  - Note: The route by report is al-Razi's and al-Iji's. Al-Sanusi is reported to refuse it: with two gods no act would come about, and so no sign.
 - **Q14 The Maker is wise: nothing is aimless** (quran, conclusion, known by reason, 5 arguments). Creation is not play, and nothing the Maker does is foolish or idle.
   - only need or ignorance leads to pointless acts: Q50, Q42 _(From the Qur'an's arguments; Maturidi; Mu'tazili; Athari; A reader today)_
   - reported: Q43 _(Ash'ari)_
@@ -250,14 +251,15 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **Q20 A reckoning is required** (quran, conclusion, known by reason, 4 arguments). Accounts are not settled here; justice, or purpose, needs a return.
   - from justice: Q15, Q17, Q07 _(From the Qur'an's arguments; Maturidi; Mu'tazili; Athari; A reader today)_
   - from purpose: Q14, Q17
+  - Note: Many Ash'aris would refuse both routes: for al-Sanusi God acts for no aim and owes nothing, and the next life is known by report (Q21).
 - **Q43 What he delivered is true** (quran, conclusion, known by revelation, 6 arguments). The message, being from One who does not deceive, is true and to be followed.
   - sent by One who does not deceive, and passed on faithfully: Q24, Q09, Q48
   - Note: al-Juwayni and al-Ghazali separate this from being sent: an appointment can be known before the truth of all that is delivered.
 - **Q44 A confirming sign shows that a claimant was sent** (quran, premise, known by reason, 12 arguments). When what no created power can do appears in answer to one who says he is sent, it counts as God confirming him.
   - it is an appointment, and an appointment is not a statement that could be false: Q39 _(Ash'ari)_
   - otherwise God could not make a true messenger known: Q13, Q39 _(Ash'ari)_
-  - to confirm a liar would be to deceive: Q39, Q09 _(From the Qur'an's arguments; Maturidi; Mu'tazili; Athari; A reader today)_
-  - Note: Ibn Rushd objects that a token works only if people already know what the token means. The schools explain differently why no liar could be given one.
+  - to confirm a liar would be to deceive: Q39, Q09
+  - Note: Ibn Rushd objects that a token works only if people already know what the token means. The schools explain differently why no liar could be given one. Ash'aris are divided: al-Sanusi takes the sign as God's own statement, which cannot be false; others take it as an appointment, which is not a statement.
 
 ## Level 7
 

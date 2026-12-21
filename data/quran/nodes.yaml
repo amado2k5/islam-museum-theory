@@ -241,6 +241,8 @@
   - by: reported, since the proof of the messenger does not rest on it
     needs:
     - Q43
+  note: 'The route by report is al-Razi''s and al-Iji''s. Al-Sanusi is reported to refuse it: with two gods no act
+    would come about, and so no sign.'
 - id: Q12
   name: Nothing else is divine
   kind: conclusion
@@ -444,6 +446,8 @@
     needs:
     - Q14
     - Q17
+  note: 'Many Ash''aris would refuse both routes: for al-Sanusi God acts for no aim and owes nothing, and the next
+    life is known by report (Q21).'
 - id: Q21
   name: There is a Last Day
   kind: conclusion
@@ -810,7 +814,9 @@
   statement: 'The text did not come from devils or any other created agent: it works against them.'
   note: 'The weakest support in the second trunk. al-Razi raises the circle himself: that devils are barred from
     it is known only through the messenger. The second route borrows from the first trunk, and would be a circle
-    in the Maturidi and Athari readings, where a sign can itself lead to the Maker.'
+    in the Maturidi and Athari readings, where a sign can itself lead to the Maker. An Ash''ari who holds that God
+    alone brings anything about can pass this step by, at the price of that doctrine; no author read here is found
+    saying so.'
   routes:
   - by: its message works against them
     needs:
@@ -933,8 +939,9 @@
   - '69:44'
   statement: When what no created power can do appears in answer to one who says he is sent, it counts as God confirming
     him.
-  note: Ibn Rushd objects that a token works only if people already know what the token means. The schools explain
-    differently why no liar could be given one.
+  note: 'Ibn Rushd objects that a token works only if people already know what the token means. The schools explain
+    differently why no liar could be given one. Ash''aris are divided: al-Sanusi takes the sign as God''s own statement,
+    which cannot be false; others take it as an appointment, which is not a statement.'
   routes:
   - by: it is an appointment, and an appointment is not a statement that could be false
     needs:
@@ -951,12 +958,6 @@
     needs:
     - Q39
     - Q09
-    readings:
-    - argument
-    - maturidi
-    - mutazili
-    - athari
-    - today
 - id: Q45
   name: Dependence comes to an end
   kind: premise
@@ -1032,7 +1033,9 @@
   - '53:3'
   - '69:44'
   statement: He neither added to the message, nor hid any of it, nor confused it.
-  note: Argued from his known character, or, once he is accepted as sent, from the purpose of sending him.
+  note: Argued from his known character, or, once he is accepted as sent, from the purpose of sending him. Two claims
+    are joined here. For al-Sanusi, that he falsified nothing is part of what the sign proves; that he hid nothing
+    follows afterwards, from the command to follow him.
   routes:
   - by: from his known character
     needs:
@@ -1073,15 +1076,15 @@
   - '67:14'
   - '2:20'
   statement: There is nothing the Maker does not know and nothing possible that He cannot do.
-  note: The world shows great power and knowledge. That they have no limit takes a further principle, such as "a
-    limit needs a reason". It cannot simply be taken from the text where the proof of the text already uses it.
-    In the Mu'tazili reading, where people make their own acts, knowing what one has made does not yet cover those
-    acts.
+  note: 'The world shows great power and knowledge. That they have no limit takes a principle of its own: that a
+    limit needs one who sets it (al-Sanusi, in his commentary on Umm al-Barahin, p. 225). It cannot simply be taken
+    from the text where the proof of the text already uses it. In the Mu''tazili reading, where people make their
+    own acts, knowing what one has made does not yet cover those acts.'
   routes:
-  - by: nothing marks where such power and knowledge would stop
+  - by: a limit needs one who sets it, and what was not made has no one to set it
     needs:
     - Q13
-    partial: it needs a principle such as "a limit needs a reason", which no step supplies
+    - Q42
 - id: Q51
   name: People find that they choose
   kind: premise
