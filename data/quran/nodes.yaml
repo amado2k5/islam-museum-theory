@@ -422,6 +422,9 @@
   - by: whoever began life can restore it
     needs:
     - Q13
+  helped_by:
+  - Q50
+  note: Al-Alma'i rests it on power and on the knowledge of every scattered part, which would call on Q50.
 - id: Q20
   name: A reckoning is required
   kind: conclusion

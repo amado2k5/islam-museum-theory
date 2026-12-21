@@ -200,6 +200,8 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - reported: Q43
 - **Q19 Raising the dead is possible** (quran, conclusion, known by reason, 18 arguments). Who began life can restore it, as dead land revives.
   - whoever began life can restore it: Q13
+  - made more plausible by, but not needing: Q50
+  - Note: Al-Alma'i rests it on power and on the knowledge of every scattered part, which would call on Q50.
 - **Q39 The Maker has will and can address people** (quran, conclusion, known by reason, 3 arguments). The Maker acts by choice, and is able to make His will known to a human being.
   - what could have been otherwise was chosen, and power reaches to addressing people: Q10, Q52, Q13
   - Note: Knowing and being able (Q13) give the ability to send, not yet a sender. al-Ghazali says that whoever denies divine speech must deny the very idea of a messenger.

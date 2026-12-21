@@ -53,7 +53,7 @@ are the classical source of the "no circles" rule used here.
 
 **Muhammad Baqir al-Sadr (d. 1980), *The Revealer, the Messenger, the Message*** (read in Ayoub's translation, not checked against the
 Arabic). A modern Imami scholar who reaches the Maker, and separately the messenger, by the same inductive method: two starting points, as
-here. He takes no step to end the line of causes, and passes from *an unseen factor* to *revelation* without excluding any other.
+here. He takes no step to end the line of causes, and passes from *an additional factor* to *revelation* (p. 130) without excluding any other.
 
 Isma'il al-Faruqi is reported to write that no groundwork of Islam but *tawhid* will succeed. This was found through a search by another
 AI model and has not been read.
