@@ -15,7 +15,6 @@ window.film = (() => {
     const box = document.createElement('div'); box.id = 'film';
     box.innerHTML = `<div id="f-dim"></div><div id="f-title">${MARK}<b>The Theory of <i>Islam</i></b><span></span></div><div id="f-line"></div><div id="f-sub"></div><div id="f-year"></div><div id="f-who"></div><div id="f-what"></div><div id="f-time"></div><div id="f-bar"></div><div id="f-made">Made by AI models from the sources. No scholar has reviewed it.</div>`;
     document.body.append(box);
-    const scrim = document.createElement('div'); scrim.id = 'f-scrim'; $('words').before(scrim); scrim.style.opacity = 0;
     if (name === 'long') {
       const steps = {}, cards = [];
       for (const r of rows) { if (r.key.startsWith('part-')) cards.push([r.from - .4, r.end - .4]); else if (S.steps[r.key]) steps[r.key] = r.from - .4; }
@@ -38,12 +37,12 @@ window.film = (() => {
     // While the film explains itself, the whole map stands behind it; then the dark, and the first step.
     const start = film.cards[0][0], intro = t < start;
     S.links(1); S.look = intro ? () => S.whole() : null;
+    const words = t < film.cards[0][0] ? 0 : close ? (k === 'close-0' ? 1 : 0) : Math.min(1, E((t - row.from + .4) / .5) * (1 - E((t - row.end + .75) / .35)));
+    S.shade(words);
     S.set(intro ? length : t, t);
     const o = by('open-0'), title = 1 - E((t - (o.to + .2)) / 1), last = by('close-4'), bye = E((t - last.from) / 1);
-    const words = t < film.cards[0][0] ? 0 : close ? (k === 'close-0' ? 1 : 0) : Math.min(1, E((t - row.from + .4) / .5) * (1 - E((t - row.end + .75) / .35)));
     $('words').style.setProperty('--in', words); $('words').style.visibility = words > .002 ? 'visible' : 'hidden';
     show('f-title', Math.max(title, bye)); show('f-dim', Math.max(title * .8, bye * .75, intro ? E((t - start + 1.6) / 1.4) : 1 - E((t - start - .1) / 1)));
-    $('f-scrim').style.opacity = words;
     $('f-title').querySelector('span').textContent = bye > 0 ? 'theory.islam.museum' : '81 connected ideas, from the first to the last';
     const note = rows.find(r => r.key.startsWith('open') && r.key !== 'open-0' && t >= r.from - .4 && t < r.end - .4);
     $('f-line').textContent = note ? { 'open-1': 'To know this, what must be known first?', 'open-2': 'A description, not a sermon', 'open-3': 'The ground' }[note.key] ?? '' : k === 'close-1' ? (t < (row.from + row.to) / 2 ? 'Take away the Maker' : 'Take away the text') : k === 'close-2' ? 'Where it is weakest' : k === 'close-3' ? 'Not a proof. Every line is open.' : '';

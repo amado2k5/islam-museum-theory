@@ -2,6 +2,7 @@
 """After a deploy: does the live site answer, with this build, to a browser and to crawlers?  check_live.py HOST dist"""
 import hashlib
 import pathlib
+import re
 import sys
 import time
 import urllib.error
@@ -22,10 +23,12 @@ def get(path, agent="Mozilla/5.0"):
         return 0, str(e).encode(), {}
 
 
+# Cloudflare adds a script tag of its own to every page of the islam.museum zone (its bridge for AI agents). It is not part of the build.
+ADDED = re.compile(rb'<script[^>]*/\.webmcp/bridge\.js[^>]*></script>')
 want = hashlib.sha256((dist / "index.html").read_bytes()).hexdigest()
 for _ in range(24):  # a new address can take some minutes to get its certificate
     status, body, headers = get("/")
-    if status == 200 and hashlib.sha256(body).hexdigest() == want:
+    if status == 200 and hashlib.sha256(ADDED.sub(b"", body)).hexdigest() == want:
         break
     time.sleep(10)
 else:

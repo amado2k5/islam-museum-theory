@@ -3,7 +3,6 @@
 #words *{animation:none!important;transition:none!important}
 #words.in{animation:none!important}
 #w-k{font-size:22px!important}#w-t{font-size:56px!important;line-height:1.1!important}#w-b{font-size:30px!important;line-height:1.42!important;margin-top:18px!important}#w-r{font-size:20px!important;line-height:1.5!important;margin-top:18px!important}
-#f-scrim{position:fixed;inset:0 auto 0 0;width:1060px;pointer-events:none;background:linear-gradient(90deg,#0b2838 0 62%,rgba(11,40,56,0))}
 #film{position:fixed;inset:0;pointer-events:none;color:#f9f8f6;font-family:Inter,sans-serif}
 #film>*{position:absolute}
 #f-dim{inset:0;background:#071b27}

@@ -175,20 +175,12 @@ const LABEL = '600 21px Inter, system-ui, sans-serif';
 let labels = null;
 
 function draw(t) {
-  ctx.setTransform(1, 0, 0, 1, 0, 0);
-  const sky = ctx.createLinearGradient(0, 0, 0, H * dpr);
-  sky.addColorStop(0, '#0c2c3c'); sky.addColorStop(1, '#071b27');
-  ctx.fillStyle = sky; ctx.fillRect(0, 0, W * dpr, H * dpr);
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, W * dpr, H * dpr);
   const z = cam.z * dpr;
   ctx.setTransform(z, 0, 0, z, W * dpr / 2 - cam.x * z, H * dpr / 2 - cam.y * z);
   labels ??= Object.fromEntries(order.map(id => [id, wrap(steps[id].name, 215)]));
 
   const tree = shape === 'tree' ? ease(morph) : 1 - ease(morph);
-  if (tree > 0) { // the soil line under which the roots lie
-    const g = ctx.createLinearGradient(0, 1370, 0, 2100);
-    g.addColorStop(0, 'rgba(120,78,40,0)'); g.addColorStop(.3, `rgba(120,78,40,${.17 * tree})`); g.addColorStop(1, `rgba(60,36,20,${.42 * tree})`);
-    ctx.fillStyle = g; ctx.fillRect(-9000, 1370, 18000, 6000);
-  }
   if (tree < 1) {
     ctx.lineWidth = 1.5;
     for (let l = 1; l <= 8; l++) {
@@ -272,7 +264,31 @@ function draw(t) {
     }
     ctx.globalAlpha = 1;
   }
+  behind(tree, z);
 }
+// Last of all, under what is drawn: where words stand on the picture it is faded out, and then the soil and the sky are laid beneath.
+let shade = 0;
+function behind(tree, z) {
+  if (shade > 0) {
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    const w = shadeWidth() * dpr, g = ctx.createLinearGradient(0, 0, w, 0);
+    g.addColorStop(0, `rgba(0,0,0,${.97 * shade})`); g.addColorStop(.66, `rgba(0,0,0,${.97 * shade})`); g.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.globalCompositeOperation = 'destination-out'; ctx.fillStyle = g; ctx.fillRect(0, 0, w, H * dpr);
+  }
+  ctx.globalCompositeOperation = 'destination-over';
+  ctx.setTransform(z, 0, 0, z, W * dpr / 2 - cam.x * z, H * dpr / 2 - cam.y * z);
+  if (tree > 0) { // the soil line under which the roots lie
+    const g = ctx.createLinearGradient(0, 1370, 0, 2100);
+    g.addColorStop(0, 'rgba(120,78,40,0)'); g.addColorStop(.3, `rgba(120,78,40,${.17 * tree})`); g.addColorStop(1, `rgba(60,36,20,${.42 * tree})`);
+    ctx.fillStyle = g; ctx.fillRect(-9000, 1370, 18000, 6000);
+  }
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  const sky = ctx.createLinearGradient(0, 0, 0, H * dpr);
+  sky.addColorStop(0, '#0c2c3c'); sky.addColorStop(1, '#071b27');
+  ctx.fillStyle = sky; ctx.fillRect(0, 0, W * dpr, H * dpr);
+  ctx.globalCompositeOperation = 'source-over';
+}
+const shadeWidth = () => film ? 1060 : W < 981 ? 0 : Math.min(704, W * .46);
 
 /* ---- the words that go with the picture ---- */
 let said = null;
@@ -314,13 +330,14 @@ function tick(ms) {
   if (playing) { t += dt * rate; if (t >= END) { t = END; press(false); } }
   settle(dt);
   if (target) { glide(target(), dt, 2.6); } else if (follow) glide(wish(t), dt, t < OPENING ? 1.1 : 1.5 * Math.max(1, rate * .8));
+  const wordy = W > 980 && follow && !chosen && t >= OPENING && t < GROWN;
+  shade = calm ? +wordy : Math.max(0, Math.min(1, shade + (wordy ? dt : -dt) / .8));
   caption(t);
   draw(t);
   $('seek').value = t / END * 1000; $('seek').style.setProperty('--p', t / END * 100 + '%');
   const left = Math.ceil((END - t) / rate / 60), text = t >= END ? '' : left > 1 ? `${left} min left` : 'last minute';
   if ($('left').textContent !== text) { $('left').textContent = text; $('seek').setAttribute('aria-valuetext', text || 'The end'); }
   $('follow').hidden = follow || !!chosen || t >= GROWN;
-  $('shade').hidden = !follow || !!chosen || t < OPENING || t >= GROWN;
   if (!film) requestAnimationFrame(tick);
 }
 
@@ -462,6 +479,7 @@ if (film) {
     restore() { fallen = new Map(); },
     pick(id) { chosen = id; needed = id ? beneath(id) : new Set(); },
     links(a) { links = a; },
+    shade(a) { shade = a; },
   };
 } else {
   if (steps[first]) choose(first, true);
