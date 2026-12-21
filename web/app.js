@@ -20,18 +20,23 @@ const partOf = {}, colorOf = {};
 parts.forEach((p, k) => p.steps.forEach(s => { partOf[s] = k; colorOf[s] = HUE[KEY[k]]; }));
 
 /* ---- time ---- */
-const OPENING = 5.2, CARD = 2.6, GROW = 1.15;
+// Each scene stays as long as its words take to read without hurry, for someone meeting the idea for the first time.
+const count = (...texts) => texts.join(' ').split(/\s+/).filter(Boolean).length;
+const read = (...texts) => 3.2 + count(...texts) * .4; // a look at the picture, then about 150 words a minute
+const OPENING = film ? 5.2 : 8, GROW = 1.15;
 const at = {}, cards = [];
 let clock = OPENING;
 parts.forEach((p, k) => {
-  cards.push({ k, from: clock, to: clock + CARD });
-  clock += CARD;
+  const card = film ? 2.6 : read(p.title, p.about) + 1;
+  cards.push({ k, from: clock, to: clock + card });
+  clock += card;
   for (const s of p.steps) {
     at[s] = clock;
-    clock += Math.min(6, 1.9 + steps[s].statement.split(' ').length * 0.15);
+    const first = steps[s].routes[0];
+    clock += film ? Math.min(6, 1.9 + count(steps[s].statement) * .15) : read(steps[s].name, steps[s].statement) + (first ? count(...first.needs.map(d => steps[d].name)) * .2 : 0); // names already met take half as long
   }
 });
-const GROWN = clock, END = clock + 7;
+const GROWN = clock, END = clock + (film ? 7 : 20);
 
 /* ---- places ---- */
 const RINGS = rings(steps, order);
@@ -312,6 +317,8 @@ function tick(ms) {
   caption(t);
   draw(t);
   $('seek').value = t / END * 1000; $('seek').style.setProperty('--p', t / END * 100 + '%');
+  const left = Math.ceil((END - t) / rate / 60), text = t >= END ? '' : left > 1 ? `${left} min left` : 'last minute';
+  if ($('left').textContent !== text) { $('left').textContent = text; $('seek').setAttribute('aria-valuetext', text || 'The end'); }
   $('follow').hidden = follow || !!chosen || t >= GROWN;
   if (!film) requestAnimationFrame(tick);
 }
