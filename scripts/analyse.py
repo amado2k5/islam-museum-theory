@@ -1,46 +1,40 @@
 #!/usr/bin/env python3
-"""Graph experiments: does every conclusion have to pass through one node?
+"""How much do the findings depend on single arrows? Removes each needed step from each route in turn.
 
-    ./.venv/bin/python scripts/analyse.py
+    python3 scripts/analyse.py
 """
-import json
-import pathlib
+import copy
 
-import networkx as nx
+from check import GOAL, HINGE, MAKER, READINGS, derive, falls_with, load, routes_in
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-nodes = {n["id"]: n for n in json.loads((ROOT / "site" / "graph.js").read_text()[len("window.GRAPH = "):-2])}
+nodes, _ = load()
+total = len(nodes) - 1
 
-g = nx.DiGraph((d, i) for i, n in nodes.items() for d in n["depends_on"])
-g.add_nodes_from(nodes)
-starts = [i for i in g if g.in_degree(i) == 0]
+print("Needed for the hinge in every reading:",
+      ", ".join(i for i in nodes if all(HINGE in falls_with(nodes, r, i) for r in READINGS)))
+print("Needed for the final step in every reading:",
+      ", ".join(i for i in nodes if all(GOAL in falls_with(nodes, r, i) for r in READINGS)))
 
-print("Redundant arrows (already implied by a longer path):",
-      g.number_of_edges() - nx.transitive_reduction(g).number_of_edges(), "of", g.number_of_edges())
+maker = falls_with(nodes, "argument", MAKER)
+text = falls_with(nodes, "argument", "Q23")
+print(f"\nReject the Maker: {len(maker)} of {total} fall. Reject the evidence for the text: {len(text)} fall.",
+      f"Both hold up {len(maker & text)}. Only the Maker: {len(maker - text)}. Only the text: {len(text - maker)}.")
+print("Does the evidence for the text need the Maker?", "yes" if "Q23" in maker else "no")
+print("Does the Maker need the evidence for the text?", "yes" if MAKER in text else "no")
 
-# A step needs ALL it depends on, so X is unavoidable for Y exactly when X is an ancestor of Y.
-goal = "Q40"
-needed = nx.ancestors(g, goal)
-print(f"The final step {goal} needs {len(needed)} of {len(nodes) - 1} other nodes;",
-      "starting points among them:", sorted(needed & set(starts)))
-
-print("\nIf one node is rejected, how much falls with it:")
-for i in sorted(nodes, key=lambda i: -len(nx.descendants(g, i)))[:10]:
-    print(f"  {i:4} {len(nx.descendants(g, i)):3}  {nodes[i]['name']}")
-
-# The other reading: a step survives if ANY one route to it survives. Dominators answer that.
-h = g.copy()
-h.add_edges_from(("ROOT", s) for s in starts)
-idom = nx.immediate_dominators(h, "ROOT")
-
-
-def chain(i):
-    out = []
-    while idom.get(i, "ROOT") != "ROOT":
-        i = idom[i]
-        out.append(i)
-    return out
-
-
-print(f"\nNodes every route to {goal} passes through (if any one support were enough):",
-      chain(goal)[::-1] or "none")
+print("\nSensitivity: with any one arrow removed, how many steps fall with each of these (lowest to highest):")
+for reading in READINGS:
+    seen = {i: [] for i in (MAKER, "Q23", HINGE, "Q05")}
+    trials = 0
+    for i in nodes:
+        for k, route in enumerate(nodes[i]["routes"]):
+            if reading not in route.get("readings", READINGS) or len(route["needs"]) < 2:
+                continue
+            for dep in route["needs"]:
+                changed = copy.deepcopy(nodes)
+                changed[i]["routes"][k]["needs"].remove(dep)
+                trials += 1
+                for s in seen:
+                    seen[s].append(len(falls_with(changed, reading, s)))
+    print(f"  {READINGS[reading]} ({trials} trials):",
+          "; ".join(f"{s} {min(v)} to {max(v)}, as drawn {len(falls_with(nodes, reading, s))}" for s, v in seen.items()))

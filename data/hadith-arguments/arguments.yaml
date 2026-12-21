@@ -68,7 +68,7 @@
   - nawawi40 33
   root: knowledge_and_reason
 - id: HA006
-  node: H04
+  node: H15
   name: Chain of transmission
   claim: As Ibn al-Mubarak put it (not a prophetic report), transmission needs named carriers or anyone could claim
     anything.
@@ -82,7 +82,7 @@
   other_refs: []
   root: knowledge_and_reason
 - id: HA007
-  node: H04
+  node: H17
   name: Knowledge leaves with the knowers
   claim: Knowledge is lost by the death of scholars, after which the ignorant are consulted and mislead.
   adds: new_content
@@ -95,7 +95,7 @@
   other_refs: []
   root: knowledge_and_reason
 - id: HA008
-  node: H04
+  node: H17
   name: Seeking knowledge is a road to salvation
   claim: Travelling to learn, and studying scripture together, is met with divine help toward Paradise.
   adds: specifies

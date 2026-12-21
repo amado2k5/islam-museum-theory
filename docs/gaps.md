@@ -1,24 +1,23 @@
 # Where the chain can be attacked
 
-A theory that cannot say where it might break is not much of a theory. These are the weakest joints in the current
-model. None is answered here.
+These are the weakest joints in the current model. None is answered here.
 
-| Joint | The objection | Where classical and later thought takes it up |
+| Joint | The objection | Where it is taken up |
 |---|---|---|
-| Claims need a warrant (Q01) | Skepticism: nothing can be known. | al-Nasafi's creed opens by affirming that things are real and knowable. |
-| Nothing makes itself (Q04) | The universe needs no cause, or the causal principle does not reach the whole. | Modern philosophy of religion; kalam arguments from origination. |
-| Maker → one (Q11) | The argument from disorder rules out rivals in conflict, not gods in full agreement. | Theologians' discussion of the argument of mutual hindrance. |
-| Wise and just (Q14, Q15) | The suffering of the innocent. | Theodicy; the Ash'ari, Maturidi, Athari and Mu'tazili positions on wisdom and justice differ. |
-| Just (Q15) rests on knowing justice (Q05) | Is a thing good because God commands it, or commanded because it is good? The answer changes the arrows. | The classical dispute on whether reason knows good and evil. |
-| Responsible (Q17) | If all is measured out, how is anyone answerable? | Debates on qadar and acquisition. |
-| Guidance is expected (Q18) | A creator might leave people to reason alone. | Debates on whether sending messengers is necessary, possible or only factual. |
-| This text and its messenger (Q23, Q24) | Other explanations of the text and the life; the argument from inimitability needs a judge of style. | Works on proofs of prophethood and on i'jaz; academic study of the Qur'an's origins. |
-| Transmission (O02) | How much of what reaches us is mass-transmitted, and how reliable are single reports? | Hadith criticism, classical and modern. |
+| The hinge: not his own, so from the Maker (Q24) | It rules out every other source in one line. The Qur'an itself answers some rivals (a teacher, a poet, a soothsayer, devils), but the list of alternatives has to be complete. | Works on proofs of prophethood; academic study of the Qur'an's origins. |
+| The Maker does not deceive (Q09) | Quoting the text for this is circular, and the other two routes are each disputed. | Kalam debates on divine truthfulness and on good and evil. |
+| The text is not his own (Q23) | Who judges that it is unmatched? | Works on i'jaz. |
+| Maker → knows and can do all (Q13) | A maker of this world need not be able to do everything. Almost all the Maker's weight passes through this one arrow. | Philosophy of religion ("the gap problem"). |
+| Nothing makes itself (Q04) | The world as a whole may need no cause. | Kalam and modern cosmological arguments. |
+| The Maker is one (Q11) | Order excludes gods in conflict, not gods in full agreement. al-Razi adds that oneness can also be known by report. | The argument from mutual hindrance. |
+| Wise and just (Q14, Q15) | The suffering of the innocent. | Theodicy; the schools differ. |
+| Responsible (Q17) and all is measured (Q41) | If all is decreed, how is anyone answerable? | Debates on decree and acquisition. |
+| Transmission (O02) | What exactly is mass-transmitted, and how sure are single reports? | Hadith criticism, classical and modern. |
 
 ## Flaws in the model itself
 
-- A dependency graph forbids circles. Faith and practice strengthen each other (Qur'an 8:2), which is a loop; the
-  model records only the logical order.
-- "Depends on" here means all of the listed steps are needed. It cannot yet say "either of these will do", except for
-  the single `also_supported_by` field.
-- The shares reported in `layers.md` are properties of this model. Draw one arrow differently and they change.
+- **The hubs rest on single arrows.** Remove the arrow from the Maker to "knows and can do all", and rejecting the
+  Maker brings down nothing, because oneness can then be known by report. The counts are properties of the drawing.
+- Faith and practice strengthen each other (Qur'an 8:2). That loop is not drawn.
+- Some reports rank duties ("the head of the matter"). The model has no such relation.
+- Each argument was filed under one step, though some serve several.

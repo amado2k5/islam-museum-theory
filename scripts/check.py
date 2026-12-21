@@ -1,8 +1,18 @@
 #!/usr/bin/env python3
-"""Check the theory graph and regenerate its derived files.
+"""Check the theory graph and regenerate docs/layers.md and site/graph.js.
 
-    python3 scripts/check.py                       # structure checks, writes docs/layers.md and site/graph.json
-    python3 scripts/check.py --museum ../islam-museum  # also checks every verse and hadith reference
+    python3 scripts/check.py                            # structure
+    python3 scripts/check.py --museum ../islam-museum   # also every verse and hadith reference
+
+A step has one or more ROUTES. Everything a route needs is required; any one route is enough.
+A route without `readings` holds in every reading; a route may be limited to some of them:
+
+    argument  the order drawn from the Qur'an's own arguments
+    ashari    obligation, justice and wisdom known by report (after al-Ghazali's al-Mustasfa and al-Razi's commentary)
+    athari    the inborn disposition is itself a route to the Maker (after Ibn Taymiyya and Ibn Abi al-Izz)
+    today     the argument reading, for someone who meets the messenger only through transmission
+
+`helped_by` names steps that make a step more plausible without being needed; it is not counted.
 
 Needs PyYAML.
 """
@@ -16,8 +26,15 @@ import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LAYERS = ["quran", "hadith", "others"]
-KINDS = {"starting-point", "premise", "conclusion", "report", "practice", "goal"}
+READINGS = {
+    "argument": "The Qur'an's own arguments",
+    "ashari": "Ash'ari ordering",
+    "athari": "Athari ordering",
+    "today": "A reader today",
+}
+KINDS = {"condition", "starting-point", "premise", "conclusion", "report", "practice", "goal"}
 WARRANTS = {"reason", "experience", "history", "revelation"}
+MAKER, HINGE, GOAL = "Q10", "Q24", "Q40"
 
 
 def load():
@@ -25,13 +42,15 @@ def load():
     for layer in LAYERS:
         for path in sorted((ROOT / "data" / layer).glob("*.yaml")):
             for node in yaml.safe_load(path.read_text()) or []:
-                nid = node.get("id")
-                if nid in nodes:
-                    errors.append(f"duplicate id {nid}")
+                if node["id"] in nodes:
+                    errors.append(f"duplicate id {node['id']}")
                 node["layer"] = layer
-                node.setdefault("depends_on", [])
-                nodes[nid] = node
+                nodes[node["id"]] = node
     return nodes, errors
+
+
+def load_arguments():
+    return [a for p in sorted((ROOT / "data").glob("*-arguments/*.yaml")) for a in yaml.safe_load(p.read_text()) or []]
 
 
 def check_nodes(nodes):
@@ -44,120 +63,157 @@ def check_nodes(nodes):
             errors.append(f"{nid}: unknown kind {n.get('kind')}")
         if n.get("warrant") not in WARRANTS:
             errors.append(f"{nid}: unknown warrant {n.get('warrant')}")
-        for dep in n["depends_on"]:
-            if dep not in nodes:
-                errors.append(f"{nid}: depends on unknown node {dep}")
-            elif LAYERS.index(nodes[dep]["layer"]) > LAYERS.index(n["layer"]):
-                errors.append(f"{nid}: a {n['layer']} node may not depend on a later layer ({dep})")
+        if "routes" not in n:
+            errors.append(f"{nid}: no routes field (use an empty list for a starting point)")
+        errors += [f"{nid}: helped by unknown step {d}" for d in n.get("helped_by", []) if d not in nodes]
+        for r in n.get("routes", []):
+            allowed = LAYERS.index(r.get("layer", n["layer"]))
+            if not r.get("needs") or not r.get("by"):
+                errors.append(f"{nid}: a route needs both `by` and `needs`")
+            for reading in r.get("readings", []):
+                if reading not in READINGS:
+                    errors.append(f"{nid}: unknown reading {reading}")
+            for dep in r.get("needs", []):
+                if dep not in nodes:
+                    errors.append(f"{nid}: needs unknown step {dep}")
+                elif LAYERS.index(nodes[dep]["layer"]) > allowed:
+                    errors.append(f"{nid}: route '{r['by']}' uses the later-layer step {dep} without saying so")
     return errors
 
 
-def levels(nodes):
-    """Longest path from a starting point; also detects cycles."""
-    level, seen = {}, set()
+def routes_in(node, reading):
+    return [r["needs"] for r in node["routes"] if reading in r.get("readings", READINGS)]
 
-    def visit(nid, stack):
-        if nid in level:
-            return level[nid]
-        if nid in stack:
-            raise ValueError("cycle: " + " -> ".join(stack[stack.index(nid):] + [nid]))
-        stack.append(nid)
-        level[nid] = 1 + max((visit(d, stack) for d in nodes[nid]["depends_on"]), default=-1)
-        stack.pop()
-        return level[nid]
 
-    for nid in nodes:
-        visit(nid, [])
+def derive(nodes, reading, without=()):
+    """Steps that can be reached, each with its level (its shallowest complete route), rejecting `without`."""
+    level = {i: 0 for i, n in nodes.items() if not n["routes"] and i not in without}
+    changed = True
+    while changed:
+        changed = False
+        for i, n in nodes.items():
+            if i in without or not n["routes"]:
+                continue
+            ready = [1 + max(level[d] for d in needs) for needs in routes_in(n, reading) if all(d in level for d in needs)]
+            if ready and min(ready) < level.get(i, len(nodes) + 1):
+                level[i] = min(ready)
+                changed = True
     return level
 
 
-def ancestors(nodes, level):
-    result = {}
-    for nid in sorted(nodes, key=level.get):
-        result[nid] = set(nodes[nid]["depends_on"])
-        for dep in nodes[nid]["depends_on"]:
-            result[nid] |= result[dep]
-    return result
+def find_cycle(nodes, reading):
+    done = set()
+
+    def visit(i, trail):
+        if i in done:
+            return None
+        if i in trail:
+            return trail[trail.index(i):] + [i]
+        for needs in routes_in(nodes[i], reading):
+            for d in needs:
+                found = visit(d, trail + [i])
+                if found:
+                    return found
+        done.add(i)
+        return None
+
+    return next((c for c in (visit(i, []) for i in nodes) if c), None)
 
 
-def check_refs(nodes, museum):
-    errors = []
-    passages = museum / "data" / "passage"
+def falls_with(nodes, reading, rejected):
+    """Steps lost, besides the rejected one, when one step is rejected."""
+    return set(derive(nodes, reading)) - set(derive(nodes, reading, {rejected})) - {rejected}
+
+
+def check_refs(nodes, arguments, museum):
+    errors, passages = [], museum / "data" / "passage"
     if not passages.is_dir():
         return [f"no passage records under {museum}"]
+
+    def verse(owner, ref):
+        if not re.fullmatch(r"\d+:\d+", str(ref)) or not (passages / f"quran-{ref.replace(':', '-')}.yaml").exists():
+            errors.append(f"{owner}: no such verse {ref}")
+
     for nid, n in nodes.items():
         for ref in n.get("verses", []):
-            if not re.fullmatch(r"\d+:\d+", str(ref)):
-                errors.append(f"{nid}: bad verse reference {ref!r}")
-            elif not (passages / f"quran-{ref.replace(':', '-')}.yaml").exists():
-                errors.append(f"{nid}: no such verse {ref}")
+            verse(nid, ref)
         for h in n.get("hadith", []):
             book, _, num = h.partition(" ")
             if not (passages / f"{book}-{num.zfill(4 + (not num.isdigit()))}.yaml").exists():
                 errors.append(f"{nid}: hadith {h} has no passage record in the museum")
-    for path in sorted((ROOT / "data").glob("*-arguments/*.yaml")):
-        for arg in yaml.safe_load(path.read_text()) or []:
-            if arg.get("node") not in nodes:
-                errors.append(f"{arg['id']}: filed under unknown node {arg.get('node')}")
-            for ref in arg.get("verses", []):
-                if not (passages / f"quran-{str(ref).replace(':', '-')}.yaml").exists():
-                    errors.append(f"{arg['id']}: no such verse {ref}")
+    for a in arguments:
+        for ref in a.get("verses") or []:
+            verse(a["id"], ref)
     return errors
+
+
+def report(nodes, arguments):
+    levels = {r: derive(nodes, r) for r in READINGS}
+    lost = {r: {i: falls_with(nodes, r, i) for i in nodes} for r in READINGS}
+    behind = {i: sum(a["node"] == i for a in arguments) for i in nodes}
+    out = ["# The steps, from no dependency to most dependency", "",
+           "Generated by `scripts/check.py`. Do not edit by hand.", "",
+           f"{len(nodes)} steps with {len(arguments)} arguments behind them. A step may have several routes; one complete",
+           "route is enough. Levels below follow the Qur'an's own arguments.", "",
+           "## Does everything hang from one step?", "",
+           "How many of the other steps are lost if one step is rejected, in each reading:", "",
+           "| Step | " + " | ".join(READINGS.values()) + " |", "|---|" + "---|" * len(READINGS)]
+    for i in sorted(nodes, key=lambda i: -max(len(lost[r][i]) for r in READINGS))[:18]:
+        out.append(f"| {i} {nodes[i]['name']} | " + " | ".join(str(len(lost[r][i])) for r in READINGS) + " |")
+    for target in (MAKER, HINGE, GOAL):
+        out += ["", f"## What cannot be missing for {target} ({nodes[target]['name']})", ""]
+        for r, label in READINGS.items():
+            need = [i for i in nodes if target in lost[r][i]]
+            out.append(f"- **{label}** ({len(need)}): " + (", ".join(need) or "nothing: more than one route") + ".")
+    main_levels = levels["argument"]
+    for lv in range(max(main_levels.values()) + 1):
+        out += ["", f"## Level {lv}", ""]
+        for i, n in nodes.items():
+            if main_levels[i] != lv:
+                continue
+            count = "" if n["layer"] == "others" else f", {behind[i]} arguments"
+            out.append(f"- **{i} {n['name']}** ({n['layer']}, {n['kind']}, known by {n['warrant']}{count}). {n['statement']}")
+            for r in n["routes"]:
+                only = f" _({'; '.join(READINGS[x] for x in r['readings'])})_" if r.get("readings") else ""
+                out.append(f"  - {r['by']}: {', '.join(r['needs'])}{only}")
+            if n.get("helped_by"):
+                out.append(f"  - made more plausible by, but not needing: {', '.join(n['helped_by'])}")
+            if n.get("note"):
+                out.append(f"  - Note: {n['note']}")
+    (ROOT / "docs" / "layers.md").write_text("\n".join(out) + "\n")
+    graph = [dict(n, arguments=behind[i], levels={r: levels[r][i] for r in READINGS}) for i, n in nodes.items()]
+    (ROOT / "site" / "graph.js").write_text(
+        "window.READINGS = " + json.dumps(READINGS) + ";\nwindow.GRAPH = " + json.dumps(graph, ensure_ascii=False) + ";\n")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--museum", type=pathlib.Path)
     args = ap.parse_args()
-
     nodes, errors = load()
+    arguments = load_arguments()
     errors += check_nodes(nodes)
+    ids = [a["id"] for a in arguments]
+    errors += [f"duplicate argument id {i}" for i in sorted({i for i in ids if ids.count(i) > 1})]
+    errors += [f"{a['id']}: filed under unknown step {a.get('node')}" for a in arguments if a.get("node") not in nodes]
     if not errors:
-        try:
-            level = levels(nodes)
-        except ValueError as exc:
-            errors.append(str(exc))
+        for r in READINGS:
+            cycle = find_cycle(nodes, r)
+            if cycle:
+                errors.append(f"{r}: circle " + " -> ".join(cycle))
+            else:
+                errors += [f"{r}: {i} cannot be reached" for i in set(nodes) - set(derive(nodes, r))]
     if args.museum and not errors:
-        errors += check_refs(nodes, args.museum)
+        errors += check_refs(nodes, arguments, args.museum)
     if errors:
         print("\n".join(errors))
         print(f"{len(errors)} errors")
         return 1
-
-    anc = ancestors(nodes, level)
-    below = {nid: sum(nid in a for a in anc.values()) for nid in nodes}
-    roots = [nid for nid, n in nodes.items() if not n["depends_on"]]
-
-    out = [
-        "# Layers, from no dependency to most dependency",
-        "",
-        "Generated by `scripts/check.py`. Do not edit by hand.",
-        "",
-        f"Nodes: {len(nodes)}. Starting points (depend on nothing): {len(roots)}.",
-        "",
-        "## Does everything hang from one node?",
-        "",
-        "| Starting point | Nodes that depend on it | Share of the other nodes |",
-        "|---|---|---|",
-    ]
-    for r in sorted(roots, key=lambda r: -below[r]):
-        out.append(f"| {r} {nodes[r]['name']} | {below[r]} | {100 * below[r] // (len(nodes) - 1)}% |")
-    out += ["", "## Load-bearing nodes", "", "| Node | Nodes that depend on it |", "|---|---|"]
-    for nid in sorted(nodes, key=lambda i: -below[i])[:12]:
-        out.append(f"| {nid} {nodes[nid]['name']} | {below[nid]} |")
-    for lv in range(max(level.values()) + 1):
-        out += ["", f"## Level {lv}", ""]
-        for nid, n in nodes.items():
-            if level[nid] != lv:
-                continue
-            deps = ", ".join(n["depends_on"]) or "nothing"
-            out.append(f"- **{nid} {n['name']}** ({n['layer']}, {n['kind']}, known by {n['warrant']}). "
-                       f"{n['statement']} _Rests on: {deps}._")
-    (ROOT / "docs" / "layers.md").write_text("\n".join(out) + "\n")
-
-    graph = [dict(n, level=level[nid], dependants=below[nid]) for nid, n in nodes.items()]
-    (ROOT / "site" / "graph.js").write_text("window.GRAPH = " + json.dumps(graph, ensure_ascii=False) + ";\n")
-    print(f"ok: {len(nodes)} nodes, {max(level.values()) + 1} levels, {len(roots)} starting points")
+    report(nodes, arguments)
+    filed = {a["node"] for a in arguments}
+    bare = [i for i, n in nodes.items() if n["layer"] != "others" and i not in filed]
+    print(f"ok: {len(nodes)} steps, {len(arguments)} arguments, no circle in any of {len(READINGS)} readings;",
+          "steps with nothing behind them:", ", ".join(bare) or "none")
     return 0
 
 

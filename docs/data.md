@@ -7,10 +7,10 @@ Inventory of 20 December 2026. Source files stay where they are; none is copied 
 | Data | Size | Where | Used how |
 |---|---|---|---|
 | Qur'an, Arabic (Tanzil) with translations | 6,236 verses | islam.museum `data/passage/quran-*` | All read, in English (Pickthall). Arabic not yet used for reading. |
-| Hadith, six books and Malik's Muwatta, Arabic | 36,390 numbered entries in the files (not all have text) | microSD `hadithapi/` | Being swept against the hadith layer. |
+| Hadith, six books and Malik's Muwatta, Arabic | 36,390 numbered entries in the files (not all have text) | microSD `hadithapi/` | Searched against the hadith layer; about 5% read. |
 | Hadith passage records and the Forty | about 254 records and 42 reports | islam.museum | The first hadith layer. |
-| Commentaries on the Qur'an, OCR | more than 20 works | microSD `islam-museum-harvest/books/tafsir/` | Being used to test the key readings. |
-| Creed works, OCR (al-Tahawiyya and its commentary, al-Ibana, Dar' al-ta'arud, Kitab al-Iman and others) | 20 folders | microSD `islam-museum-harvest/books/aqeedah/` | Being used to compare orderings. |
+| Commentaries on the Qur'an, OCR | more than 20 works | microSD `islam-museum-harvest/books/tafsir/` | Used to test the key readings. |
+| Creed works, OCR (al-Tahawiyya and its commentary, al-Ibana, Dar' al-ta'arud, Kitab al-Iman and others) | 20 folders | microSD `islam-museum-harvest/books/aqeedah/` | Used to compare orderings. |
 | Legal theory (al-Mustasfa, al-Muwafaqat) | OCR | microSD `books/usul/` | Sources for later-works nodes. |
 
 The OCR was made by the museum's own harvest (see its harvest register). It contains recognition errors.

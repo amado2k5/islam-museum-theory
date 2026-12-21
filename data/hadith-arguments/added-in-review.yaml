@@ -1,0 +1,68 @@
+- id: HR01
+  node: H15
+  name: False attribution is a grave wrong
+  claim: To put words in the messenger's mouth is to earn the Fire, so reports must be guarded.
+  premises:
+  - 'assumed: his words bind, so inventing them misleads'
+  data_file_refs:
+  - bukhari 106
+  root: knowledge_and_reason
+  note: Added in the arrow review; read in the data file, whose numbers may differ from printed editions.
+- id: HR02
+  node: H15
+  name: Pass it on exactly as heard
+  claim: Whoever hears a report should convey it as heard, since the one it reaches may understand it better.
+  premises:
+  - 'stated: a later hearer may understand more than the carrier'
+  data_file_refs:
+  - tirmidhi 2657
+  - abudawud 3660
+  root: knowledge_and_reason
+  note: Added in the arrow review; read in the data file, whose numbers may differ from printed editions.
+- id: HR03
+  node: H16
+  name: Love comes before everything else
+  claim: No one fully believes until the messenger is dearer than parent, child and everyone; the sweetness of faith
+    is found when God and His messenger are loved most.
+  premises:
+  - 'assumed: what is loved most is what is followed'
+  data_file_refs:
+  - bukhari 14
+  - bukhari 15
+  - bukhari 16
+  root: revelation
+  note: Added in the arrow review; read in the data file, whose numbers may differ from printed editions.
+- id: HR04
+  node: H17
+  name: Knowledge goes when its bearers go
+  claim: Knowledge is not pulled out of people but goes with the learned, after which the ignorant are asked and
+    mislead.
+  premises:
+  - 'stated: people will ask someone, learned or not'
+  data_file_refs:
+  - bukhari 100
+  - bukhari 71
+  root: knowledge_and_reason
+  note: Added in the arrow review; read in the data file, whose numbers may differ from printed editions.
+- id: HR05
+  node: H18
+  name: Obedience only in what is right
+  claim: Men told by their commander to enter a fire refused, and were told that obedience is only in what is right.
+  premises:
+  - 'stated: a command to do wrong is not binding'
+  data_file_refs:
+  - bukhari 7145
+  root: moral_order
+  note: Added in the arrow review; read in the data file, whose numbers may differ from printed editions.
+- id: HR06
+  node: H18
+  name: Hold together when disagreement comes
+  claim: Those who live on will see much disagreement and should hold to his way and that of the rightly guided
+    successors.
+  premises:
+  - 'stated: disagreement will come'
+  data_file_refs:
+  - abudawud 4607
+  root: revelation
+  note: Added in the arrow review; read in the data file, whose numbers may differ from printed editions. Who the
+    successors are is read differently by Sunni and Shia Muslims.

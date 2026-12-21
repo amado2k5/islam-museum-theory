@@ -3,7 +3,9 @@
 A research project of [islam.museum](https://islam.museum): can Islam be set out as connected steps, from the one that
 depends on nothing to the one that depends on everything before it?
 
-**First draft. AI-drafted, not reviewed by a scholar, not published.**
+**Second draft. Made by AI models, not reviewed by a scholar, not published.**
+
+The finding so far: not one root but two trunks, the Maker and the evidence for the text, which meet at one hinge.
 
 - [The theory](docs/theory.md): start here
 - [All steps, level by level](docs/layers.md)
@@ -19,5 +21,5 @@ depends on nothing to the one that depends on everything before it?
 python3 scripts/check.py --museum ../islam-museum
 ```
 
-`data/quran/`, `data/hadith/` and `data/others/` hold the nodes. `data/quran-arguments/` (333) and
-`data/hadith-arguments/` (59) hold what is behind them.
+`data/quran/`, `data/hadith/` and `data/others/` hold the nodes. `data/quran-arguments/` (338) and
+`data/hadith-arguments/` (65) hold what is behind them.

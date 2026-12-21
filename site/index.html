@@ -14,7 +14,8 @@
   button[data-layer=hadith] { border-style: double; border-width: 3px; }
   button[data-layer=others] { border-style: dashed; }
   button.sel { border-color: var(--accent); border-width: 2px; }
-  button.up, button.down { border-color: var(--accent); }
+  button.up { border-color: var(--accent); }
+  button.down { border-color: #b3541e; }
   button.off { opacity: var(--dim); }
   #detail { position: sticky; bottom: 0; background: Canvas; border-top: 2px solid var(--accent); padding: .7rem 0;
     min-height: 5rem; }
@@ -22,47 +23,72 @@
 </head>
 <body>
 <h1>A theory of Islam</h1>
-<p>Research draft, AI-drafted, not reviewed by a scholar. Level 0 depends on nothing; each step depends on steps above
-it. Choose a step to see what it rests on and what rests on it. Double-lined steps come from hadith, dashed steps from later works.</p>
+<p>Research draft, AI-drafted, not reviewed by a scholar. Level 0 depends on nothing; each step rests on steps above
+it. Choose a step to see what falls if it is rejected. Double-lined steps come from hadith, dashed steps from later works. When a step is chosen, green steps are what it needs and orange steps are what falls without it.</p>
+<p><label>Reading: <select id="reading"></select></label></p>
 <main id="graph"></main>
 <div id="detail" role="status">Choose a step.</div>
 <noscript><p>The graph needs JavaScript. The same steps are listed in docs/layers.md.</p></noscript>
 <script src="graph.js"></script>
 <script>
 const byId = Object.fromEntries(GRAPH.map(n => [n.id, n]));
-const walk = (id, next, seen = new Set()) => { for (const i of next(id)) if (!seen.has(i)) { seen.add(i); walk(i, next, seen); } return seen; };
-const up = id => byId[id].depends_on;
-const down = id => GRAPH.filter(n => n.depends_on.includes(id)).map(n => n.id);
-const main = document.getElementById('graph');
-const buttons = {};
-for (let level = 0; level <= Math.max(...GRAPH.map(n => n.level)); level++) {
-  const row = main.appendChild(document.createElement('section'));
-  row.className = 'level';
-  row.appendChild(document.createElement('h2')).textContent = 'Level ' + level;
-  for (const n of GRAPH.filter(n => n.level === level)) {
-    const b = row.appendChild(document.createElement('button'));
-    b.textContent = n.name;
-    b.dataset.layer = n.layer;
-    b.setAttribute('aria-pressed', 'false');
-    b.onclick = () => select(n.id);
-    buttons[n.id] = b;
+const main = document.getElementById('graph'), detail = document.getElementById('detail');
+const picker = document.getElementById('reading');
+for (const [key, label] of Object.entries(READINGS)) picker.add(new Option(label, key));
+const routes = n => n.routes.filter(r => !r.readings || r.readings.includes(picker.value));
+
+// Everything that can still be reached when one step is rejected.
+function reach(without) {
+  const have = new Set(GRAPH.filter(n => !n.routes.length && n.id !== without).map(n => n.id));
+  for (let grew = true; grew;) {
+    grew = false;
+    for (const n of GRAPH) {
+      if (have.has(n.id) || n.id === without) continue;
+      if (routes(n).some(r => r.needs.every(d => have.has(d)))) { have.add(n.id); grew = true; }
+    }
   }
+  return have;
+}
+let buttons = {}, chosen = null;
+function draw() {
+  main.replaceChildren();
+  buttons = {};
+  const level = n => n.levels[picker.value];
+  for (let l = 0; l <= Math.max(...GRAPH.map(level)); l++) {
+    const row = main.appendChild(document.createElement('section'));
+    row.className = 'level';
+    row.appendChild(document.createElement('h2')).textContent = 'Level ' + l;
+    for (const n of GRAPH.filter(n => level(n) === l)) {
+      const b = row.appendChild(document.createElement('button'));
+      b.textContent = n.name;
+      b.dataset.layer = n.layer;
+      b.setAttribute('aria-pressed', 'false');
+      b.onclick = () => select(n.id);
+      buttons[n.id] = b;
+    }
+  }
+  if (chosen) select(chosen);
 }
 function select(id) {
-  const above = walk(id, up), below = walk(id, down);
+  chosen = id;
+  const n = byId[id], left = reach(id), needs = new Set(routes(n).flatMap(r => r.needs));
+  let lost = 0;
   for (const [i, b] of Object.entries(buttons)) {
-    b.className = i === id ? 'sel' : above.has(i) ? 'up' : below.has(i) ? 'down' : 'off';
+    const falls = i !== id && !left.has(i);
+    lost += falls;
+    b.className = i === id ? 'sel' : falls ? 'down' : needs.has(i) ? 'up' : 'off';
     b.setAttribute('aria-pressed', String(i === id));
   }
-  const n = byId[id];
-  const d = document.getElementById('detail');
-  d.replaceChildren();
-  d.appendChild(document.createElement('strong')).textContent = n.name;
-  const lines = [n.statement,
-    'Known by ' + n.warrant + '. Rests on ' + above.size + ' steps; ' + below.size + ' steps rest on it.' +
-    (n.verses ? ' Qur’an ' + n.verses.join(', ') + '.' : '')];
-  for (const t of lines) d.appendChild(document.createElement('div')).textContent = t;
+  detail.replaceChildren();
+  const line = (t, tag = 'div') => { detail.appendChild(document.createElement(tag)).textContent = t; };
+  line(n.name, 'strong');
+  line(n.statement);
+  for (const r of routes(n)) line('Reached ' + (routes(n).length > 1 ? 'either way: ' : '') + r.by + ' (' + r.needs.map(d => byId[d].name).join('; ') + ')');
+  line('Rejecting it brings down ' + lost + ' other steps.' + (n.verses ? ' Qur\u2019an ' + n.verses.join(', ') + '.' : ''));
+  if (n.note) line('Note: ' + n.note);
 }
+picker.onchange = draw;
+draw();
 </script>
 </body>
 </html>

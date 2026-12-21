@@ -1,393 +1,560 @@
 - id: Q01
   name: Claims need a warrant
-  kind: starting-point
+  kind: premise
   warrant: reason
-  depends_on: []
   verses:
   - '17:36'
   - 2:111
   statement: Nothing is to be asserted or followed without knowledge; guesswork and inherited custom are not proof.
-  arguments: 21
   note: Applies to creed. In practical law, jurists accept strong probability.
+  routes:
+  - by: knowing is possible, so claiming without it is blameworthy
+    needs:
+    - Q02
 - id: Q02
   name: People can perceive and understand
-  kind: starting-point
+  kind: condition
   warrant: experience
-  depends_on: []
   verses:
   - 16:78
   - '67:10'
   statement: Human beings are given hearing, sight and hearts, and can learn from what they perceive.
-  arguments: 5
+  routes: []
+  note: A condition of any knowledge at all, not a claim particular to Islam. It yields no conclusion by itself.
 - id: Q03
   name: An ordered, providing world is there
-  kind: starting-point
+  kind: premise
   warrant: experience
-  depends_on: []
   verses:
   - 2:164
   - 3:190
   statement: Heavens, earth, life, rain and food are observably there, ordered and useful to people.
-  arguments: 1
+  routes:
+  - by: seen
+    needs:
+    - Q02
 - id: Q04
   name: Nothing arises from nothing or makes itself
-  kind: starting-point
+  kind: premise
   warrant: reason
-  depends_on: []
   verses:
   - '52:35'
   - '52:36'
-  statement: What is made has a maker; people neither came from nothing nor created themselves.
-  arguments: 1
+  statement: What begins does not come from nothing, and nothing makes itself.
+  routes:
+  - by: self-evident to reason
+    needs:
+    - Q02
 - id: Q05
   name: People know good from harm and injustice
-  kind: starting-point
+  kind: premise
   warrant: reason
-  depends_on: []
   verses:
   - '91:8'
   - '90:10'
   statement: Justice, gratitude and responsibility are recognised before they are commanded.
-  arguments: 1
+  routes:
+  - by: recognised by the mind
+    needs:
+    - Q02
 - id: Q06
   name: People turn to one Lord in danger
   kind: starting-point
   warrant: experience
-  depends_on: []
   verses:
   - '30:33'
   - '10:22'
   statement: There is an inborn turning to God that distress uncovers.
-  arguments: 6
   note: 'Schools differ: some Sunni scholars take the inborn disposition as the ground of knowing God; others require
     a reasoned argument first. Verse 30:30 names the inborn disposition; some commentators hold that it is not sufficient
     faith by itself, and several read 7:172 as the signs in reason, which is the argument for Q10 again.'
-- id: Q10
-  name: There is a Maker
-  kind: conclusion
-  warrant: reason
-  depends_on:
-  - Q02
-  - Q03
-  - Q04
+  routes: []
+- id: Q07
+  name: Good and wrong are not repaid in this life
+  kind: premise
+  warrant: experience
   verses:
-  - '52:35'
-  - 2:164
-  statement: The world and the self have a maker and sustainer.
-  arguments: 12
-  also_supported_by:
-  - Q06
-  note: Commentators differ on the aim of 52:35, with some directing it to worship more than to existence.
-- id: Q11
-  name: The Maker is one
-  kind: conclusion
-  warrant: reason
-  depends_on:
-  - Q10
-  verses:
-  - '21:22'
-  - 23:91
-  statement: Two independent gods would wreck the order; there is one Lord.
-  arguments: 6
-- id: Q12
-  name: Nothing else is divine
-  kind: conclusion
-  warrant: reason
-  depends_on:
-  - Q11
-  - Q01
-  verses:
-  - 22:73
-  - '16:17'
-  - '112:3'
-  statement: Rivals create nothing, hear nothing and help no one; God has no partner or offspring.
-  arguments: 37
-- id: Q13
-  name: The Maker knows all and can do all
-  kind: conclusion
-  warrant: reason
-  depends_on:
-  - Q10
-  verses:
-  - '59:22'
-  - '67:14'
-  statement: Whoever made the world knows it wholly and nothing is beyond the Maker.
-  arguments: 20
-- id: Q14
-  name: 'The Maker is wise: nothing is aimless'
-  kind: conclusion
-  warrant: reason
-  depends_on:
-  - Q13
-  verses:
-  - 23:115
-  - '38:27'
-  - '44:38'
-  statement: Creation is not play; it has a purpose.
-  arguments: 6
-- id: Q15
-  name: The Maker is just and merciful
-  kind: conclusion
-  warrant: reason
-  depends_on:
-  - Q14
-  - Q05
-  verses:
-  - '45:21'
-  - '68:35'
-  statement: A wise Maker does not wrong anyone or treat the good and the wrongdoer alike.
-  arguments: 7
-- id: Q16
-  name: Worship and thanks are owed to the Maker alone
-  note: Whether reason alone creates an obligation before revelation is disputed; many Ash'ari theologians say it
-    does not. al-Razi's school holds that thanks becomes obligatory only by revelation, though he argues otherwise
-    for humans.
-  kind: conclusion
-  warrant: reason
-  depends_on:
-  - Q12
-  - Q05
-  verses:
-  - '2:21'
-  - '14:34'
-  statement: Whoever created and provides is owed gratitude and sole worship.
-  arguments: 16
-- id: Q17
-  name: Each person is responsible for what they choose
-  kind: conclusion
-  warrant: reason
-  depends_on:
-  - Q02
-  - Q05
-  verses:
-  - 6:164
-  - '76:3'
-  statement: People can choose, carry only their own burden, and cannot blame fate, fathers or leaders.
-  arguments: 10
-- id: Q18
-  name: A just God warns before judging
-  note: Theologians differ on whether sending messengers is something reason can require of God. Ash'ari theologians
-    hold that nothing is obligatory for God, so this is what God has done, not what God had to do.
-  kind: conclusion
-  warrant: reason
-  depends_on:
-  - Q15
-  - Q17
-  verses:
-  - '17:15'
-  - 4:165
-  statement: Guidance from the Maker is to be expected, so that no one is judged unwarned.
-  arguments: 5
-- id: Q19
-  name: Raising the dead is possible
-  kind: conclusion
-  warrant: reason
-  depends_on:
-  - Q13
-  verses:
-  - 36:79
-  - '30:27'
-  statement: Who began life can restore it, as dead land revives.
-  arguments: 16
-- id: Q20
-  name: A reckoning is required
-  kind: conclusion
-  warrant: reason
-  depends_on:
-  - Q14
-  - Q15
-  - Q17
-  verses:
-  - '45:21'
-  - 23:115
-  statement: This life does not settle accounts; justice and purpose need a return.
-  arguments: 3
-- id: Q21
-  name: There is a Last Day
-  kind: conclusion
-  warrant: revelation
-  depends_on:
-  - Q19
-  - Q20
-  - Q24
-  verses:
-  - '21:47'
-  - '99:7'
-  statement: All return and are judged by what they did, to the weight of an atom.
-  arguments: 5
-- id: Q22
-  name: God guides through human messengers
-  kind: conclusion
-  warrant: reason
-  depends_on:
-  - Q18
-  verses:
-  - '16:36'
-  - '35:24'
-  statement: Warning comes by human messengers sent to every people.
-  arguments: 7
+  - '35:45'
+  - 16:61
+  - '14:42'
+  statement: Wrongdoers often prosper and the wronged go unanswered; repayment is visibly put off.
+  routes:
+  - by: seen
+    needs:
+    - Q02
+    - Q05
 - id: Q08
   name: Facts about the messenger and the text
-  kind: starting-point
+  kind: premise
   warrant: history
-  depends_on: []
   verses:
   - '10:16'
   - '29:48'
   statement: He was known to his people for forty years, had not written scripture, asked no fee; the text was offered
     openly with a challenge.
-  arguments: 10
+  routes:
+  - by: witnessed by those present
+    needs:
+    - Q02
+    readings:
+    - argument
+    - ashari
+    - athari
+  - by: received by mass transmission
+    needs:
+    - O02
+    readings:
+    - today
+    layer: others
+- id: Q09
+  name: The Maker does not deceive
+  kind: conclusion
+  warrant: reason
+  verses:
+  - 4:87
+  - 4:122
+  statement: What the Maker says, or confirms, is true.
+  note: 'The hidden premise of the hinge: without it, a message could come from God and still not be true. The two
+    verses state it, but quoting them as proof would be circular. Whether it can be known without first knowing
+    good from evil is the point on which the schools'' orderings part; the Ash''ari route here is from general knowledge
+    and still needs a page citation.'
+  routes:
+  - by: a just and merciful maker does not deceive
+    needs:
+    - Q15
+    readings:
+    - argument
+    - athari
+    - today
+  - by: deceit is a deficiency, and the Maker has none
+    needs:
+    - Q13
+    readings:
+    - ashari
+- id: Q10
+  name: There is a Maker
+  kind: conclusion
+  warrant: reason
+  verses:
+  - '52:35'
+  - 2:164
+  statement: The world and the self have a maker and sustainer.
+  note: Commentators differ on the aim of 52:35, with some directing it to worship more than to existence.
+  routes:
+  - by: from the world to its maker
+    needs:
+    - Q03
+    - Q04
+  - by: by the inborn disposition, unless obstructed
+    needs:
+    - Q06
+    readings:
+    - athari
+  - by: from possibility and origination
+    needs:
+    - O04
+    readings:
+    - argument
+    - ashari
+    - today
+    layer: others
+  helped_by:
+  - Q06
+- id: Q11
+  name: The Maker is one
+  kind: conclusion
+  warrant: reason
+  verses:
+  - '21:22'
+  - 23:91
+  statement: Two independent gods would wreck the order; there is one Lord.
+  routes:
+  - by: from the order of the world
+    needs:
+    - Q10
+    - Q03
+  - by: by report, since the proof of the messenger does not rest on it
+    needs:
+    - Q24
+- id: Q12
+  name: Nothing else is divine
+  kind: conclusion
+  warrant: reason
+  verses:
+  - 22:73
+  - '16:17'
+  - '112:3'
+  statement: Rivals create nothing, hear nothing and help no one; God has no partner or offspring.
+  routes:
+  - by: what creates nothing and answers to another is not divine
+    needs:
+    - Q11
+- id: Q13
+  name: The Maker knows all and can do all
+  kind: conclusion
+  warrant: reason
+  verses:
+  - '59:22'
+  - '67:14'
+  statement: Whoever made the world knows it wholly and nothing is beyond the Maker.
+  routes:
+  - by: from making and ordering the world
+    needs:
+    - Q10
+    - Q03
+  note: The step from making this world to being able to do all things is wider than the evidence of the world alone.
+- id: Q14
+  name: 'The Maker is wise: nothing is aimless'
+  kind: conclusion
+  warrant: reason
+  verses:
+  - 23:115
+  - '38:27'
+  - '44:38'
+  statement: Creation is not play; it has a purpose.
+  routes:
+  - by: one who knows and can do all, and orders the world, does not act in vain
+    needs:
+    - Q13
+    - Q03
+    readings:
+    - argument
+    - athari
+    - today
+  - by: by report
+    needs:
+    - Q24
+    readings:
+    - ashari
+  note: al-Razi denies that God's acts have aims in the human sense, so for his school this rests on report.
+- id: Q15
+  name: The Maker is just and merciful
+  kind: conclusion
+  warrant: reason
+  verses:
+  - '45:21'
+  - '68:35'
+  statement: A wise Maker does not wrong anyone or treat the good and the wrongdoer alike.
+  routes:
+  - by: a wise maker does not do what is known to be wrong
+    needs:
+    - Q14
+    - Q05
+    readings:
+    - argument
+    - athari
+    - today
+  - by: by report
+    needs:
+    - Q24
+    readings:
+    - ashari
+- id: Q16
+  name: Worship and thanks are owed to the Maker alone
+  note: Whether reason alone creates an obligation is disputed. al-Ghazali (al-Mustasfa) holds that obligation comes
+    from revelation; al-Razi reports the same of his school but argues otherwise for humans.
+  kind: conclusion
+  warrant: reason
+  verses:
+  - '2:21'
+  - '14:34'
+  statement: Whoever created and provides is owed gratitude and sole worship.
+  routes:
+  - by: the one who makes and provides is owed thanks
+    needs:
+    - Q12
+    - Q05
+    readings:
+    - argument
+    - athari
+    - today
+  - by: owed because commanded
+    needs:
+    - Q12
+    - Q24
+- id: Q17
+  name: Each person is responsible for what they choose
+  kind: conclusion
+  warrant: reason
+  verses:
+  - 6:164
+  - '76:3'
+  statement: People can choose, carry only their own burden, and cannot blame fate, fathers or leaders.
+  routes:
+  - by: people see, know and choose
+    needs:
+    - Q02
+    - Q05
+    readings:
+    - argument
+    - athari
+    - today
+  - by: answerable because addressed by revelation
+    needs:
+    - Q02
+    - Q24
+  note: The Ash'ari and other schools explain human choice alongside divine decree differently.
+- id: Q18
+  name: No one is judged unwarned
+  note: Theologians differ on whether sending messengers is something reason can require of God. Ash'ari theologians
+    hold that nothing is obligatory for God, so this is what God has done, not what God had to do.
+  kind: conclusion
+  warrant: reason
+  verses:
+  - '17:15'
+  - 4:165
+  statement: A just judge gives warning first, so guidance is to be expected.
+  routes:
+  - by: it would be unjust to judge the unwarned
+    needs:
+    - Q15
+    - Q17
+    - Q20
+    readings:
+    - argument
+    - athari
+    - today
+  - by: 'by report: it is what God has done'
+    needs:
+    - Q24
+- id: Q19
+  name: Raising the dead is possible
+  kind: conclusion
+  warrant: reason
+  verses:
+  - 36:79
+  - '30:27'
+  statement: Who began life can restore it, as dead land revives.
+  routes:
+  - by: whoever began life can restore it
+    needs:
+    - Q13
+- id: Q20
+  name: A reckoning is required
+  kind: conclusion
+  warrant: reason
+  verses:
+  - '45:21'
+  - 23:115
+  statement: Accounts are not settled here; justice, or purpose, needs a return.
+  routes:
+  - by: from justice
+    needs:
+    - Q15
+    - Q17
+    - Q07
+  - by: from purpose
+    needs:
+    - Q14
+- id: Q21
+  name: There is a Last Day
+  kind: conclusion
+  warrant: revelation
+  verses:
+  - '21:47'
+  - '99:7'
+  statement: All return and are judged by what they did, to the weight of an atom.
+  routes:
+  - by: 'argued: it is possible and it is required'
+    needs:
+    - Q19
+    - Q20
+  - by: reported
+    needs:
+    - Q24
+- id: Q22
+  name: God guides through human messengers
+  kind: conclusion
+  warrant: reason
+  verses:
+  - 17:95
+  - 4:165
+  statement: The warning comes through human messengers, whom people can hear and follow.
+  routes:
+  - by: guidance is due before judgment
+    needs:
+    - Q18
+    readings:
+    - argument
+    - athari
+    - today
+  - by: by report
+    needs:
+    - Q24
+  note: The hinge does not need this step, only that sending is possible (Q13). Expecting guidance makes the hinge
+    more plausible.
 - id: Q23
   name: The text is not his own work
   kind: conclusion
   warrant: history
-  depends_on:
-  - Q22
-  - Q08
-  - Q01
-  - Q05
   verses:
   - '10:16'
   - 4:82
   - '2:23'
   statement: The unmatched text, its coherence, its agreement with earlier scripture, and what was known of him
     and his lack of self-interest show that he did not invent it.
-  arguments: 55
+  routes:
+  - by: from the evidence
+    needs:
+    - Q08
+    - Q01
+  note: Rests on evidence only. It does not need the Maker, and by itself says only what the text is not.
 - id: Q24
   name: The Qur'an is from God, so he is His messenger
   kind: conclusion
   warrant: history
-  depends_on:
-  - Q23
   verses:
   - 4:82
   - 26:192
   statement: The text is revelation, which makes the one who brought it a truthful messenger, to be followed.
-  arguments: 5
-  note: Commentators such as al-Razi argue from the text to the messenger, which is the order drawn here.
+  note: 'Where the two halves of the testimony of faith meet: that there is no god but God, and that Muhammad is
+    His messenger. Commentators such as al-Razi argue from the text to the messenger.'
+  routes:
+  - by: it is not his own work, the Maker is able to send it, and the Maker does not deceive
+    needs:
+    - Q23
+    - Q13
+    - Q09
+  helped_by:
+  - Q22
+  - O07
 - id: Q25
   name: One religion through all the prophets
   kind: report
   warrant: revelation
-  depends_on:
-  - Q24
-  - Q11
   verses:
+  - '16:36'
   - '42:13'
   - '3:19'
-  statement: The same submission to the one God was taught by the earlier messengers.
-  arguments: 1
+  statement: Messengers were sent to every people with the same submission to the one God.
+  routes:
+  - by: reported
+    needs:
+    - Q24
 - id: Q26
   name: Belief in the unseen
   kind: report
   warrant: revelation
-  depends_on:
-  - Q24
   verses:
   - 2:285
   - 4:136
   statement: Angels, books, messengers, the Last Day and divine measure are believed on the report.
-  arguments: 3
+  routes:
+  - by: reported
+    needs:
+    - Q24
 - id: Q27
   name: Commands are wise and serve people
   kind: conclusion
   warrant: revelation
-  depends_on:
-  - Q24
-  - Q15
   verses:
   - 2:286
   - '4:58'
   statement: Rules are given with reasons, for human good, and within capacity.
-  arguments: 9
+  routes:
+  - by: commanded by one who is wise and just
+    needs:
+    - Q24
+    - Q15
 - id: Q28
   name: Acts of worship
   kind: practice
   warrant: revelation
-  depends_on:
-  - Q27
-  - Q16
   verses:
   - '98:5'
   - 2:183
   statement: Prayer, giving, fasting and pilgrimage express submission and purify the one who does them.
-  arguments: 0
+  routes:
+  - by: worship is owed, and revelation gives its form
+    needs:
+    - Q16
+    - Q24
 - id: Q29
   name: Justice and care among people
   kind: practice
   warrant: revelation
-  depends_on:
-  - Q27
-  - Q05
   verses:
   - 16:90
+  - '4:58'
   - 4:135
   statement: Honest dealing, care for the weak, family duty, restraint in conflict and brotherhood.
-  arguments: 25
+  routes:
+  - by: commanded
+    needs:
+    - Q24
+  helped_by:
+  - Q05
 - id: Q30
   name: Life is a test
   kind: conclusion
   warrant: revelation
-  depends_on:
-  - Q14
-  - Q17
-  - Q20
   verses:
   - '67:2'
   - 2:155
   statement: Ease and hardship sort people; worldly success is no proof of favour.
-  arguments: 12
+  routes:
+  - by: argued
+    needs:
+    - Q17
+    - Q20
+    - Q07
+  - by: reported
+    needs:
+    - Q24
 - id: Q31
   name: History shows the pattern
   kind: report
-  warrant: history
-  depends_on:
-  - Q22
+  warrant: revelation
   verses:
   - '30:9'
   - 40:82
   statement: Peoples who rejected warning were destroyed and those who heeded were saved.
-  arguments: 11
+  routes:
+  - by: reported; the ruins are visible, their cause is not
+    needs:
+    - Q24
 - id: Q32
   name: Forgiveness stays open
   kind: conclusion
   warrant: revelation
-  depends_on:
-  - Q15
-  - Q24
   verses:
   - '39:53'
   - 4:110
   statement: A person who turns back is forgiven; despair is not allowed.
-  arguments: 0
+  routes:
+  - by: reported; reason can hope for mercy but not count on it
+    needs:
+    - Q24
 - id: Q40
   name: 'The aim: faith shown in deeds, ending in God''s pleasure'
   kind: goal
   warrant: revelation
-  depends_on:
-  - Q21
-  - Q28
-  - Q29
-  - Q30
-  - Q32
-  - Q26
-  - Q25
   verses:
   - '98:8'
   - 16:97
   - 2:112
-  statement: Submit wholly to God, do good, and arrive at peace with God.
-  arguments: 17
+  statement: Believe, worship God alone, do right by people, turn back when wrong, and arrive at peace with God.
+  routes:
+  - by: all of these together
+    needs:
+    - Q16
+    - Q21
+    - Q26
+    - Q28
+    - Q29
+    - Q32
+  note: Schools differ on whether deeds are part of faith or its fruit.
 - id: Q41
   name: Everything is measured and known beforehand
   kind: report
   warrant: revelation
-  depends_on:
-  - Q13
-  - Q24
   verses:
   - '54:49'
   - '57:22'
   statement: All things happen by the Maker's measure and knowledge.
   note: How this stands with human responsibility (Q17) is one of the oldest disputes in Islamic theology.
-  arguments: 0
+  routes:
+  - by: reported, with knowledge of all things
+    needs:
+    - Q24
+    - Q13

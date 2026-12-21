@@ -1,11 +1,18 @@
 # Has this been done before?
 
-Searched on 20 December 2026 (Google, Google Scholar, arXiv, in English and Arabic). This was a first search, not a
+Searched on 20 December 2026: Google, Google Scholar, Google Patents and GitHub, in English and Arabic, and a separate
+deep-research report by Google's Gemini (about 155 websites). This was a first search, not a
 systematic review. Nothing below has been read in full: "opened" means the page itself was opened and part of it read;
 "listing" means only a search result or catalogue entry was seen.
 
 **Finding.** We saw no work that maps the arguments of the whole Qur'an as one dependency graph and tests whether
-they hang from a single root. That is not proof that none exists.
+they hang from a single root. Gemini's report reached the same conclusion independently. That is not proof that none
+exists.
+
+**The nearest neighbour in method** is a 2026 preprint that turns theological claims into an argument graph and lets
+weakness spread through it, with kalam as its proposed test case (Almodarresieh, below). It is close enough that this
+project should cite it and should not claim the idea of graphing Islamic theological argument as new. By its abstract it
+does not take the Qur'an as its source, and says its central claims still need validation.
 
 ## Islam
 
@@ -19,6 +26,16 @@ they hang from a single root. That is not proof that none exists.
 | M. A. Choudhury, *The Tawhidi Methodological Worldview* | Builds from tawhid as first principle, applied to Islamic economics. | listing |
 | I. R. al-Faruqi, *al-Tawhid: Its Implications for Thought and Life* | Builds an account of Islam outward from tawhid. | listing |
 | I. Mageed, "The Axioms of Divine Unity", 2026 ([DOI](https://doi.org/10.5281/zenodo.18777370)) | A self-published mathematical framing of belief. Not assessed. | listing |
+
+## Computation, logic and AI
+
+| Work | What it does, as far as seen | Seen |
+|---|---|---|
+| S. A. A. Almodarresieh, "A Fragility-Aware Argumentation Framework for Epistemic Risk Propagation: Formalization and a Case Study in Kalam Reasoning", preprint, 2026 ([record](https://philarchive.org/rec/ALHAFA-4)) | Breaks claims into an argument graph, labels why each link is uncertain, and spreads a fragility score through it; outlines kalam as the demonstration. | abstract |
+| GitHub user "larsbx", *hanbali-formalization* and related repositories, 2026 ([code](https://github.com/larsbx/hanbali-formalization)) | A programme to model Hanbali legal sciences in the Lean proof assistant, keeping disputes open. Law, not the order of belief. | opened (README) |
+| Kamran, Basharat and others, *SemanticTafsir*, Semantic Web, 2026 | A knowledge graph of al-Tabari's commentary: verses, interpretations and reports, not premises and conclusions. | listing |
+| J. A. Bergstra, "Real Islamic Logic", 2011 ([arXiv](https://arxiv.org/abs/1103.4515)) | On what a logic for Islamic reasoning would be. | listing |
+| M. Trepczynski, *AI as a Rational Theologian*, University of Warsaw, project 2023 to 2024 | Tests how well chatbots do theology, including mapping premises to conclusions. Not specific to Islam. | listing |
 
 ## AI and the Qur'an
 
@@ -39,9 +56,24 @@ scripture from a model: verses are cited by number and checked against frozen te
 | C. Benzmüller and others, computer checks of Gödel's ontological argument ([paper](https://proceedings.kr.org)) | Formal verification of one argument for God. | listing |
 | R. Swinburne, *The Existence of God*; *The Resurrection of God Incarnate* | A Christian case built in cumulative probabilistic steps. | listing |
 | D. Gabbay, U. Schild and others, the Talmudic Logic project (from 2008) | Formal logic of Talmudic reasoning, chiefly legal. | listing |
+| Y. Yisraeli, "The Apologetic Logic of the Book of Principles", *Jewish Quarterly Review* 116, 2026 | Recent study of Albo's scheme of roots. | listing |
 | Maimonides' thirteen principles; Crescas; Albo, *Sefer ha-Ikkarim* ([text](https://www.sefaria.org)) | Medieval debate about which beliefs are roots and which rest on them. Albo reduces them to three roots. | listing |
 | M. Kellner on Maimonides' principles | Modern study of that debate. | listing |
 
+## Patents
+
+Google Patents was searched for the Qur'an, hadith or scripture together with argument mining, argument graphs, knowledge
+graphs, ontologies and logical dependency. Of the first results, those about the Qur'an concern reading pens, prayer
+devices, recitation aids and checking the integrity of a printed or digital text. **None seen claims a map or
+dependency graph of religious arguments.** Two limits: only first pages of results were read, and patent applications
+are normally unpublished for about 18 months, so a recent pending one could not be seen. This is not legal advice or
+a freedom-to-operate search.
+
+## Gemini's report
+
+It agreed with the finding above and added the Lean project, which we then opened. It missed the kalam preprint. Its
+other claims were not all checked, and nothing was copied from it into the tables without a source being looked at.
+
 ## What to read before claiming anything is new
 
-Gwynne first, then al-Alma'i, al-Ghazali's *Qistas* in full, the Spinoza graph, and Albo on roots.
+Almodarresieh's preprint and Gwynne first, then al-Alma'i, al-Ghazali's *Qistas* in full, the Spinoza graph, and Albo on roots.

@@ -1,29 +1,30 @@
 # Experiments
 
 ```bash
-python3 -m venv .venv && ./.venv/bin/pip install -r requirements.txt
-./.venv/bin/python scripts/analyse.py   # graph questions, with NetworkX
-./.venv/bin/python scripts/logic.py     # four key steps, with the Z3 solver
+python3 scripts/analyse.py              # what every reading needs, and how much rests on single arrows
+./.venv/bin/python scripts/logic.py     # do key steps follow from their premises? (Z3 solver)
 ```
 
-Run on 20 December 2026 against 57 nodes.
+Run on 20 December 2026 on 59 steps and 403 arguments.
 
-## Graph
+## Structure
 
-- 17 of 106 arrows are already implied by a longer path. They are harmless but clutter the picture.
-- The final step needs 28 of the other 56 nodes, and six of the seven starting points (all but the inborn turn to God).
-- Read as "every support is required", rejecting *people can perceive and understand* topples 48 nodes, *nothing
-  makes itself* 44, *there is a Maker* 42.
-- Read as "any one support is enough", no single node is unavoidable. The truth lies between the two readings, and
-  the model cannot yet say which supports are alternatives. **This is its most important structural flaw.**
+- Reject the Maker: 43 of 58 steps fall. Reject the evidence for the text: 29 fall, all of which also need the Maker.
+- Neither trunk needs the other.
+- **Sensitivity.** Removing any one needed step from any route (80 to 91 trials per reading) moves these counts from as
+  drawn down to 0, never up. So "which step is largest" is fairly stable, but each hub hangs by one critical arrow.
 
 ## Logic
 
-Four steps were rewritten as propositions. This tests the form of the wording chosen here, never whether a premise is true.
+This tests the form of the wording chosen, never whether a premise is true. Every premise below turned out to be needed.
 
-| Step | Follows? | What the solver showed |
-|---|---|---|
-| A Maker (52:35) | yes | Needs all four premises, including "nothing comes from nothing" and "nothing makes itself". |
-| One Maker (21:22) | yes | Needs "two gods would conflict", which is exactly the premise an objector would deny. |
-| A reckoning (23:115, 45:21) | yes | No single premise is needed: there are **two separate arguments**, one from justice and one from purpose. The model wrongly draws Q20 as requiring both. |
-| From God, so a messenger (2:23) | yes | Needs all four. "If not his own work, it is from God" rules out every other explanation in one line, and is the weakest joint. |
+| Step | Premise an objector would press |
+|---|---|
+| A Maker (52:35) | nothing comes from nothing |
+| One Maker (21:22) | two gods would conflict |
+| A reckoning, from justice (45:21) | the Maker is just |
+| A reckoning, from purpose (23:115) | nothing the Maker does is aimless |
+| The hinge (2:23, 4:82) | if not his own work, it is from the Maker and no other source; the Maker does not deceive |
+
+The first draft treated the two arguments for a reckoning as one step needing both. They are independent, and that
+finding led to routes being added to the whole model.

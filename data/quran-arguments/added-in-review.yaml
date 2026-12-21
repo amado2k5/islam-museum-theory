@@ -1,0 +1,75 @@
+- id: QR01
+  node: Q28
+  name: Each act of worship is given a purpose
+  claim: Prayer is for remembrance and holds back from wrong, giving purifies, fasting is to make people mindful,
+    and pilgrimage brings benefit and remembrance.
+  premises:
+  - 'stated: each act serves the stated end'
+  - 'assumed: the end is worth having'
+  verses:
+  - '20:14'
+  - '29:45'
+  - 9:103
+  - 2:183
+  - '22:28'
+  - '5:6'
+  root: revelation
+  note: Added in the arrow review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR02
+  node: Q32
+  name: God has bound Himself to mercy
+  claim: Whoever does wrong and then turns back and mends finds forgiveness, because God has prescribed mercy for
+    Himself.
+  premises:
+  - 'stated: God has prescribed mercy for Himself'
+  - 'stated: turning back must come in time and with mending'
+  verses:
+  - '6:54'
+  - '4:17'
+  - '4:18'
+  - 4:110
+  - 25:70
+  root: revelation
+  note: Added in the arrow review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR03
+  node: Q41
+  name: What happens was recorded beforehand, so neither despair nor gloat
+  claim: Because events are in a record before they come about, loss should not crush people nor gain make them
+    boast.
+  premises:
+  - 'stated: events are recorded before they happen'
+  - 'stated: all things are created by measure'
+  verses:
+  - '57:22'
+  - '57:23'
+  - '54:49'
+  - '6:59'
+  root: revelation
+  note: Added in the arrow review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR04
+  node: Q07
+  name: Repayment is put off to a term
+  claim: If people were taken to task at once no one would be left, so what is seen now is delay and not the settling
+    of accounts.
+  premises:
+  - 'stated: people deserve more than they now receive'
+  - 'stated: they are given time to an appointed term'
+  verses:
+  - '35:45'
+  - 16:61
+  - '14:42'
+  - 3:178
+  root: moral_order
+  note: Added in the arrow review of 20 December 2026; verses read in the frozen text and its English translation.
+- id: QR05
+  node: Q09
+  name: Who is truer in speech than God
+  claim: The promise of the Last Day is to be relied on because no one is more truthful than God.
+  premises:
+  - 'stated: none is truer in speech than God'
+  - 'assumed: this is known apart from the text, or the proof is circular'
+  verses:
+  - 4:87
+  - 4:122
+  root: oneness_of_creator
+  note: Added in the arrow review of 20 December 2026; verses read in the frozen text and its English translation.

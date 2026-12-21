@@ -14,10 +14,7 @@ scripts/neo4j.sh stop
 
 Browse at http://127.0.0.1:7475 (user `neo4j`, password in the untracked `.env`). Sample questions: `db/queries.cypher`.
 
-## First findings (20 December 2026)
+## What is in it (20 December 2026)
 
-- Loaded: 57 steps, 106 dependencies, 392 arguments, 2,322 verses, 90 hadith references.
-- **Seven Qur'an and hadith steps have no extracted argument behind them**: how a report is accepted, love of God and
-  the Messenger, knowledge, community and authority (all added after the hadith sweep, with report numbers only), and
-  acts of worship, open forgiveness and divine measure. They are asserted, not yet demonstrated from the sources.
-- The hinge (the text is from God) rests, with everything under it, on 15 steps whose arguments cite 1,168 verses.
+59 steps, 71 routes, 403 arguments, 2,328 verses, 100 hadith references. A step `HAS_ROUTE` to each of its routes, and a
+route `NEEDS` steps. The first load showed seven steps with no argument behind them; the arrow review filled all seven.

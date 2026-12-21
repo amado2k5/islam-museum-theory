@@ -59,7 +59,7 @@
   note: Depends on accepting the narrative. Exegetes differ on whether 2:243 is literal or figurative, and on details
     of 2:260.
 - id: QA004
-  node: Q13
+  node: Q10
   name: Signs in the natural order
   claim: The ordered cosmos, night and day, sea travel, rain, animals, winds and clouds show God's sovereignty to
     those who think.
@@ -313,7 +313,7 @@
   root: revelation
   needs_independent_premise: true
 - id: QA017
-  node: Q13
+  node: Q12
   name: God's sovereignty leaves no other helper
   claim: Since everything belongs to God and no one intercedes or protects without him, relying on or fearing others
     is pointless.
@@ -467,7 +467,7 @@
   needs_independent_premise: true
   note: The counter-claim (reward follows faith and deeds) rests on moral order.
 - id: QA025
-  node: Q40
+  node: Q01
   name: Wish for death if the Hereafter is yours alone
   claim: If the afterlife were reserved for you, you would welcome death; clinging to life shows you do not believe
     your claim.
@@ -608,7 +608,7 @@
   root: oneness_of_creator
   needs_independent_premise: false
 - id: QA033
-  node: Q13
+  node: Q16
   name: All creation submits, so should you
   claim: It is inconsistent to seek another religion when everything in the heavens and earth already submits to
     God.
@@ -645,7 +645,7 @@
   note: Circular for one who does not already accept the text; 3:18 is read by some as including the testimony of
     creation.
 - id: QA035
-  node: Q40
+  node: Q17
   name: Guidance has been made clear, so no compulsion
   claim: Religion is not to be forced because the right way is now distinct from error, and the messenger's duty
     is only to convey.
@@ -681,7 +681,7 @@
   root: revelation
   needs_independent_premise: true
 - id: QA037
-  node: Q40
+  node: Q24
   name: Obeying the messenger follows from loving God
   claim: If one believes in and loves God, one follows and obeys the messenger, since obeying him is obeying God.
   premises:
@@ -718,7 +718,7 @@
   needs_independent_premise: false
   note: 'Partly explanatory: it gives a reason for revelation rather than a proof that this one is it.'
 - id: QA039
-  node: Q40
+  node: Q24
   name: The messenger's death does not end the truth
   claim: Faith should not collapse if Muhammad dies or is killed, because messengers before him passed away and
     it is God who is served.
@@ -732,7 +732,7 @@
   root: oneness_of_creator
   needs_independent_premise: false
 - id: QA040
-  node: Q13
+  node: Q41
   name: Death comes at its appointed term
   claim: Avoiding struggle does not preserve life, because death comes when and where God appoints.
   premises:
@@ -969,7 +969,7 @@
   needs_independent_premise: false
   note: Exegetes disagree whether the verse concerns Qur'an verses, earlier laws, or signs.
 - id: QA050
-  node: Q26
+  node: Q28
   name: Direction belongs to God
   claim: The change of prayer direction is no inconsistency, since east and west are all his, and righteousness
     does not lie in direction itself.
@@ -1038,7 +1038,7 @@
   root: moral_order
   needs_independent_premise: true
 - id: QA054
-  node: Q40
+  node: Q30
   name: Enemy suffers too but you hope for more
   claim: Do not slacken because of pain, since the other side suffers likewise while you have a hope they lack.
   premises:
@@ -1563,7 +1563,7 @@
   note: Similitudes; the dog and cattle likenesses (7:176, 7:179) are descriptions more than reasons. Exegetes differ
     on whether 7:58 is a parable of hearts.
 - id: QA081
-  node: Q23
+  node: Q25
   name: One chain of messengers and scriptures
   claim: This revelation is of one kind with those to Noah, Abraham, Moses and Jesus and confirms them.
   premises:
@@ -1983,7 +1983,7 @@
   needs_independent_premise: true
   note: Posed as have you no sense.
 - id: QA099
-  node: Q14
+  node: Q30
   name: Trials and differences have a purpose
   claim: Differences of law, rank and fortune, and hardship, test people and call them to humility and good works.
   premises:
@@ -2772,7 +2772,7 @@
   root: moral_order
   needs_independent_premise: false
 - id: QA139
-  node: Q40
+  node: Q20
   name: Disputes need a final clarification
   claim: Resurrection is needed so that what people differ over is made clear and deniers learn they were wrong.
   premises:
@@ -2861,7 +2861,7 @@
   needs_independent_premise: true
   note: Depends on a principle that accountability needs prior information.
 - id: QA143
-  node: Q15
+  node: Q07
   name: Delay is mercy, not absence
   claim: 'That punishment has not come does not disprove it: Allah reprieves to a fixed term, for if He took people
     to task at once none would remain.'
@@ -2886,7 +2886,7 @@
   root: moral_order
   needs_independent_premise: false
 - id: QA144
-  node: Q21
+  node: Q17
   name: Coerced or late faith does not count
   claim: Belief that comes only when doom is seen, or that is forced, is not the faith asked for; Allah could have
     compelled all but did not.
@@ -5935,7 +5935,7 @@
   root: revelation
   needs_independent_premise: false
 - id: QA284
-  node: Q15
+  node: Q32
   name: Mercy as ground for return
   claim: Because God forgives all sins to the penitent, no one should despair and all should turn back in time.
   premises:

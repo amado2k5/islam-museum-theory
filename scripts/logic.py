@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Logic experiments: do four key steps follow from their premises, and which premises are doing the work?
+"""Logic experiments: do the key steps follow from their premises, and which premises are doing the work?
 
 Each step is written as propositional sentences. "Valid" means no assignment makes all premises true and the
 conclusion false. The result is only as good as the wording chosen here; it tests form, never truth.
@@ -12,7 +12,8 @@ made, has_maker, self_made, from_nothing = map(Bool, ("made", "has_maker", "self
 two, conflict, order = map(Bool, ("two_gods", "they_conflict", "ordered_world"))
 aimless, settled, return_ = map(Bool, ("aimless", "accounts_settled_here", "there_is_a_return"))
 just = Bool("maker_is_just")
-own, revealed, messenger, matched = map(Bool, ("his_own_work", "from_God", "truthful_messenger", "could_be_matched"))
+own, revealed, matched, honest, true_ = map(
+    Bool, ("his_own_work", "from_the_Maker", "could_be_matched", "maker_does_not_deceive", "message_is_true"))
 
 STEPS = {
     "A Maker (52:35)": (
@@ -26,19 +27,22 @@ STEPS = {
          "conflict would wreck the order": Implies(conflict, Not(order)),
          "the world is ordered": order},
         Not(two)),
-    "A reckoning (23:115, 45:21)": (
+    "A reckoning, from justice (45:21)": (
         {"the Maker is just": just,
-         "nothing the Maker does is aimless": Not(aimless),
          "accounts are not settled in this life": Not(settled),
-         "a just Maker leaving accounts unsettled needs a return": Implies(And(just, Not(settled)), return_),
+         "a just Maker leaving accounts unsettled needs a return": Implies(And(just, Not(settled)), return_)},
+        return_),
+    "A reckoning, from purpose (23:115)": (
+        {"nothing the Maker does is aimless": Not(aimless),
          "no return would make creation aimless": Implies(Not(return_), aimless)},
         return_),
-    "From God, so a messenger (2:23)": (
+    "The hinge (2:23, 4:82)": (
         {"if it were his own work it could be matched": Implies(own, matched),
          "it has not been matched": Not(matched),
-         "if not his own work it is from God": Implies(Not(own), revealed),
-         "whoever brings God's revelation is a messenger": Implies(revealed, messenger)},
-        messenger),
+         "if not his own work it is from the Maker, and not from any other source": Implies(Not(own), revealed),
+         "the Maker does not deceive": honest,
+         "what comes from one who does not deceive is true": Implies(And(revealed, honest), true_)},
+        true_),
 }
 
 
