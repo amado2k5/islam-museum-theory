@@ -31,3 +31,4 @@ footer{border-top:1px solid var(--line);padding:1.8rem max(1.2rem,calc(50vw - 21
 @media (max-width:640px){.top nav{margin:0;gap:0 1rem;font-size:.9rem}}
 @media print{.top,.around,.turn,footer,.onmap{display:none}}
 dd::first-letter{text-transform:uppercase}
+.top nav .home{color:#e3bd68;white-space:nowrap}

@@ -21,7 +21,7 @@ svg{display:block}
 .brand svg{width:34px;height:34px}
 #top nav{margin-inline-start:auto;display:flex;align-items:center}
 #top nav a,#top nav button{display:inline-flex;align-items:center;min-height:40px;padding:0 .75rem;border-radius:8px;text-decoration:none;white-space:nowrap}
-#top nav .home{color:var(--dim)}
+#top nav .home{gap:.35em;color:var(--gold)}
 #opening{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:1rem;text-align:center;padding:1.5rem;pointer-events:none;opacity:0;transition:opacity 1.2s}
 [data-scene=open] #opening{opacity:1}
 [data-scene=open]:not([data-detail]):not([data-film]) #stage{opacity:.16}
@@ -87,7 +87,7 @@ select option{color:#111;background:#fff}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 [data-film] #bar,[data-film] #top,[data-film] #follow,[data-film] #words,[data-film] #opening{display:none}
 @media (max-width:760px){
- #top nav a{display:none}#top nav a[href="/about/"]{display:inline-flex}#top nav a,#top nav button{padding:0 .5rem}#top{gap:.4rem}
+ #top nav a{display:none}#top nav a[href="/about/"],#top nav .home{display:inline-flex}#top .brand span,#top nav .long{display:none}#top nav a,#top nav button{padding:0 .5rem}#top{gap:.4rem}
  .pick span,.key,#left,#wide{display:none}.gap{flex:1}
  .row{gap:0}.row button{padding:0 .5rem;min-width:36px}.row select{padding:0;max-width:7.2rem;text-overflow:ellipsis}
  #words{left:0;width:100%;bottom:112px;padding:3.2rem 1.2rem 1.4rem;background:linear-gradient(rgba(7,27,39,0),rgba(7,27,39,.9) 3.2rem)}#w-b{font-size:1rem}#w-r{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -99,3 +99,4 @@ select option{color:#111;background:#fff}
 @media (min-width:981px){#words{width:min(33rem,calc(40vw - 1.6rem));bottom:max(148px,24vh)}}
 @media (min-width:761px){[data-detail] #bar{right:min(27rem,100vw)}[data-detail] #top .home,[data-detail] #top nav a{visibility:hidden}}
 @media (min-width:761px) and (max-width:1250px){[data-detail] .key,[data-detail] .pick span{display:none}}
+@media (max-width:1050px){#top nav .long{display:none}}

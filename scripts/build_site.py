@@ -132,7 +132,7 @@ NAV = [("/", "The map"), ("/theory/", "The theory"), ("/steps/", "All steps"), (
 
 
 def page(path, title, line, body, sources, extra="", toc=""):
-    nav = "".join(f'<a href="{u}"{" aria-current=page" if u == path else ""}>{t}</a>' for u, t in NAV)
+    nav = "".join(f'<a href="{u}"{" aria-current=page" if u == path else ""}>{t}</a>' for u, t in NAV) + '<a class="home" href="https://islam.museum/en/"><span aria-hidden="true">←</span> Back to islam.museum</a>'
     out = head(title, line, path, "page.css", extra=extra + ld({"@context": "https://schema.org", "@type": "Article", "headline": title, "description": line,
                "url": HOST + path, "isPartOf": PROJECT, "inLanguage": "en", "license": PROJECT["license"], "publisher": PROJECT["publisher"],
                "author": PROJECT["publisher"], "dateModified": changed(*sources), "image": HOST + "/card.png"})) + f"""
