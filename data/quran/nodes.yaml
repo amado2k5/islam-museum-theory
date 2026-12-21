@@ -275,7 +275,7 @@
   - 23:115
   - '38:27'
   - '44:38'
-  statement: Creation is not play; it has a purpose.
+  statement: Creation is not play, and nothing the Maker does is foolish or idle.
   routes:
   - by: only need or ignorance leads to pointless acts
     needs:
@@ -319,7 +319,7 @@
     - athari
   - by: wrong cannot be said of one who owns everything and is under no command
     needs:
-    - Q13
+    - Q12
     readings:
     - ashari
   - by: reported
@@ -348,6 +348,7 @@
     - argument
     - maturidi
     - mutazili
+    - athari
     - today
   - by: owed because commanded
     needs:
@@ -375,7 +376,8 @@
     needs:
     - Q02
     - Q43
-  note: The Ash'ari and other schools explain human choice alongside divine decree differently.
+  note: The Ash'ari and other schools explain human choice alongside divine decree differently. That people choose
+    is taken from inner experience; no earlier step supplies it.
 - id: Q18
   name: No one is judged unwarned
   note: Al-Maturidi and al-Zamakhshari hold people answerable for knowing God even before a messenger; others make
@@ -385,7 +387,7 @@
   verses:
   - '17:15'
   - 4:165
-  statement: A just judge gives warning first, so guidance is to be expected.
+  statement: A just judge does not condemn people who had no way to know, so a way to know is to be expected.
   routes:
   - by: it would be unjust to judge the unwarned
     needs:
@@ -424,6 +426,12 @@
     - Q15
     - Q17
     - Q07
+    readings:
+    - argument
+    - maturidi
+    - mutazili
+    - athari
+    - today
   - by: from purpose
     needs:
     - Q14
@@ -793,7 +801,8 @@
   - '81:25'
   statement: 'The text did not come from devils or any other created agent: it works against them.'
   note: 'The weakest support in the second trunk. al-Razi raises the circle himself: that devils are barred from
-    it is known only through the messenger. The second route borrows from the first trunk.'
+    it is known only through the messenger. The second route borrows from the first trunk, and would be a circle
+    in the Maturidi and Athari readings, where a sign can itself lead to the Maker.'
   routes:
   - by: its message works against them
     needs:

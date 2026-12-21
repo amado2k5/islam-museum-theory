@@ -190,17 +190,15 @@ def report(nodes, arguments):
         "window.READINGS = " + json.dumps(READINGS) + ";\nwindow.GRAPH = " + json.dumps(graph, ensure_ascii=False) + ";\n")
 
 
-def check_statement(nodes):
-    """The table in docs/theory.md must give the figures computed here."""
-    path, errors = ROOT / "docs" / "theory.md", []
-    if not path.exists():
-        return errors
-    for step, cells in re.findall(r"^\| [^|]*\((\w\d\d)\) \|([\d| ]+)\|$", path.read_text(), re.M):
-        stated = [int(c) for c in cells.split("|")]
-        actual = [len(falls_with(nodes, r, step)) for r in READINGS]
-        if stated != actual:
-            errors.append(f"docs/theory.md: {step} is given as {stated}, computed {actual}")
-    return errors
+def fill_statement(nodes):
+    """Write the computed figures into the table in docs/theory.md."""
+    path = ROOT / "docs" / "theory.md"
+
+    def row(m):
+        return f"| {m[1]}({m[2]}) | " + " | ".join(str(len(falls_with(nodes, r, m[2]))) for r in READINGS) + " |"
+
+    if path.exists():
+        path.write_text(re.sub(r"^\| ([^|]*)\((\w\d\d)\) \|[\d| ]+\|$", row, path.read_text(), flags=re.M))
 
 
 def main():
@@ -220,8 +218,6 @@ def main():
                 errors.append(f"{r}: circle " + " -> ".join(cycle))
             else:
                 errors += [f"{r}: {i} cannot be reached" for i in set(nodes) - set(derive(nodes, r))]
-    if not errors:
-        errors += check_statement(nodes)
     if args.museum and not errors:
         errors += check_refs(nodes, arguments, args.museum)
     if errors:
@@ -229,6 +225,7 @@ def main():
         print(f"{len(errors)} errors")
         return 1
     report(nodes, arguments)
+    fill_statement(nodes)
     filed = {a["node"] for a in arguments}
     bare = [i for i, n in nodes.items() if n["layer"] != "others" and i not in filed]
     print(f"ok: {len(nodes)} steps, {len(arguments)} arguments, no circle in any of {len(READINGS)} readings;",

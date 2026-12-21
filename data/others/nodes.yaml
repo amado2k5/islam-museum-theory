@@ -37,7 +37,7 @@
     needs:
     - Q01
     - Q02
-  note: Read in the opening of the translation only.
+  note: Read in the English translation; al-Tufi's collection is known through Gwynne.
 - id: O04
   name: The proof from possibility
   kind: conclusion

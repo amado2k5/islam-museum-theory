@@ -12,20 +12,20 @@ How many of the other steps are lost if one step is rejected, in each reading:
 | Step | The Qur'an's own arguments | Ash'ari | Maturidi | Mu'tazili | Athari | A reader today |
 |---|---|---|---|---|---|---|
 | Q02 People can perceive and understand | 68 | 68 | 68 | 68 | 63 | 68 |
-| Q03 An ordered, providing world is there | 50 | 51 | 44 | 50 | 46 | 50 |
+| Q03 An ordered, providing world is there | 50 | 51 | 44 | 50 | 45 | 50 |
 | Q04 Nothing arises from nothing or makes itself | 50 | 51 | 2 | 50 | 2 | 50 |
-| Q10 There is a Maker | 47 | 44 | 47 | 47 | 48 | 42 |
-| Q01 Claims need a warrant | 38 | 47 | 40 | 39 | 45 | 41 |
-| Q13 The Maker knows all and can do all | 41 | 42 | 41 | 42 | 43 | 40 |
-| Q08 He recited this text, claimed it was from God, and challenged others to match it | 33 | 42 | 35 | 34 | 40 | 33 |
+| Q10 There is a Maker | 47 | 43 | 47 | 47 | 48 | 42 |
+| Q01 Claims need a warrant | 38 | 47 | 40 | 39 | 44 | 41 |
+| Q08 He recited this text, claimed it was from God, and challenged others to match it | 33 | 42 | 35 | 34 | 39 | 33 |
+| Q13 The Maker knows all and can do all | 41 | 41 | 41 | 42 | 42 | 40 |
 | Q05 People know good from harm and injustice | 2 | 1 | 2 | 40 | 1 | 2 |
-| Q33 The text can be understood | 1 | 40 | 33 | 1 | 38 | 1 |
-| Q42 God lacks nothing | 38 | 0 | 3 | 38 | 40 | 38 |
-| Q39 The Maker has will and can address people | 31 | 39 | 32 | 32 | 37 | 31 |
-| Q38 No other hidden agent produced it | 30 | 38 | 31 | 31 | 36 | 30 |
-| Q09 The Maker does not deceive | 30 | 37 | 31 | 31 | 36 | 30 |
-| Q24 He was sent, and the text is from God | 29 | 37 | 30 | 30 | 35 | 29 |
-| Q43 What he delivered is true | 28 | 36 | 29 | 29 | 34 | 28 |
+| Q33 The text can be understood | 1 | 40 | 33 | 1 | 37 | 1 |
+| Q39 The Maker has will and can address people | 31 | 39 | 32 | 32 | 36 | 31 |
+| Q42 God lacks nothing | 38 | 0 | 3 | 38 | 39 | 38 |
+| Q38 No other hidden agent produced it | 30 | 38 | 31 | 31 | 35 | 30 |
+| Q09 The Maker does not deceive | 30 | 37 | 31 | 31 | 35 | 30 |
+| Q24 He was sent, and the text is from God | 29 | 37 | 30 | 30 | 34 | 29 |
+| Q43 What he delivered is true | 28 | 36 | 29 | 29 | 33 | 28 |
 | O01 Three channels of knowledge | 1 | 1 | 1 | 1 | 1 | 35 |
 | O02 A report passed on by too many to have colluded is knowledge | 0 | 0 | 0 | 0 | 0 | 34 |
 | O08 The text we have is the text he recited | 0 | 0 | 0 | 0 | 0 | 33 |
@@ -107,7 +107,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **Q17 Each person is responsible for what they choose** (quran, conclusion, known by reason, 15 arguments). People can choose, carry only their own burden, and cannot blame fate, fathers or leaders.
   - people know right from wrong, and find in themselves that they choose: Q02, Q05 _(The Qur'an's own arguments; Maturidi; Mu'tazili; A reader today)_
   - answerable because addressed by revelation: Q02, Q43
-  - Note: The Ash'ari and other schools explain human choice alongside divine decree differently.
+  - Note: The Ash'ari and other schools explain human choice alongside divine decree differently. That people choose is taken from inner experience; no earlier step supplies it.
 - **Q23 Muhammad did not compose it** (quran, conclusion, known by history, 35 arguments). What was known of him, and the text itself, tell against his having made it up, knowingly or not.
   - from what was known of him: Q08, Q36, Q01
   - because no human being could have: Q37
@@ -128,7 +128,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - Note: al-Nasafi's creed opens here. At this level the report that counts is the mass report; a messenger's word counts as knowledge only after the hinge.
 - **O03 Forms of valid inference read out of the Qur'an** (others, premise, known by reason). al-Ghazali names five balances of inference and finds each in a Qur'anic argument.
   - analysis: Q01, Q02
-  - Note: Read in the opening of the translation only.
+  - Note: Read in the English translation; al-Tufi's collection is known through Gwynne.
 - **O04 The proof from possibility** (others, conclusion, known by reason). What could be otherwise needs a cause, and all such things together need one that could not be otherwise.
   - analysis: Q03, Q04
   - Note: Ibn Sina's proof (al-Najat), taken up by later theologians such as al-Razi and criticised by al-Ghazali. It does not need the world to have begun, but it needs a wider principle than Q04: that whatever could have been otherwise has a cause.
@@ -157,7 +157,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - its message works against them: Q33, Q01
   - a wise Maker who does not deceive would not let such a fraud stand: Q14, Q09 _(The Qur'an's own arguments; Mu'tazili; A reader today)_
   - made more plausible by, but not needing: Q36
-  - Note: The weakest support in the second trunk. al-Razi raises the circle himself: that devils are barred from it is known only through the messenger. The second route borrows from the first trunk.
+  - Note: The weakest support in the second trunk. al-Razi raises the circle himself: that devils are barred from it is known only through the messenger. The second route borrows from the first trunk, and would be a circle in the Maturidi and Athari readings, where a sign can itself lead to the Maker.
 - **Q42 God lacks nothing** (quran, conclusion, known by reason, 5 arguments). Everything needs God, and God needs nothing and has no deficiency.
   - the maker of all things, Himself made by none, depends on nothing: Q10
   - what cannot be otherwise lacks nothing: O04 _(Ash'ari; A reader today)_
@@ -184,14 +184,14 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - what makes nothing, needs others and cannot help is not to be worshipped beside the Maker: Q10, Q42
   - from there being only one Maker: Q11
   - reported: Q43
-- **Q14 The Maker is wise: nothing is aimless** (quran, conclusion, known by reason, 5 arguments). Creation is not play; it has a purpose.
+- **Q14 The Maker is wise: nothing is aimless** (quran, conclusion, known by reason, 5 arguments). Creation is not play, and nothing the Maker does is foolish or idle.
   - only need or ignorance leads to pointless acts: Q13, Q42 _(The Qur'an's own arguments; Maturidi; Mu'tazili; Athari; A reader today)_
   - reported: Q43 _(Ash'ari)_
   - Note: al-Razi denies that God's acts have aims in the human sense, so for his school this rests on report.
 - **Q15 The Maker is just and merciful** (quran, conclusion, known by reason, 5 arguments). A wise Maker does not wrong anyone or treat the good and the wrongdoer alike.
   - one who knows wrong as wrong, and needs nothing, does none: Q13, Q42, Q05 _(The Qur'an's own arguments; Maturidi; Mu'tazili; A reader today)_
   - from wisdom: Q14 _(Athari)_
-  - wrong cannot be said of one who owns everything and is under no command: Q13 _(Ash'ari)_
+  - wrong cannot be said of one who owns everything and is under no command: Q12 _(Ash'ari)_
   - reported: Q43 _(Ash'ari)_
   - Note: Reason is offered for "wrongs no one". That God is merciful is argued from the care seen in the world, and rests more on report.
 - **Q19 Raising the dead is possible** (quran, conclusion, known by reason, 16 arguments). Who began life can restore it, as dead land revives.
@@ -203,11 +203,11 @@ How many of the other steps are lost if one step is rejected, in each reading:
 ## Level 5
 
 - **Q16 Worship and thanks are owed to the Maker alone** (quran, conclusion, known by reason, 17 arguments). Whoever created and provides is owed gratitude and sole worship.
-  - the one who makes and provides is owed thanks: Q12, Q05 _(The Qur'an's own arguments; Maturidi; Mu'tazili; A reader today)_
+  - the one who makes and provides is owed thanks: Q12, Q05 _(The Qur'an's own arguments; Maturidi; Mu'tazili; Athari; A reader today)_
   - owed because commanded: Q12, Q43
   - Note: Whether reason alone creates an obligation is disputed. al-Ghazali (al-Mustasfa) holds that obligation comes from revelation; al-Razi reports the same of his school but argues otherwise for humans.
 - **Q20 A reckoning is required** (quran, conclusion, known by reason, 4 arguments). Accounts are not settled here; justice, or purpose, needs a return.
-  - from justice: Q15, Q17, Q07
+  - from justice: Q15, Q17, Q07 _(The Qur'an's own arguments; Maturidi; Mu'tazili; Athari; A reader today)_
   - from purpose: Q14, Q17
 - **Q24 He was sent, and the text is from God** (quran, conclusion, known by history, 4 arguments). The text comes from none of the created sources, it appeared with his claim to be sent, and so God has confirmed him as His messenger.
   - by the sign: from no created source, and answering his claim: Q08, Q37, Q38, Q39, Q44
@@ -223,7 +223,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 
 ## Level 6
 
-- **Q18 No one is judged unwarned** (quran, conclusion, known by reason, 5 arguments). A just judge gives warning first, so guidance is to be expected.
+- **Q18 No one is judged unwarned** (quran, conclusion, known by reason, 5 arguments). A just judge does not condemn people who had no way to know, so a way to know is to be expected.
   - it would be unjust to judge the unwarned: Q15, Q17, Q20 _(The Qur'an's own arguments; A reader today)_
   - reported: it is what God has done: Q43
   - Note: Al-Maturidi and al-Zamakhshari hold people answerable for knowing God even before a messenger; others make the warning general, and rest that on report.
