@@ -26,9 +26,9 @@
   name: Proofs from possibility and origination
   kind: conclusion
   warrant: reason
-  depends_on: [Q04, Q10]
+  depends_on: [Q02, Q04]
   statement: Theologians and philosophers restate the step to a Maker as what could be otherwise needing a cause that could not.
-  note: A second route to Q10, argued and disputed in its details between schools.
+  note: A route to Q10, not a consequence of it; argued and disputed in its details between schools.
   sources: [work/al-iqtisad-fil-itiqad]
 - id: O05
   name: Five necessities the law protects
@@ -45,3 +45,11 @@
   statement: Consensus and analogy carry the revealed rules to cases the texts do not name.
   note: Which tools count is disputed between legal schools.
   sources: [work/al-mustasfa]
+- id: O07
+  name: A sign beyond human power confirms a claimed messenger
+  kind: premise
+  warrant: reason
+  depends_on: [Q13, Q22]
+  statement: Theologians state a step the chain uses silently, that whoever can do all things would not confirm a false claimant with such a sign.
+  note: Supports Q23. Which signs count, and how they prove, is discussed differently between schools.
+  sources: [work/aqida-tahawiyya]

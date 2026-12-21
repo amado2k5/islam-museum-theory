@@ -1,0 +1,32 @@
+# Data: what the theory stands on, what is missing, and where it comes from
+
+Inventory of 20 December 2026. Source files stay where they are; none is copied into this repository.
+
+## On hand
+
+| Data | Size | Where | Used how |
+|---|---|---|---|
+| Qur'an, Arabic (Tanzil) with translations | 6,236 verses | islam.museum `data/passage/quran-*` | All read, in English (Pickthall). Arabic not yet used for reading. |
+| Hadith, six books and Malik's Muwatta, Arabic | 36,390 numbered entries in the files (not all have text) | microSD `hadithapi/` | Being swept against the hadith layer. |
+| Hadith passage records and the Forty | about 254 records and 42 reports | islam.museum | The first hadith layer. |
+| Commentaries on the Qur'an, OCR | more than 20 works | microSD `islam-museum-harvest/books/tafsir/` | Being used to test the key readings. |
+| Creed works, OCR (al-Tahawiyya and its commentary, al-Ibana, Dar' al-ta'arud, Kitab al-Iman and others) | 20 folders | microSD `islam-museum-harvest/books/aqeedah/` | Being used to compare orderings. |
+| Legal theory (al-Mustasfa, al-Muwafaqat) | OCR | microSD `books/usul/` | Sources for later-works nodes. |
+
+The OCR was made by the museum's own harvest (see its harvest register). It contains recognition errors.
+
+## Missing
+
+| Data | Why it matters | Where to get it | State |
+|---|---|---|---|
+| Gwynne, *Logic, Rhetoric and Legal Reasoning in the Qur'an* (Routledge, 2004, ISBN 978-0415554190) | Closest earlier study | Purchase or library | Founder is looking |
+| al-Alma'i, *Manahij al-jadal fi al-Qur'an* | Arabic study of Qur'anic argument | turath.io, readable online | Not yet read |
+| al-Ghazali, *al-Qistas al-Mustaqim*, whole | Forms of inference | ghazali.org | Opening read only |
+| al-Nasafi's creed with al-Taftazani; al-Juwayni's *Irshad*; al-Ghazali's *Iqtisad* | The kalam ordering of steps | Scanned editions in public libraries (archive.org, waqfeya) | To confirm which are on the card |
+| Hadith grading for the four Sunan | A weak report should not carry an arrow | al-Albani's and al-Arna'ut's gradings; dorar.net | Not collected |
+| Qur'anic Arabic Corpus (word-by-word grammar) | Find "because", "so that", "if" in the Arabic, not a translation | corpus.quran.com (free, GNU licence) | Not collected |
+| Non-Sunni sources on their own ordering (for example the Shia five principles) | Needed to state those views fairly | Their primary works | Only summarised |
+
+## Not data, but still missing
+
+A scholar's review. No quantity of text replaces it.

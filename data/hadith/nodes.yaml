@@ -5,19 +5,21 @@
   depends_on:
   - Q23
   - Q24
+  - H15
   statement: What he commanded binds, and forms of worship are learned from how he did them.
   arguments: 4
   hadith:
   - muslim 1337
   - muslim 397
 - id: H02
-  name: Deeds are weighed by their intention
+  name: The inner state governs the deed
   kind: premise
   warrant: revelation
   depends_on:
   - Q17
   - Q24
-  statement: The same act differs in worth with what it is done for.
+  statement: A deed is weighed by its intention, and the soundness of the heart and the guarding of the tongue govern
+    the rest.
   arguments: 1
   hadith:
   - muslim 1904
@@ -29,20 +31,19 @@
   - Q26
   - Q28
   - H01
-  statement: Practice, faith and excellence; practice stands on five things.
+  statement: Practice, faith and excellence; practice stands on five things; faith has many branches.
   arguments: 6
   hadith:
   - muslim 8
   - muslim 16
 - id: H04
-  name: Rules for handling doubt and reports
+  name: Rules for handling doubt
   kind: premise
   warrant: reason
   depends_on:
   - Q01
   - H01
-  statement: Keep to what is certain, leave the doubtful, the claimant brings proof, and reports are judged by their
-    chain.
+  statement: Keep to what is certain, leave the doubtful, and the claimant brings the proof.
   arguments: 6
   hadith:
   - muslim 2673
@@ -82,6 +83,7 @@
   depends_on:
   - Q17
   - Q26
+  - Q41
   statement: Believing that all is measured out does not excuse inaction.
   arguments: 2
   hadith:
@@ -97,6 +99,8 @@
   arguments: 3
   hadith:
   - muslim 2553
+  note: Some reports argue from the inborn disposition, lost and needing recall, to the sending of messengers (support
+    for Q22).
 - id: H10
   name: The social rules in detail
   kind: practice
@@ -136,6 +140,8 @@
   hadith:
   - muslim 2577
   - muslim 2677
+  note: One report gives a further ground for sending messengers, that God loves to leave no excuse (support for
+    Q18).
 - id: H13
   name: More about the unseen and the end
   kind: report
@@ -162,3 +168,57 @@
   - muslim 2355
   note: The report on the two trusts (book and household) is read differently by Sunni and Shia Muslims, in its
     scope above all.
+- id: H15
+  name: How a report is accepted
+  kind: premise
+  warrant: history
+  depends_on:
+  - Q01
+  - Q08
+  statement: A report is taken only from those who can be trusted to have carried it, and nothing is to be falsely
+    attributed.
+  sweep_refs:
+  - Bukhari 106-110
+  - Ibn Majah 38
+  - Tirmidhi 2657
+  note: Comes before every step learned from reports. Numbers are those of the data file, not of a printed edition.
+- id: H16
+  name: Love of God and the Messenger
+  kind: report
+  warrant: revelation
+  depends_on:
+  - H01
+  - Q16
+  statement: Faith is complete when God and His Messenger are loved above all else.
+  sweep_refs:
+  - Bukhari 14-16
+  - Tirmidhi 2624
+  - Abu Dawud 4681
+  note: Numbers are those of the data file.
+- id: H17
+  name: Knowledge is sought and passed on
+  kind: practice
+  warrant: revelation
+  depends_on:
+  - H01
+  - Q01
+  statement: Learning is a duty of the community, hiding knowledge is blamed, and its loss is a sign of decline.
+  sweep_refs:
+  - Bukhari 71
+  - Bukhari 100
+  - Abu Dawud 3660
+  note: Numbers are those of the data file.
+- id: H18
+  name: Community and authority, with limits
+  kind: practice
+  warrant: revelation
+  depends_on:
+  - H01
+  - Q29
+  statement: Hold together and obey those in charge only in what is right.
+  sweep_refs:
+  - Bukhari 7145
+  - Abu Dawud 4607
+  - Abu Dawud 4758-4762
+  note: Who holds authority is a central point of difference between Sunni and Shia Muslims. Numbers are those of
+    the data file.

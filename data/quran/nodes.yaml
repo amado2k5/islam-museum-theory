@@ -8,6 +8,7 @@
   - 2:111
   statement: Nothing is to be asserted or followed without knowledge; guesswork and inherited custom are not proof.
   arguments: 21
+  note: Applies to creed. In practical law, jurists accept strong probability.
 - id: Q02
   name: People can perceive and understand
   kind: starting-point
@@ -54,12 +55,13 @@
   warrant: experience
   depends_on: []
   verses:
-  - '30:30'
+  - '30:33'
   - '10:22'
   statement: There is an inborn turning to God that distress uncovers.
   arguments: 6
   note: 'Schools differ: some Sunni scholars take the inborn disposition as the ground of knowing God; others require
-    a reasoned argument first.'
+    a reasoned argument first. Verse 30:30 names the inborn disposition; some commentators hold that it is not sufficient
+    faith by itself, and several read 7:172 as the signs in reason, which is the argument for Q10 again.'
 - id: Q10
   name: There is a Maker
   kind: conclusion
@@ -75,6 +77,7 @@
   arguments: 12
   also_supported_by:
   - Q06
+  note: Commentators differ on the aim of 52:35, with some directing it to worship more than to existence.
 - id: Q11
   name: The Maker is one
   kind: conclusion
@@ -136,6 +139,9 @@
   arguments: 7
 - id: Q16
   name: Worship and thanks are owed to the Maker alone
+  note: Whether reason alone creates an obligation before revelation is disputed; many Ash'ari theologians say it
+    does not. al-Razi's school holds that thanks becomes obligatory only by revelation, though he argues otherwise
+    for humans.
   kind: conclusion
   warrant: reason
   depends_on:
@@ -160,6 +166,8 @@
   arguments: 10
 - id: Q18
   name: A just God warns before judging
+  note: Theologians differ on whether sending messengers is something reason can require of God. Ash'ari theologians
+    hold that nothing is obligatory for God, so this is what God has done, not what God had to do.
   kind: conclusion
   warrant: reason
   depends_on:
@@ -230,7 +238,7 @@
     openly with a challenge.
   arguments: 10
 - id: Q23
-  name: This messenger is truthful
+  name: The text is not his own work
   kind: conclusion
   warrant: history
   depends_on:
@@ -242,11 +250,11 @@
   - '10:16'
   - 4:82
   - '2:23'
-  statement: His character, lack of self-interest, the unmatched text, its coherence and its agreement with earlier
-    scripture show he did not invent it.
+  statement: The unmatched text, its coherence, its agreement with earlier scripture, and what was known of him
+    and his lack of self-interest show that he did not invent it.
   arguments: 55
 - id: Q24
-  name: The Qur'an is from God
+  name: The Qur'an is from God, so he is His messenger
   kind: conclusion
   warrant: history
   depends_on:
@@ -254,8 +262,9 @@
   verses:
   - 4:82
   - 26:192
-  statement: What the messenger recites is revelation and is to be judged by and followed.
+  statement: The text is revelation, which makes the one who brought it a truthful messenger, to be followed.
   arguments: 5
+  note: Commentators such as al-Razi argue from the text to the messenger, which is the order drawn here.
 - id: Q25
   name: One religion through all the prophets
   kind: report
@@ -369,3 +378,16 @@
   - 2:112
   statement: Submit wholly to God, do good, and arrive at peace with God.
   arguments: 17
+- id: Q41
+  name: Everything is measured and known beforehand
+  kind: report
+  warrant: revelation
+  depends_on:
+  - Q13
+  - Q24
+  verses:
+  - '54:49'
+  - '57:22'
+  statement: All things happen by the Maker's measure and knowledge.
+  note: How this stands with human responsibility (Q17) is one of the oldest disputes in Islamic theology.
+  arguments: 0

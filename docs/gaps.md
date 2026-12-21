@@ -12,7 +12,7 @@ model. None is answered here.
 | Just (Q15) rests on knowing justice (Q05) | Is a thing good because God commands it, or commanded because it is good? The answer changes the arrows. | The classical dispute on whether reason knows good and evil. |
 | Responsible (Q17) | If all is measured out, how is anyone answerable? | Debates on qadar and acquisition. |
 | Guidance is expected (Q18) | A creator might leave people to reason alone. | Debates on whether sending messengers is necessary, possible or only factual. |
-| This messenger (Q23) | Other explanations of the text and the life; the argument from inimitability needs a judge of style. | Works on proofs of prophethood and on i'jaz; academic study of the Qur'an's origins. |
+| This text and its messenger (Q23, Q24) | Other explanations of the text and the life; the argument from inimitability needs a judge of style. | Works on proofs of prophethood and on i'jaz; academic study of the Qur'an's origins. |
 | Transmission (O02) | How much of what reaches us is mass-transmitted, and how reliable are single reports? | Hadith criticism, classical and modern. |
 
 ## Flaws in the model itself
