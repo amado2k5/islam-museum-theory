@@ -93,8 +93,9 @@ single first principle. It is not a step reached at the end of an argument but t
 about.
 
 **2. The order of meaning and obligation: arguably one root.** R. W. Gwynne, in the closest earlier study, holds that all
-the Qur'an's arguments rest, directly or at a remove, on the **covenant**: God has bound Himself to act towards people in
-stated ways, and people have acknowledged Him as Lord (*Logic, Rhetoric, and Legal Reasoning in the Qur'an*, 2004, p. 205).
+the Qur'an's arguments rest, directly or at a remove, on the **covenant** (*Logic, Rhetoric, and Legal Reasoning in the Qur'an*,
+2004, p. 205; her opening page says "virtually" every argument). On her reading God has bound Himself to act towards people in stated
+ways, and people have acknowledged Him as Lord. Her book sorts arguments by their form. It does not order them by what depends on what.
 Much inside the text does take its force from there. But on her own pages the covenant needs a Creator already known,
 favours that create a debt, a word that God is shown to keep, and prophets to report it. It is the root of what the text
 *asks*, not of how a person comes to *accept* the text ([Q35](steps/Q35.md)). Toshihiko Izutsu, who mapped the Qur'an's key
@@ -124,10 +125,12 @@ What can fairly be drawn from it:
 
 - **There is one universal root, and it is a trivial one.** Every step needs people to be able to perceive and understand.
   So does every claim about anything, and nothing follows from it alone.
-- **The arguments gather into two lines, and neither yields the other.** One is about a world and its Maker. The other is about
+- **The arguments gather into two lines, and neither can be derived from the other.** One is about a world and its Maker. The other is about
   a man, a text and a claim. No argument from the world reaches *this* messenger, and the historical fact alone reaches no
   Maker. The separation is not perfect. Maturidi and Athari authors add that a sign, once recognised, can show the Maker and the
-  messenger together, and the second line borrows from the first where it has to rule out other hidden sources.
+  messenger together, and the second line borrows from the first where it has to rule out other hidden sources. To call the
+  text a *sign* already takes both. What stands apart from any belief about God is narrower: that a man recited this text, made this
+  claim and gave this challenge.
 - **Both lines are needed for everything distinctive.** Without the first there is no one to send. Without the second there is no
   one sent.
 - **The weakest step cannot be avoided.** That no other hidden agent produced the text ([Q38](steps/Q38.md)) has the thinnest
@@ -144,7 +147,8 @@ revelation and not by reason, and what is known by both (*al-Iqtisad fi al-i'tiq
 began, that it has an originator, and His power, knowledge and will, since unless these are established revelation is not. Al-Iji (d. 1355),
 in the text explained by al-Jurjani, gives the rule its sharpest form. That there is a Maker who knows, has power and chooses can be
 proved by reason only, since to prove it by the report would be a circle. That God is *one* is not in that class: the sending of
-messengers does not depend on it, so it can be learned from them (*al-Mawaqif* with al-Jurjani's commentary, 1/205).
+messengers does not depend on it, so it can be learned from them (*al-Mawaqif* with al-Jurjani's commentary, 1/205). This concerns the
+order of knowing. It says nothing against the place of oneness as the heart of the creed.
 
 This is the hinge as it is drawn here. In every reading, what the first trunk supplies to it is that there is a Maker
 ([Q10](steps/Q10.md)), with knowledge and power ([Q13](steps/Q13.md)), who acts by will ([Q39](steps/Q39.md)), and in none is it oneness
@@ -185,7 +189,8 @@ argument, and turns on a hinge.
 
 ## Where the schools part
 
-The steps are worded so that nearly all the schools can accept them. The disputes then appear in two places: in what the agreed
+The steps are worded so that nearly all the schools can accept the words. That is not agreement in meaning. And setting the creed out as
+linked premises is itself the habit of the theologians, which many Athari scholars distrust. The disputes appear in two places: in what the agreed
 words mean (see [Q05](steps/Q05.md), [Q14](steps/Q14.md), [Q34](steps/Q34.md) and [Q41](steps/Q41.md)), and in the arrows. Many of the
 disputed arrows gather at one question: **how is it known that God does not deceive?**
 
@@ -193,12 +198,15 @@ disputed arrows gather at one question: **how is it known that God does not dece
   it. So the Mu'tazili handbook read here, the Imami works, and al-Maturidi himself.
 - **Because deceit is a deficiency**, and God has none. So al-Razi, Ibn al-Humam and Ibn Taymiyya. All sides, they say, grant that
   reason knows perfection from deficiency, whatever they think about right and wrong.
-- **Because what is in the mind of one who knows cannot be false.** So al-Juwayni, al-Ghazali and al-Sanusi. The first
+- **Because God's inner speech agrees with His knowledge**, and He knows things as they are. So al-Juwayni, al-Ghazali and
+  al-Sanusi, each in his own form. The first
   two also hold that being *sent* can be known before this question is settled, since an appointment is not a statement and cannot be
   false. Al-Sanusi takes the sign as a statement, and proves *sent* and *true* together.
 
-What each author then depends on is quite different. Taking each one's own way, this is how many steps fall when a premise is
-rejected:
+What each author then depends on is quite different. The table takes the routes each one uses, as they are
+drawn here, and counts how many steps lose every route when a premise is rejected. The counts belong to this drawing. None of these authors
+gave them, and Ibn Taymiyya objected to making faith wait on such chains. "Denied" means only that the author does not accept that
+premise in the form given, and not that he thinks God does wrong.
 
 <!-- authors -->
 | Author | Moral knowledge (Q05) | Wrong is wrong for any agent (Q49) | God needs nothing (Q42) | God has no defect (Q46) | Dependence ends (Q45) |
@@ -213,8 +221,9 @@ rejected:
 <!-- /authors -->
 
 So the old dispute about whether reason knows good and evil is not a side question. For some authors most of the structure rests on
-it, and for others almost nothing does. The line does not run between Sunni and Mu'tazili: al-Maturidi stands here with
-the Mu'tazila. And al-Iji, an Ash'ari, doubts that the first two answers can be kept apart, since he sees no difference between a
+it, and for others almost nothing does. The line does not run between Sunni and Mu'tazili: on this one question al-Maturidi
+stands with the Mu'tazila. He leaves them on what follows from it, and denies that God is bound to do what is best for each person
+([Q14](steps/Q14.md)). And al-Iji, an Ash'ari, doubts that the first two answers can be kept apart, since he sees no difference between a
 deficiency in an act and its being wrong.
 
 ## Where the chain is weakest
@@ -249,8 +258,9 @@ on what a person already grants, above all whether there is a Maker who might sp
 - **It is not the only possible drawing.** Someone else could cut the steps differently or move an arrow. This one was redrawn
   several times when the sources, or a critic, showed that it was wrong. Every step, route and argument is open to inspection
   so that this can go on.
-- **It is not complete in its sources.** All 6,236 verses were read for their arguments, in an English translation, with the
-  key ones checked against the Arabic commentaries. Of the hadith, many of the chapters that bear on the steps were read and the
+- **It is not complete in its sources.** All 6,236 verses were read for their arguments by AI models, in Pickthall's
+  English translation, with the key ones checked against the Arabic commentaries. A reading of the Arabic would find arguments that this
+  one missed. Of the hadith, many of the chapters that bear on the steps were read and the
   rest searched by program. The schools are represented by the works cited and not by all their books. The page
   [Method](method.md) says what was checked and what was not.
 

@@ -71,3 +71,14 @@ other hidden agent was at work, that the Maker does not deceive. *We do not clai
 > connected ideas, from the first things anyone must grant to the aims of worship and conduct, with the routes that different schools take
 > to each. Take a step away and it shows which others lose every route drawn here. It does not prove Islam true or false, and it does not tell you why people
 > believe. It was made by AI models from the sources, and no scholar has reviewed it.
+
+## A second attack
+
+On the same day Gemini was given the whole central chapter and asked for its ten worst faults. Its criticism led to changes in seven places: how
+far the two lines are separate, what al-Juwayni, al-Ghazali and al-Sanusi say of God's inner speech, how Gwynne's covenant is reported, what al-Iji's
+rule does not say, where al-Maturidi leaves the Mu'tazila, what the counts for each author mean, and the limits of reading in translation.
+
+Three points were not accepted. It doubted that Ibn al-Hanbali's book follows the order of a creed. The book was read in full, and its chapters
+do. It could not confirm the pages given for Gwynne, al-Ghazali and al-Iji. All three were read at those pages (al-Ghazali's in the digital text
+at Shamela, no. 9217). And it held that two lines which meet hide a circle. What each takes from the other is drawn, and no
+step is used to prove what it rests on. But a program sees only the arrows that are drawn, as the chapter says.
