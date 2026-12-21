@@ -12,6 +12,7 @@ depends on nothing to the one that depends on everything before it?
 - [Method, and what is not done](docs/method.md)
 - [Data on hand and missing](docs/data.md)
 - [Graph and logic experiments](docs/experiments.md)
+- [The local graph database](docs/neo4j.md)
 - `site/index.html`: the graph, to open in a browser
 
 ```bash
