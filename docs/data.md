@@ -27,6 +27,13 @@ The OCR was made by the museum's own harvest (see its harvest register). It cont
 | Qur'anic Arabic Corpus (word-by-word grammar) | Find "because", "so that", "if" in the Arabic, not a translation | corpus.quran.com (free, GNU licence) | Not collected |
 | Non-Sunni sources on their own ordering (for example the Shia five principles) | Needed to state those views fairly | Their primary works | Only summarised |
 
+## Open online data
+
+Surveyed on 20 December 2026 (`data/checks/open-data.md`, with licences as read). No open annotation of the arguments
+of the Qur'an or hadith was found. Worth fetching first: the Quranic Arabic Corpus word tags, which mark purpose, cause
+and condition (needs an e-mail address, so a person must request it); QurSim and QurAna for links between verses
+(no licence stated); and the Tafsir Center's database (CC BY 4.0).
+
 ## Not data, but still missing
 
 A scholar's review. No quantity of text replaces it.

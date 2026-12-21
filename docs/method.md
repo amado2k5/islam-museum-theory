@@ -24,7 +24,7 @@ in the islam.museum repository.
 
 - A full hadith layer: this one is a selection from two collections and the Forty.
 - Page citations for the later works; reading Gwynne, al-Alma'i and al-Ghazali in full (see [prior-work.md](prior-work.md)).
-- Formal testing of the key steps in a logic tool (Lean or Z3) to expose unstated premises.
+- Formal testing beyond the four steps in [experiments.md](experiments.md); marking which supports are alternatives.
 - A re-tagging by a different model family, and scholar review.
 - Arabic and the museum's other languages.
 - Publishing at theory.islam.museum. Nothing is deployed; the founder starts every deploy.
