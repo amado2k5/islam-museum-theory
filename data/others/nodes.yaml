@@ -1,0 +1,47 @@
+# Later works that add a step the Qur'an layer does not state in this form. Sources are named as works;
+# page citations are still to be added.
+- id: O01
+  name: Three channels of knowledge
+  kind: premise
+  warrant: reason
+  depends_on: [Q01, Q02]
+  statement: Knowledge comes by sound senses, true report and reason; things have a reality that can be known.
+  sources: [work/sharh-al-aqaid-al-nasafiyya]
+- id: O02
+  name: A report passed on by too many to have colluded is knowledge
+  kind: premise
+  warrant: history
+  depends_on: [O01]
+  statement: People who did not witness an event can still know it through mass transmission.
+  note: A reader today reaches the facts in Q08, and the text itself, through this step. The Qur'an layer does not need it for its first hearers.
+  sources: [work/al-mustasfa]
+- id: O03
+  name: Forms of valid inference read out of the Qur'an
+  kind: premise
+  warrant: reason
+  depends_on: [Q01, Q02]
+  statement: al-Ghazali names five balances of inference and finds each in a Qur'anic argument.
+  sources: [work/al-qistas-al-mustaqim]
+- id: O04
+  name: Proofs from possibility and origination
+  kind: conclusion
+  warrant: reason
+  depends_on: [Q04, Q10]
+  statement: Theologians and philosophers restate the step to a Maker as what could be otherwise needing a cause that could not.
+  note: A second route to Q10, argued and disputed in its details between schools.
+  sources: [work/al-iqtisad-fil-itiqad]
+- id: O05
+  name: Five necessities the law protects
+  kind: conclusion
+  warrant: revelation
+  depends_on: [Q27, Q29]
+  statement: Religion, life, reason, lineage and wealth are what the rules taken together protect.
+  sources: [work/al-mustasfa, work/al-muwafaqat]
+- id: O06
+  name: Extending rules to new cases
+  kind: practice
+  warrant: revelation
+  depends_on: [Q24, Q27, O03]
+  statement: Consensus and analogy carry the revealed rules to cases the texts do not name.
+  note: Which tools count is disputed between legal schools.
+  sources: [work/al-mustasfa]

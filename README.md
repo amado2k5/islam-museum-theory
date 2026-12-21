@@ -1,0 +1,20 @@
+# A theory of Islam
+
+A research project of [islam.museum](https://islam.museum): can Islam be set out as connected steps, from the one that
+depends on nothing to the one that depends on everything before it?
+
+**First draft. AI-drafted, not reviewed by a scholar, not published.**
+
+- [The theory](docs/theory.md): start here
+- [All steps, level by level](docs/layers.md)
+- [Where it can be attacked](docs/gaps.md)
+- [Has this been done before?](docs/prior-work.md)
+- [Method, and what is not done](docs/method.md)
+- `site/index.html`: the graph, to open in a browser
+
+```bash
+python3 scripts/check.py --museum ../islam-museum
+```
+
+`data/quran/`, `data/hadith/` and `data/others/` hold the nodes. `data/quran-arguments/` (333) and
+`data/hadith-arguments/` (59) hold what is behind them.

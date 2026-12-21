@@ -1,0 +1,371 @@
+- id: Q01
+  name: Claims need a warrant
+  kind: starting-point
+  warrant: reason
+  depends_on: []
+  verses:
+  - '17:36'
+  - 2:111
+  statement: Nothing is to be asserted or followed without knowledge; guesswork and inherited custom are not proof.
+  arguments: 21
+- id: Q02
+  name: People can perceive and understand
+  kind: starting-point
+  warrant: experience
+  depends_on: []
+  verses:
+  - 16:78
+  - '67:10'
+  statement: Human beings are given hearing, sight and hearts, and can learn from what they perceive.
+  arguments: 5
+- id: Q03
+  name: An ordered, providing world is there
+  kind: starting-point
+  warrant: experience
+  depends_on: []
+  verses:
+  - 2:164
+  - 3:190
+  statement: Heavens, earth, life, rain and food are observably there, ordered and useful to people.
+  arguments: 1
+- id: Q04
+  name: Nothing arises from nothing or makes itself
+  kind: starting-point
+  warrant: reason
+  depends_on: []
+  verses:
+  - '52:35'
+  - '52:36'
+  statement: What is made has a maker; people neither came from nothing nor created themselves.
+  arguments: 1
+- id: Q05
+  name: People know good from harm and injustice
+  kind: starting-point
+  warrant: reason
+  depends_on: []
+  verses:
+  - '91:8'
+  - '90:10'
+  statement: Justice, gratitude and responsibility are recognised before they are commanded.
+  arguments: 1
+- id: Q06
+  name: People turn to one Lord in danger
+  kind: starting-point
+  warrant: experience
+  depends_on: []
+  verses:
+  - '30:30'
+  - '10:22'
+  statement: There is an inborn turning to God that distress uncovers.
+  arguments: 6
+  note: 'Schools differ: some Sunni scholars take the inborn disposition as the ground of knowing God; others require
+    a reasoned argument first.'
+- id: Q10
+  name: There is a Maker
+  kind: conclusion
+  warrant: reason
+  depends_on:
+  - Q02
+  - Q03
+  - Q04
+  verses:
+  - '52:35'
+  - 2:164
+  statement: The world and the self have a maker and sustainer.
+  arguments: 12
+  also_supported_by:
+  - Q06
+- id: Q11
+  name: The Maker is one
+  kind: conclusion
+  warrant: reason
+  depends_on:
+  - Q10
+  verses:
+  - '21:22'
+  - 23:91
+  statement: Two independent gods would wreck the order; there is one Lord.
+  arguments: 6
+- id: Q12
+  name: Nothing else is divine
+  kind: conclusion
+  warrant: reason
+  depends_on:
+  - Q11
+  - Q01
+  verses:
+  - 22:73
+  - '16:17'
+  - '112:3'
+  statement: Rivals create nothing, hear nothing and help no one; God has no partner or offspring.
+  arguments: 37
+- id: Q13
+  name: The Maker knows all and can do all
+  kind: conclusion
+  warrant: reason
+  depends_on:
+  - Q10
+  verses:
+  - '59:22'
+  - '67:14'
+  statement: Whoever made the world knows it wholly and nothing is beyond the Maker.
+  arguments: 20
+- id: Q14
+  name: 'The Maker is wise: nothing is aimless'
+  kind: conclusion
+  warrant: reason
+  depends_on:
+  - Q13
+  verses:
+  - 23:115
+  - '38:27'
+  - '44:38'
+  statement: Creation is not play; it has a purpose.
+  arguments: 6
+- id: Q15
+  name: The Maker is just and merciful
+  kind: conclusion
+  warrant: reason
+  depends_on:
+  - Q14
+  - Q05
+  verses:
+  - '45:21'
+  - '68:35'
+  statement: A wise Maker does not wrong anyone or treat the good and the wrongdoer alike.
+  arguments: 7
+- id: Q16
+  name: Worship and thanks are owed to the Maker alone
+  kind: conclusion
+  warrant: reason
+  depends_on:
+  - Q12
+  - Q05
+  verses:
+  - '2:21'
+  - '14:34'
+  statement: Whoever created and provides is owed gratitude and sole worship.
+  arguments: 16
+- id: Q17
+  name: Each person is responsible for what they choose
+  kind: conclusion
+  warrant: reason
+  depends_on:
+  - Q02
+  - Q05
+  verses:
+  - 6:164
+  - '76:3'
+  statement: People can choose, carry only their own burden, and cannot blame fate, fathers or leaders.
+  arguments: 10
+- id: Q18
+  name: A just God warns before judging
+  kind: conclusion
+  warrant: reason
+  depends_on:
+  - Q15
+  - Q17
+  verses:
+  - '17:15'
+  - 4:165
+  statement: Guidance from the Maker is to be expected, so that no one is judged unwarned.
+  arguments: 5
+- id: Q19
+  name: Raising the dead is possible
+  kind: conclusion
+  warrant: reason
+  depends_on:
+  - Q13
+  verses:
+  - 36:79
+  - '30:27'
+  statement: Who began life can restore it, as dead land revives.
+  arguments: 16
+- id: Q20
+  name: A reckoning is required
+  kind: conclusion
+  warrant: reason
+  depends_on:
+  - Q14
+  - Q15
+  - Q17
+  verses:
+  - '45:21'
+  - 23:115
+  statement: This life does not settle accounts; justice and purpose need a return.
+  arguments: 3
+- id: Q21
+  name: There is a Last Day
+  kind: conclusion
+  warrant: revelation
+  depends_on:
+  - Q19
+  - Q20
+  - Q24
+  verses:
+  - '21:47'
+  - '99:7'
+  statement: All return and are judged by what they did, to the weight of an atom.
+  arguments: 5
+- id: Q22
+  name: God guides through human messengers
+  kind: conclusion
+  warrant: reason
+  depends_on:
+  - Q18
+  verses:
+  - '16:36'
+  - '35:24'
+  statement: Warning comes by human messengers sent to every people.
+  arguments: 7
+- id: Q08
+  name: Facts about the messenger and the text
+  kind: starting-point
+  warrant: history
+  depends_on: []
+  verses:
+  - '10:16'
+  - '29:48'
+  statement: He was known to his people for forty years, had not written scripture, asked no fee; the text was offered
+    openly with a challenge.
+  arguments: 10
+- id: Q23
+  name: This messenger is truthful
+  kind: conclusion
+  warrant: history
+  depends_on:
+  - Q22
+  - Q08
+  - Q01
+  - Q05
+  verses:
+  - '10:16'
+  - 4:82
+  - '2:23'
+  statement: His character, lack of self-interest, the unmatched text, its coherence and its agreement with earlier
+    scripture show he did not invent it.
+  arguments: 55
+- id: Q24
+  name: The Qur'an is from God
+  kind: conclusion
+  warrant: history
+  depends_on:
+  - Q23
+  verses:
+  - 4:82
+  - 26:192
+  statement: What the messenger recites is revelation and is to be judged by and followed.
+  arguments: 5
+- id: Q25
+  name: One religion through all the prophets
+  kind: report
+  warrant: revelation
+  depends_on:
+  - Q24
+  - Q11
+  verses:
+  - '42:13'
+  - '3:19'
+  statement: The same submission to the one God was taught by the earlier messengers.
+  arguments: 1
+- id: Q26
+  name: Belief in the unseen
+  kind: report
+  warrant: revelation
+  depends_on:
+  - Q24
+  verses:
+  - 2:285
+  - 4:136
+  statement: Angels, books, messengers, the Last Day and divine measure are believed on the report.
+  arguments: 3
+- id: Q27
+  name: Commands are wise and serve people
+  kind: conclusion
+  warrant: revelation
+  depends_on:
+  - Q24
+  - Q15
+  verses:
+  - 2:286
+  - '4:58'
+  statement: Rules are given with reasons, for human good, and within capacity.
+  arguments: 9
+- id: Q28
+  name: Acts of worship
+  kind: practice
+  warrant: revelation
+  depends_on:
+  - Q27
+  - Q16
+  verses:
+  - '98:5'
+  - 2:183
+  statement: Prayer, giving, fasting and pilgrimage express submission and purify the one who does them.
+  arguments: 0
+- id: Q29
+  name: Justice and care among people
+  kind: practice
+  warrant: revelation
+  depends_on:
+  - Q27
+  - Q05
+  verses:
+  - 16:90
+  - 4:135
+  statement: Honest dealing, care for the weak, family duty, restraint in conflict and brotherhood.
+  arguments: 25
+- id: Q30
+  name: Life is a test
+  kind: conclusion
+  warrant: revelation
+  depends_on:
+  - Q14
+  - Q17
+  - Q20
+  verses:
+  - '67:2'
+  - 2:155
+  statement: Ease and hardship sort people; worldly success is no proof of favour.
+  arguments: 12
+- id: Q31
+  name: History shows the pattern
+  kind: report
+  warrant: history
+  depends_on:
+  - Q22
+  verses:
+  - '30:9'
+  - 40:82
+  statement: Peoples who rejected warning were destroyed and those who heeded were saved.
+  arguments: 11
+- id: Q32
+  name: Forgiveness stays open
+  kind: conclusion
+  warrant: revelation
+  depends_on:
+  - Q15
+  - Q24
+  verses:
+  - '39:53'
+  - 4:110
+  statement: A person who turns back is forgiven; despair is not allowed.
+  arguments: 0
+- id: Q40
+  name: 'The aim: faith shown in deeds, ending in God''s pleasure'
+  kind: goal
+  warrant: revelation
+  depends_on:
+  - Q21
+  - Q28
+  - Q29
+  - Q30
+  - Q32
+  - Q26
+  - Q25
+  verses:
+  - '98:8'
+  - 16:97
+  - 2:112
+  statement: Submit wholly to God, do good, and arrive at peace with God.
+  arguments: 17

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A theory of Islam</title>
+<style>
+  :root { color-scheme: light dark; --line: #8886; --accent: #0b7a63; --dim: .25; }
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0 auto; max-width: 70rem; padding: 1.5rem; }
+  .level { display: flex; flex-wrap: wrap; gap: .6rem; padding: .7rem 0; border-top: 1px solid var(--line); }
+  .level h2 { flex: 0 0 4.5rem; font-size: .8rem; margin: .5rem 0; opacity: .7; }
+  button { font: inherit; text-align: start; color: inherit; background: transparent; border: 1px solid var(--line);
+    border-radius: .5rem; padding: .4rem .7rem; max-width: 17rem; cursor: pointer; }
+  button[data-layer=hadith] { border-style: double; border-width: 3px; }
+  button[data-layer=others] { border-style: dashed; }
+  button.sel { border-color: var(--accent); border-width: 2px; }
+  button.up, button.down { border-color: var(--accent); }
+  button.off { opacity: var(--dim); }
+  #detail { position: sticky; bottom: 0; background: Canvas; border-top: 2px solid var(--accent); padding: .7rem 0;
+    min-height: 5rem; }
+</style>
+</head>
+<body>
+<h1>A theory of Islam</h1>
+<p>Research draft, AI-drafted, not reviewed by a scholar. Level 0 depends on nothing; each step depends on steps above
+it. Choose a step to see what it rests on and what rests on it. Double-lined steps come from hadith, dashed steps from later works.</p>
+<main id="graph"></main>
+<div id="detail" role="status">Choose a step.</div>
+<noscript><p>The graph needs JavaScript. The same steps are listed in docs/layers.md.</p></noscript>
+<script src="graph.js"></script>
+<script>
+const byId = Object.fromEntries(GRAPH.map(n => [n.id, n]));
+const walk = (id, next, seen = new Set()) => { for (const i of next(id)) if (!seen.has(i)) { seen.add(i); walk(i, next, seen); } return seen; };
+const up = id => byId[id].depends_on;
+const down = id => GRAPH.filter(n => n.depends_on.includes(id)).map(n => n.id);
+const main = document.getElementById('graph');
+const buttons = {};
+for (let level = 0; level <= Math.max(...GRAPH.map(n => n.level)); level++) {
+  const row = main.appendChild(document.createElement('section'));
+  row.className = 'level';
+  row.appendChild(document.createElement('h2')).textContent = 'Level ' + level;
+  for (const n of GRAPH.filter(n => n.level === level)) {
+    const b = row.appendChild(document.createElement('button'));
+    b.textContent = n.name;
+    b.dataset.layer = n.layer;
+    b.setAttribute('aria-pressed', 'false');
+    b.onclick = () => select(n.id);
+    buttons[n.id] = b;
+  }
+}
+function select(id) {
+  const above = walk(id, up), below = walk(id, down);
+  for (const [i, b] of Object.entries(buttons)) {
+    b.className = i === id ? 'sel' : above.has(i) ? 'up' : below.has(i) ? 'down' : 'off';
+    b.setAttribute('aria-pressed', String(i === id));
+  }
+  const n = byId[id];
+  const d = document.getElementById('detail');
+  d.replaceChildren();
+  d.appendChild(document.createElement('strong')).textContent = n.name;
+  const lines = [n.statement,
+    'Known by ' + n.warrant + '. Rests on ' + above.size + ' steps; ' + below.size + ' steps rest on it.' +
+    (n.verses ? ' Qur’an ' + n.verses.join(', ') + '.' : '')];
+  for (const t of lines) d.appendChild(document.createElement('div')).textContent = t;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+- id: H01
+  name: The messenger's practice binds and shows how
+  kind: premise
+  warrant: revelation
+  depends_on:
+  - Q23
+  - Q24
+  statement: What he commanded binds, and forms of worship are learned from how he did them.
+  arguments: 4
+  hadith:
+  - muslim 1337
+  - muslim 397
+- id: H02
+  name: Deeds are weighed by their intention
+  kind: premise
+  warrant: revelation
+  depends_on:
+  - Q17
+  - Q24
+  statement: The same act differs in worth with what it is done for.
+  arguments: 1
+  hadith:
+  - muslim 1904
+- id: H03
+  name: Three levels and five supports
+  kind: report
+  warrant: revelation
+  depends_on:
+  - Q26
+  - Q28
+  - H01
+  statement: Practice, faith and excellence; practice stands on five things.
+  arguments: 6
+  hadith:
+  - muslim 8
+  - muslim 16
+- id: H04
+  name: Rules for handling doubt and reports
+  kind: premise
+  warrant: reason
+  depends_on:
+  - Q01
+  - H01
+  statement: Keep to what is certain, leave the doubtful, the claimant brings proof, and reports are judged by their
+    chain.
+  arguments: 6
+  hadith:
+  - muslim 2673
+- id: H05
+  name: No new rite beyond the revealed one
+  kind: conclusion
+  warrant: revelation
+  depends_on:
+  - H01
+  statement: What is added to the religion without basis is rejected.
+  arguments: 2
+- id: H06
+  name: Limits of obligation
+  kind: conclusion
+  warrant: revelation
+  depends_on:
+  - Q27
+  - H01
+  statement: Mistake, forgetting and compulsion are excused, there is a sufficient minimum, and silence of the law
+    is room.
+  arguments: 3
+- id: H07
+  name: Mercy outweighs the count
+  kind: report
+  warrant: revelation
+  depends_on:
+  - Q32
+  - H02
+  statement: Good is multiplied, a turned-back sinner is received, and no one is saved by deeds alone.
+  arguments: 3
+  hadith:
+  - muslim 2759
+- id: H08
+  name: Decree is written and effort still required
+  kind: conclusion
+  warrant: revelation
+  depends_on:
+  - Q17
+  - Q26
+  statement: Believing that all is measured out does not excuse inaction.
+  arguments: 2
+  hadith:
+  - muslim 2664
+- id: H09
+  name: The inner witness
+  kind: premise
+  warrant: experience
+  depends_on:
+  - Q05
+  - Q06
+  statement: People are born with a disposition and feel unease at wrong.
+  arguments: 3
+  hadith:
+  - muslim 2553
+- id: H10
+  name: The social rules in detail
+  kind: practice
+  warrant: revelation
+  depends_on:
+  - Q29
+  - H02
+  statement: Sincere goodwill, wanting for others what you want for yourself, no harm, protected life and property,
+    and shared duty to correct wrong.
+  arguments: 12
+  hadith:
+  - muslim 55
+  - muslim 45
+  - muslim 49
+- id: H11
+  name: Worship in detail and what it does
+  kind: practice
+  warrant: revelation
+  depends_on:
+  - Q28
+  - H01
+  - H02
+  statement: Worship purifies again and again, nearness grows through it, and it requires lawful income.
+  arguments: 4
+  hadith:
+  - muslim 1015
+  - muslim 667
+- id: H12
+  name: More about God
+  kind: report
+  warrant: revelation
+  depends_on:
+  - Q12
+  - H01
+  statement: Further statements on the names, awareness and self-imposed justice of God.
+  arguments: 4
+  hadith:
+  - muslim 2577
+  - muslim 2677
+- id: H13
+  name: More about the unseen and the end
+  kind: report
+  warrant: revelation
+  depends_on:
+  - Q21
+  - H01
+  statement: Intercession, seeing God and signs before the Hour; read differently between schools.
+  arguments: 3
+  hadith:
+  - muslim 2946
+- id: H14
+  name: The mission and what it leaves
+  kind: report
+  warrant: revelation
+  depends_on:
+  - Q25
+  - Q24
+  statement: Images of the warner and of guidance, the last of the prophets, and what the community holds after
+    him.
+  arguments: 6
+  hadith:
+  - muslim 2282
+  - muslim 2355
+  note: The report on the two trusts (book and household) is read differently by Sunni and Shia Muslims, in its
+    scope above all.
