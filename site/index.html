@@ -23,7 +23,7 @@
 </head>
 <body>
 <h1>A theory of Islam</h1>
-<p>Research draft, AI-drafted, not reviewed by a scholar. Level 0 depends on nothing; each step rests on steps above
+<p><a href="book.html">Read the complete book.</a> Made by AI models, not reviewed by a scholar. Level 0 depends on nothing; each step rests on steps above
 it. Choose a step to see what falls if it is rejected. Double-lined steps come from hadith, dashed steps from later works. When a step is chosen, green steps are what it needs and orange steps are what falls without it.</p>
 <p><label>Reading: <select id="reading"></select></label></p>
 <main id="graph"></main>
@@ -83,6 +83,9 @@ function select(id) {
   const line = (t, tag = 'div') => { detail.appendChild(document.createElement(tag)).textContent = t; };
   line(n.name, 'strong');
   line(n.statement);
+  const more = detail.appendChild(document.createElement('a'));
+  more.href = 'book.html#' + n.id;
+  more.textContent = 'Read the chapter';
   for (const r of routes(n)) line('Reached ' + (routes(n).length > 1 ? 'either way: ' : '') + r.by + ' (' + r.needs.map(d => byId[d].name).join('; ') + ')');
   line('Rejecting it brings down ' + lost + ' other steps.' + (n.verses ? ' Qur\u2019an ' + n.verses.join(', ') + '.' : ''));
   if (n.note) line('Note: ' + n.note);

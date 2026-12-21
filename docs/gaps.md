@@ -1,23 +1,36 @@
-# Where the chain can be attacked
+# Where it can be attacked
 
-These are the weakest joints in the current model. None is answered here.
+Each chapter states the strongest objections to its step, with the answers given and what stays open. This page gathers the
+joints that matter most, and the faults of the construction itself.
 
-| Joint | The objection | Where it is taken up |
-|---|---|---|
-| The hinge: not his own, so from the Maker (Q24) | It rules out every other source in one line. The Qur'an itself answers some rivals (a teacher, a poet, a soothsayer, devils), but the list of alternatives has to be complete. | Works on proofs of prophethood; academic study of the Qur'an's origins. |
-| The Maker does not deceive (Q09) | Quoting the text for this is circular, and the other two routes are each disputed. | Kalam debates on divine truthfulness and on good and evil. |
-| The text is not his own (Q23) | Who judges that it is unmatched? | Works on i'jaz. |
-| Maker → knows and can do all (Q13) | A maker of this world need not be able to do everything. Almost all the Maker's weight passes through this one arrow. | Philosophy of religion ("the gap problem"). |
-| Nothing makes itself (Q04) | The world as a whole may need no cause. | Kalam and modern cosmological arguments. |
-| The Maker is one (Q11) | Order excludes gods in conflict, not gods in full agreement. al-Razi adds that oneness can also be known by report. | The argument from mutual hindrance. |
-| Wise and just (Q14, Q15) | The suffering of the innocent. | Theodicy; the schools differ. |
-| Responsible (Q17) and all is measured (Q41) | If all is decreed, how is anyone answerable? | Debates on decree and acquisition. |
-| Transmission (O02) | What exactly is mass-transmitted, and how sure are single reports? | Hadith criticism, classical and modern. |
+## The joints under most strain
 
-## Flaws in the model itself
+| Joint | The objection |
+|---|---|
+| Nothing begins without a cause ([Q04](steps/Q04.md)) | What we know of causes concerns things inside the world. The rule may not reach the world as a whole. |
+| A Maker of what began, to the Maker of everything ([Q10](steps/Q10.md), [Q11](steps/Q11.md)) | The proofs give a source for what began. That this source made all else that exists leans quietly on there being only one. |
+| Great power, to all power ([Q13](steps/Q13.md)) | The world shows a finite effect. A principle such as "no limit without a reason" has to be added. |
+| Needs nothing, to has no defect ([Q42](steps/Q42.md)) | The first follows from being uncaused. The second needs a further premise about perfection. |
+| Wise and just ([Q14](steps/Q14.md), [Q15](steps/Q15.md)) | The suffering of the innocent. |
+| Unmatched, to beyond human power ([Q37](steps/Q37.md)) | There is no agreed measure, and most people must take the judgment from experts. |
+| No other hidden agent ([Q38](steps/Q38.md)) | It cannot be checked by observation, and every way to the hinge needs it. |
+| A sign confirms the claimant ([Q44](steps/Q44.md)) | A token works only if people already know what it means (Ibn Rushd). |
+| The Maker does not deceive ([Q09](steps/Q09.md)) | Each route is rejected by some scholar within the tradition. |
+| Delivered as received ([Q43](steps/Q43.md)) | That he passed the message on faithfully is taken for granted, or proved from the message. |
+| All is measured, and people answer ([Q41](steps/Q41.md), [Q17](steps/Q17.md)) | If all is decreed, how is anyone answerable? |
+| Transmission ([O02](steps/O02.md), [H15](steps/H15.md)) | Mass transmission carries the text and the claim. Most of the detail comes by single reports. |
 
-- **The hubs rest on single arrows.** Remove the arrow from the Maker to "knows and can do all", and rejecting the
-  Maker brings down nothing, because oneness can then be known by report. The counts are properties of the drawing.
-- Faith and practice strengthen each other (Qur'an 8:2). That loop is not drawn.
-- Some reports rank duties ("the head of the matter"). The model has no such relation.
-- Each argument was filed under one step, though some serve several.
+## Faults of the construction
+
+- **The figures belong to the drawing.** How many steps fall when one is rejected depends on how finely the steps were cut
+  and which arrows were drawn. They show what leans on what. They are not measurements of the religion.
+- **Loops are not drawn.** Faith and practice strengthen each other (Qur'an 8:2). A chain of dependence cannot show it.
+- **Ranks are not drawn.** Reports speak of the head of the matter, its pillar and its peak. "More important" is a different
+  relation from "comes first in knowing".
+- **Schools are drawn as if each were one.** Every one of them has disputes inside it, and the chapters record many. No
+  separate reading is drawn for the Shia, although the imamate would change the last parts of the structure.
+- **An argument is filed under one step**, though some serve several.
+- **The verses were first read for their arguments in one English translation.** Key verses were then checked against the
+  Arabic and its commentators, not all.
+- **The makers are AI models.** They read widely and make mistakes that look like scholarship. Citations were checked by
+  program for existence and by sample for sense. No scholar has read the whole.

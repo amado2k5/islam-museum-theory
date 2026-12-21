@@ -1,30 +1,35 @@
 # Experiments
 
 ```bash
-python3 scripts/analyse.py              # what every reading needs, and how much rests on single arrows
-./.venv/bin/python scripts/logic.py     # do key steps follow from their premises? (Z3 solver)
+python3 scripts/check.py --museum ../islam-museum     # structure, circles, verses; writes layers.md and the figures
+python3 scripts/check_text.py --museum ../islam-museum --hadith <folder of hadith data>   # every citation in the chapters
+python3 scripts/analyse.py                            # what every reading needs; how much rests on single arrows
+./.venv/bin/python scripts/logic.py                   # do key steps follow from their premises? (Z3 solver)
 ```
 
-Run on 20 December 2026 on 59 steps and 403 arguments.
+## Structure (70 steps, 408 arguments, six readings)
 
-## Structure
-
-- Reject the Maker: 43 of 58 steps fall. Reject the evidence for the text: 29 fall, all of which also need the Maker.
-- Neither trunk needs the other.
-- **Sensitivity.** Removing any one needed step from any route (80 to 91 trials per reading) moves these counts from as
-  drawn down to 0, never up. So "which step is largest" is fairly stable, but each hub hangs by one critical arrow.
+- **No circle** in any reading, and every step can be reached in every reading.
+- **Needed for the hinge in every reading:** perception, warrant, an ordered world, that he recited the text and made the
+  claim, a Maker, one who knows and can do all, who has will and can address people, and that no other hidden agent produced
+  the text.
+- **The two trunks are independent.** Rejecting the Maker does not touch the fact that he recited the text and made the claim,
+  and the reverse. Rejecting the first brings down 47 of the other 69 steps, the second 33; 30 need both.
+- **Sensitivity.** Each needed step was removed from each route in turn (162 to 177 trials in each reading). The Maker still
+  carries at least 41 steps in four of the six readings. In the Ash'ari reading and for a reader today, one removal cuts
+  its weight sharply, because other proofs then stand in for it.
 
 ## Logic
 
-This tests the form of the wording chosen, never whether a premise is true. Every premise below turned out to be needed.
+Seven key inferences were written as propositions and tested. All are valid, and in each every premise is needed. That says
+nothing about whether the premises are true. It shows which ones an objector has to deny.
 
-| Step | Premise an objector would press |
+| Inference | The premise under most pressure |
 |---|---|
 | A Maker (52:35) | nothing comes from nothing |
 | One Maker (21:22) | two gods would conflict |
-| A reckoning, from justice (45:21) | the Maker is just |
-| A reckoning, from purpose (23:115) | nothing the Maker does is aimless |
-| The hinge (2:23, 4:82) | if not his own work, it is from the Maker and no other source; the Maker does not deceive |
-
-The first draft treated the two arguments for a reckoning as one step needing both. They are independent, and that
-finding led to routes being added to the whole model.
+| A reckoning, from justice (45:21) | a just Maker who leaves accounts unsettled must settle them later |
+| A reckoning, from purpose (23:115) | without a return, creation would be aimless |
+| The hinge, by the sign (2:23, 17:88) | it is no other hidden agent's |
+| From sent to true (4:87) | he passed the message on as he received it |
+| Does not deceive | deceit is a deficiency, and one who lacks nothing has none |

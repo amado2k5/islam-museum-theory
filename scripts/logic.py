@@ -12,8 +12,9 @@ made, has_maker, self_made, from_nothing = map(Bool, ("made", "has_maker", "self
 two, conflict, order = map(Bool, ("two_gods", "they_conflict", "ordered_world"))
 aimless, settled, return_ = map(Bool, ("aimless", "accounts_settled_here", "there_is_a_return"))
 just = Bool("maker_is_just")
-own, revealed, matched, honest, true_ = map(
-    Bool, ("his_own_work", "from_the_Maker", "could_be_matched", "maker_does_not_deceive", "message_is_true"))
+own, human, hidden, revealed, sent = map(Bool, ("his_own", "another_human", "hidden_agent", "from_the_Maker", "he_was_sent"))
+honest, faithful, true_, lacks_nothing, deceit_is_defect = map(
+    Bool, ("does_not_deceive", "passed_it_on", "message_is_true", "lacks_nothing", "deceit_is_a_deficiency"))
 
 STEPS = {
     "A Maker (52:35)": (
@@ -36,13 +37,24 @@ STEPS = {
         {"nothing the Maker does is aimless": Not(aimless),
          "no return would make creation aimless": Implies(Not(return_), aimless)},
         return_),
-    "The hinge (2:23, 4:82)": (
-        {"if it were his own work it could be matched": Implies(own, matched),
-         "it has not been matched": Not(matched),
-         "if not his own work it is from the Maker, and not from any other source": Implies(Not(own), revealed),
+    "The hinge, by the sign (2:23, 17:88)": (
+        {"it is from him, another human, another hidden agent, or the Maker": Or(own, human, hidden, revealed),
+         "it is not his": Not(own),
+         "it is no other human's": Not(human),
+         "it is no other hidden agent's": Not(hidden),
+         "what comes from the Maker with his claim to be sent confirms him": Implies(revealed, sent)},
+        sent),
+    "From sent to true (4:87)": (
+        {"he was sent by the Maker": sent,
          "the Maker does not deceive": honest,
-         "what comes from one who does not deceive is true": Implies(And(revealed, honest), true_)},
+         "he passed the message on as he received it": faithful,
+         "what an honest sender sends and a faithful messenger delivers is true": Implies(And(sent, honest, faithful), true_)},
         true_),
+    "Does not deceive, because it is a deficiency": (
+        {"God lacks nothing": lacks_nothing,
+         "deceit is a deficiency": deceit_is_defect,
+         "one who lacks nothing has no deficiency, so does not do what is one": Implies(And(lacks_nothing, deceit_is_defect), honest)},
+        honest),
 }
 
 

@@ -1,44 +1,43 @@
 # Method
 
-1. **Argument mapping.** Record every claim that comes with a reason, its premises (stated or silently assumed), and
-   where it is found.
-2. **Steps and routes.** Group arguments with the same conclusion into one step. Give each step its routes: what a
-   route lists is needed together; one route is enough.
-3. **Readings.** A route can belong to some readings only, so a dispute between schools is drawn, not settled.
-4. **No circles.** What the proof of the text rests on may not itself be proved from the text. `scripts/check.py`
-   enforces this in every reading.
-5. **Layers.** Qur'an, then hadith, then later works. A route that reaches into a later layer must say so.
+## How it was made
 
-Scripture is never typed or generated here. Verses are cited by number and checked against the frozen text in the
-islam.museum repository.
+1. **The Qur'an was read whole for its arguments.** Six readers went through all 6,236 verses in Pickthall's translation and
+   recorded every place where the text gives a reason for a claim: 333 arguments, each with its premises, stated and assumed.
+   Ten more were added later for steps that had too little behind them.
+2. **Hadith.** The museum's passage records and al-Nawawi's Forty gave the first layer. The six books and the Muwatta (35,982
+   reports with text) were then searched by program, and the writers read chapters that bear on their steps.
+3. **Steps and routes.** Arguments with the same conclusion became one step. Each step was given its routes: what a route lists
+   is needed together, and one route is enough.
+4. **Tests.** The first drawing was tested against Arabic commentaries, creed works, a blind second tagging, and an
+   independent attempt by another AI model ([independent-check.md](independent-check.md)). It was redrawn several times.
+   Most of the original arrows changed.
+5. **The schools' own books** were read on the points where the chain divides: the reports are in `data/checks/`.
+6. **The chapters** were written from the sources, and corrected the drawing again where the evidence required it.
+7. **Review.** The finished text was attacked for its logic, its citations were audited by sample against the sources, and it
+   was read as a traditional scholar, a Shia scholar and a sceptical historian might read it.
 
-## The arrow review of 20 December 2026
+Scripture is never typed or generated. Verses are cited by number, checked against the frozen text in the islam.museum
+repository, and paraphrased.
 
-Every arrow was reconsidered against two reports made for the purpose, on [commentaries](../data/checks/tafsir-check.md)
-and [creed works](../data/checks/creed-orders.md). Main changes:
-
-- alternative routes and four readings replace a single list of dependencies;
-- the evidence for the text no longer depends on the Maker or on moral knowledge;
-- a hidden premise is now a step: the Maker does not deceive;
-- a missing observation is now a step: accounts are not settled in this life;
-- the Last Day can be argued as well as reported;
-- acts of worship rest on worship being owed and on revelation, not on their wisdom being seen;
-- 17 arguments refiled and 11 added, so that no Qur'an or hadith step stands without one.
-
-## Checked, and not checked
+## What was checked, and what was not
 
 | Checked | Not checked |
 |---|---|
-| Every cited verse exists | Whether each of the 333 arguments is rightly read from its verses |
-| No circle in any reading | Whether a scholar would draw these arrows |
-| Every step can be reached in every reading | The readings of schools beyond the few works named |
-| Agreement with a blind second tagging on 80 arguments | Agreement with a human, or with a different family of model |
-| Key verses against commentaries | The rest of the verses |
+| Every cited verse and hadith number exists (by program) | That every citation is read rightly: this was audited by sample |
+| No circle in any reading (by program) | Whether a scholar would draw these arrows |
+| Agreement with a blind second tagging on 80 arguments: 78% on the main root (kappa 0.69), 81% on needing another premise (kappa 0.55) | Agreement with human readers |
+| Key verses against Arabic commentaries | Every verse against a commentary |
+| Chapters that bear on the steps, in the hadith books | The whole hadith corpus, line by line |
 
-## Not done
+Many Arabic books were read through machine-read scans, which contain errors. Chapters say where a source was seen only through
+another author, and mark the few statements for which no source was found.
 
-- Reading Gwynne, al-Alma'i and al-Ghazali's *Qistas* in full (see [prior-work.md](prior-work.md)), and page citations.
-- A Maturidi, a Mu'tazili and a Shia reading, each from its own works.
-- Most of the hadith corpus, beyond searching.
-- Scholar review. Arabic and the museum's other languages.
-- Publishing. Nothing is deployed; the founder starts every deploy.
+## What would improve it most
+
+- **Review by scholars**, of more than one school. Nothing else matters as much.
+- A Shia reading drawn from its own works, with the imamate in place.
+- The arguments re-read from the Arabic.
+- Arabic and the museum's other languages.
+
+Nothing here is published. The founder starts every deploy.

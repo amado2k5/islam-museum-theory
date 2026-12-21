@@ -16,5 +16,5 @@ Browse at http://127.0.0.1:7475 (user `neo4j`, password in the untracked `.env`)
 
 ## What is in it (20 December 2026)
 
-59 steps, 71 routes, 403 arguments, 2,328 verses, 100 hadith references. A step `HAS_ROUTE` to each of its routes, and a
+70 steps, 122 routes, 408 arguments, 2,346 verses, 97 hadith references. A step `HAS_ROUTE` to each of its routes, and a
 route `NEEDS` steps. The first load showed seven steps with no argument behind them; the arrow review filled all seven.

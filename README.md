@@ -1,25 +1,24 @@
-# A theory of Islam
+# A Theory of Islam
 
-A research project of [islam.museum](https://islam.museum): can Islam be set out as connected steps, from the one that
-depends on nothing to the one that depends on everything before it?
+Islam set out as connected steps, from what rests on nothing to what rests on everything before it. A research project of
+[islam.museum](https://islam.museum).
 
-**Second draft. Made by AI models, not reviewed by a scholar, not published.**
+**The finding:** in the order of coming to know, Islam does not hang from one root. It stands on two trunks, the Maker and the
+text, which meet at one hinge.
 
-The finding so far: not one root but two trunks, the Maker and the evidence for the text, which meet at one hinge.
+70 steps in ten parts, each written in full: what it claims, what it rests on, its evidence in the Qur'an and hadith, how
+scholars argued it, where Muslims differ, and the strongest objections with the answers given.
 
-- [The theory](docs/theory.md): start here
-- [All steps, level by level](docs/layers.md)
+**Made by AI models. Not reviewed by a scholar. Not published.**
+
+- [The theory as a whole](docs/theory.md): start here
+- `site/book.html`: the complete book on one page, to read in a browser or print
+- `site/index.html`: the graph, where you can reject a step and see what falls
+- [The chapters](docs/steps/) and [every step with its routes](docs/layers.md)
 - [Where it can be attacked](docs/gaps.md)
 - [Has this been done before?](docs/prior-work.md)
-- [Method, and what is not done](docs/method.md)
-- [Data on hand and missing](docs/data.md)
-- [Graph and logic experiments](docs/experiments.md)
-- [The local graph database](docs/neo4j.md)
-- `site/index.html`: the graph, to open in a browser
+- [Method, and what was and was not checked](docs/method.md)
+- [Experiments](docs/experiments.md), [data](docs/data.md), [independent attempt](docs/independent-check.md),
+  [local graph database](docs/neo4j.md)
 
-```bash
-python3 scripts/check.py --museum ../islam-museum
-```
-
-`data/quran/`, `data/hadith/` and `data/others/` hold the nodes. `data/quran-arguments/` (338) and
-`data/hadith-arguments/` (65) hold what is behind them.
+`data/` holds the steps, routes and the 408 arguments behind them. `scripts/` checks them and builds the book.

@@ -2,11 +2,13 @@
 
 Searched on 20 December 2026: Google, Google Scholar, Google Patents and GitHub, in English and Arabic, and a separate
 deep-research report by Google's Gemini (about 155 websites). This was a first search, not a
-systematic review. Nothing below has been read in full: "opened" means the page itself was opened and part of it read;
+systematic review. Except where it says "read", nothing below has been read in full: "opened" means the page itself was opened and part of it read;
 "listing" means only a search result or catalogue entry was seen.
 
-**Finding.** We saw no work that maps the arguments of the whole Qur'an as one dependency graph and tests whether
-they hang from a single root. Gemini's report reached the same conclusion independently. That is not proof that none
+**Finding.** One earlier scholar does claim a single root. R. W. Gwynne holds that all the Qur'an's arguments rest,
+directly or at a remove, on the covenant (2004, p. 205). She sorts arguments by form and does not order them by what
+depends on what, nor test what would fall without the covenant. We saw no work that maps the arguments of the whole
+Qur'an as one dependency graph and tests whether they hang from a single root. Gemini's report reached the same conclusion independently. That is not proof that none
 exists.
 
 **The nearest neighbour in method** is a 2026 preprint that turns theological claims into an argument graph and lets
@@ -18,8 +20,8 @@ does not take the Qur'an as its source, and says its central claims still need v
 
 | Work | What it does, as far as seen | Seen |
 |---|---|---|
-| al-Ghazali, *al-Qistas al-Mustaqim* ([translation](https://www.ghazali.org/works/qastas.htm)) | Draws forms of logical inference out of the Qur'an. About forms of argument, not the order of the whole religion. | opened (introduction) |
-| R. W. Gwynne, *Logic, Rhetoric and Legal Reasoning in the Qur'an: God's Arguments*, 2004 ([record](https://philpapers.org/rec/GWYLRA)) | The closest modern study of the Qur'an's arguments. Chapter headings include covenant, signs and precedents, the Sunna of God, rules. | listing |
+| al-Ghazali, *al-Qistas al-Mustaqim* ([translation](https://www.ghazali.org/works/qastas.htm)) | Draws forms of logical inference out of the Qur'an. About forms of argument, not the order of the whole religion. | read in English |
+| R. W. Gwynne, *Logic, Rhetoric and Legal Reasoning in the Qur'an: God's Arguments*, 2004 ([record](https://philpapers.org/rec/GWYLRA)) | **The closest earlier study.** Finds more than thirty kinds of argument, sorted by form, and holds that all rest on the covenant. That is a claim about where the text gets its premises and obligations; this work asks how each step comes to be known. See [Q35](steps/Q35.md). | read, except two pages missing from the copy |
 | Zahir al-Alma'i, *Manahij al-jadal fi al-Qur'an al-karim* ([text](https://turath.io)) | Arabic study of the Qur'an's methods of disputation. | listing |
 | al-Tufi, *'Alam al-jadhal fi 'ilm al-jadal* | Classical treatment of argument, with the Qur'an's arguments. | listing |
 | H. Hassanein, "Argument as war", *Argumentation*, 2026 | Pragma-dialectic analysis of selected Qur'anic dialogues. | listing |
@@ -76,4 +78,4 @@ other claims were not all checked, and nothing was copied from it into the table
 
 ## What to read before claiming anything is new
 
-Almodarresieh's preprint and Gwynne first, then al-Alma'i, al-Ghazali's *Qistas* in full, the Spinoza graph, and Albo on roots.
+Almodarresieh's preprint in full, then al-Alma'i, al-Tufi's *'Alam al-jadhal*, the Spinoza graph, and Albo on roots.
