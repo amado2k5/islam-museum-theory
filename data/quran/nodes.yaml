@@ -189,6 +189,7 @@
   - by: from the proof of origination
     needs:
     - O09
+    - Q45
     readings:
     - ashari
     - maturidi
@@ -979,7 +980,8 @@
   - 37:180
   statement: The Maker, who needs nothing, is free of every deficiency.
   note: '"Needs nothing" follows from being unmade. "Has no defect" takes a further premise about perfection. Most
-    Ash''ari, Maturidi and Athari authors read here use it to show that God does not deceive.'
+    Ash''ari, Maturidi and Athari authors read here use it to show that God does not deceive. Some Ash''aris are
+    reported to have held it known only by report; for them that use would be a circle.'
   routes:
   - by: only what lacks something can be defective
     needs:
@@ -998,9 +1000,11 @@
   verses:
   - '2:24'
   - 17:88
-  statement: Opponents who were able and eager to answer knew of the challenge and did not meet it.
-  note: A negative. Mass transmission carries what was seen and heard; that something did not happen is inferred
-    from the silence of friends and enemies. Historians regard this as the hardest part to show.
+  statement: Opponents who were able and eager to answer knew of the challenge, and no answer is known that those
+    outside a small following accepted as its equal.
+  note: A fact joined to a verdict. Muslim sources themselves name attempts, that of Musaylima above all. That no
+    better one existed is inferred from the silence of friends and enemies, and historians regard this as the hardest
+    part to show.
   routes:
   - by: known to those present
     needs:
@@ -1032,6 +1036,7 @@
   - by: from his known character
     needs:
     - Q36
+    partial: it tells against adding and hiding, not against honest confusion
   - by: one whom God sends is kept from corrupting what he is sent with
     needs:
     - Q24
@@ -1042,7 +1047,7 @@
   verses:
   - '7:28'
   - '68:36'
-  statement: What reason knows to be wrong would be wrong of God too, and so He does not do it.
+  statement: What reason knows to be wrong would be wrong of God too, if He did it.
   note: The step the schools really dispute. The Mu'tazila, the Imamis and al-Maturidi hold it; Ash'aris deny it;
     Ibn Taymiyya refuses to judge God by what is good or bad for creatures.
   not_held_in:

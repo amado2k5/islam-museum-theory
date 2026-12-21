@@ -14,7 +14,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 | Q02 People can perceive and understand | 78 | 77 | 78 | 78 | 77 | 78 |
 | Q03 An ordered, providing world is there | 53 | 54 | 46 | 53 | 46 | 53 |
 | Q04 Nothing arises from nothing or makes itself | 52 | 53 | 2 | 52 | 2 | 52 |
-| Q45 Dependence comes to an end | 50 | 0 | 0 | 0 | 0 | 0 |
+| Q45 Dependence comes to an end | 50 | 0 | 0 | 50 | 0 | 0 |
 | Q10 There is a Maker | 49 | 44 | 49 | 49 | 49 | 43 |
 | Q01 Claims need a warrant | 11 | 45 | 38 | 11 | 38 | 43 |
 | Q08 He recited this text, claimed it was from God, and challenged others to match it | 34 | 43 | 36 | 35 | 36 | 34 |
@@ -35,7 +35,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **From the Qur'an's arguments** (4): Q02, Q03, Q04, Q45.
 - **Ash'ari** (3): Q02, Q03, Q04.
 - **Maturidi** (1): Q02.
-- **Mu'tazili** (3): Q02, Q03, Q04.
+- **Mu'tazili** (4): Q02, Q03, Q04, Q45.
 - **Athari** (1): Q02.
 - **A reader today** (3): Q02, Q03, Q04.
 
@@ -44,7 +44,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **From the Qur'an's arguments** (10): Q02, Q03, Q04, Q08, Q10, Q13, Q38, Q39, Q45, Q52.
 - **Ash'ari** (11): Q01, Q02, Q03, Q04, Q08, Q10, Q13, Q33, Q38, Q39, Q52.
 - **Maturidi** (10): Q01, Q02, Q03, Q08, Q10, Q13, Q33, Q38, Q39, Q52.
-- **Mu'tazili** (9): Q02, Q03, Q04, Q08, Q10, Q13, Q38, Q39, Q52.
+- **Mu'tazili** (10): Q02, Q03, Q04, Q08, Q10, Q13, Q38, Q39, Q45, Q52.
 - **Athari** (10): Q01, Q02, Q03, Q08, Q10, Q13, Q33, Q38, Q39, Q52.
 - **A reader today** (11): Q01, Q02, Q03, Q04, Q08, Q10, Q13, Q38, Q39, Q52, O08.
 
@@ -53,7 +53,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **From the Qur'an's arguments** (14): Q02, Q03, Q04, Q08, Q09, Q10, Q13, Q24, Q38, Q39, Q42, Q45, Q48, Q52.
 - **Ash'ari** (14): Q01, Q02, Q03, Q04, Q08, Q09, Q10, Q13, Q24, Q33, Q38, Q39, Q48, Q52.
 - **Maturidi** (13): Q01, Q02, Q03, Q08, Q09, Q10, Q13, Q24, Q33, Q38, Q39, Q48, Q52.
-- **Mu'tazili** (16): Q02, Q03, Q04, Q05, Q08, Q09, Q10, Q13, Q24, Q38, Q39, Q42, Q48, Q49, Q50, Q52.
+- **Mu'tazili** (17): Q02, Q03, Q04, Q05, Q08, Q09, Q10, Q13, Q24, Q38, Q39, Q42, Q45, Q48, Q49, Q50, Q52.
 - **Athari** (14): Q01, Q02, Q03, Q08, Q09, Q10, Q13, Q24, Q33, Q38, Q39, Q42, Q48, Q52.
 - **A reader today** (14): Q01, Q02, Q03, Q04, Q08, Q09, Q10, Q13, Q24, Q38, Q39, Q48, Q52, O08.
 
@@ -62,7 +62,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **From the Qur'an's arguments** (23): Q02, Q03, Q04, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q38, Q39, Q42, Q43, Q45, Q48, Q52.
 - **Ash'ari** (23): Q01, Q02, Q03, Q04, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q33, Q38, Q39, Q43, Q48, Q52.
 - **Maturidi** (22): Q01, Q02, Q03, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q33, Q38, Q39, Q43, Q48, Q52.
-- **Mu'tazili** (25): Q02, Q03, Q04, Q05, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q38, Q39, Q42, Q43, Q48, Q49, Q50, Q52.
+- **Mu'tazili** (26): Q02, Q03, Q04, Q05, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q38, Q39, Q42, Q43, Q45, Q48, Q49, Q50, Q52.
 - **Athari** (23): Q01, Q02, Q03, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q33, Q38, Q39, Q42, Q43, Q48, Q52.
 - **A reader today** (23): Q01, Q02, Q03, Q04, Q08, Q09, Q10, Q12, Q13, Q16, Q19, Q21, Q24, Q26, Q28, Q29, Q32, Q38, Q39, Q43, Q48, Q52, O08.
 
@@ -110,7 +110,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
   - seen: Q02, Q05
 - **Q10 There is a Maker** (quran, conclusion, known by reason, 11 arguments). The world and the self have a maker and sustainer.
   - from the world to its maker: Q03, Q04, Q45
-  - from the proof of origination: O09 _(Ash'ari; Maturidi; Mu'tazili; A reader today)_
+  - from the proof of origination: O09, Q45 _(Ash'ari; Maturidi; Mu'tazili; A reader today)_
   - from the proof of possibility: O04 _(Ash'ari; A reader today)_
   - by the inborn disposition, unless it is spoiled: Q06 _(Athari)_
   - a sign can show the Maker and the messenger together: Q08, Q37, Q38 _(Maturidi; Athari)_
@@ -131,15 +131,15 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **Q33 The text can be understood** (quran, premise, known by experience, 1 arguments). The text came in the language of its first hearers, and its main sense can be known; some of it is less clear than the rest.
   - it was given in a known language to people who used it: Q02, Q08
   - Note: Without this the text could be neither judged nor followed. How the less clear passages are read is disputed (3:7).
-- **Q47 The challenge was known and went unanswered** (quran, premise, known by history, 1 arguments). Opponents who were able and eager to answer knew of the challenge and did not meet it.
+- **Q47 The challenge was known and went unanswered** (quran, premise, known by history, 1 arguments). Opponents who were able and eager to answer knew of the challenge, and no answer is known that those outside a small following accepted as its equal.
   - known to those present: Q08 _(From the Qur'an's arguments; Ash'ari; Maturidi; Mu'tazili; Athari)_
   - inferred from the silence of friends and enemies: Q08, O08 _(A reader today)_
-  - Note: A negative. Mass transmission carries what was seen and heard; that something did not happen is inferred from the silence of friends and enemies. Historians regard this as the hardest part to show.
+  - Note: A fact joined to a verdict. Muslim sources themselves name attempts, that of Musaylima above all. That no better one existed is inferred from the silence of friends and enemies, and historians regard this as the hardest part to show.
 - **Q48 He passed the message on as he received it** (quran, premise, known by history, 1 arguments). He neither added to the message, nor hid any of it, nor confused it.
-  - from his known character: Q36
+  - from his known character: Q36 _(partial: it tells against adding and hiding, not against honest confusion)_
   - one whom God sends is kept from corrupting what he is sent with: Q24
   - Note: Argued from his known character, or, once he is accepted as sent, from the purpose of sending him.
-- **Q49 Wrong is wrong for any agent** (quran, premise, known by reason, 1 arguments). What reason knows to be wrong would be wrong of God too, and so He does not do it.
+- **Q49 Wrong is wrong for any agent** (quran, premise, known by reason, 1 arguments). What reason knows to be wrong would be wrong of God too, if He did it.
   - wrong is wrong in itself, whoever does it: Q05 _(From the Qur'an's arguments; Maturidi; Mu'tazili; A reader today)_
   - Note: The step the schools really dispute. The Mu'tazila, the Imamis and al-Maturidi hold it; Ash'aris deny it; Ibn Taymiyya refuses to judge God by what is good or bad for creatures.
 - **Q52 The world could have been otherwise** (quran, premise, known by reason, 1 arguments). Nothing in the world has to be as it is, or to be at all.
@@ -206,7 +206,7 @@ How many of the other steps are lost if one step is rejected, in each reading:
 - **Q46 God has no defect** (quran, conclusion, known by reason, 1 arguments). The Maker, who needs nothing, is free of every deficiency.
   - only what lacks something can be defective: Q42
   - what cannot be otherwise lacks nothing: O04 _(Ash'ari; A reader today)_
-  - Note: "Needs nothing" follows from being unmade. "Has no defect" takes a further premise about perfection. Most Ash'ari, Maturidi and Athari authors read here use it to show that God does not deceive.
+  - Note: "Needs nothing" follows from being unmade. "Has no defect" takes a further premise about perfection. Most Ash'ari, Maturidi and Athari authors read here use it to show that God does not deceive. Some Ash'aris are reported to have held it known only by report; for them that use would be a circle.
 - **Q50 The Maker knows all things and can do all things** (quran, conclusion, known by reason, 6 arguments). There is nothing the Maker does not know and nothing possible that He cannot do.
   - nothing marks where such power and knowledge would stop: Q13
   - Note: The world shows great power and knowledge. That they have no limit takes a further principle, such as "a limit needs a reason". It cannot simply be taken from the text where the proof of the text already uses it.
