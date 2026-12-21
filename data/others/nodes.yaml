@@ -93,3 +93,14 @@
     needs:
     - Q13
     - Q09
+- id: O08
+  name: The text we have is the text he recited
+  kind: premise
+  warrant: history
+  statement: The Qur'an read today is, in substance, what the messenger recited, with recognised variant readings.
+  note: Needed only by those who were not there. The verse of preservation (15:9) cannot serve as the proof before
+    the hinge, only after it.
+  routes:
+  - by: by mass transmission and early copies
+    needs:
+    - O02

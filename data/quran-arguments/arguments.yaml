@@ -5679,7 +5679,7 @@
   needs_independent_premise: true
   note: Largely assertion; many would not count it as an argument in these verses.
 - id: QA271
-  node: Q08
+  node: Q33
   name: Revealed in the hearers language
   claim: It came in Arabic so they could understand, removing the excuse of a foreign tongue.
   premises:
@@ -7096,7 +7096,7 @@
   needs_independent_premise: false
   note: Often doxology; argument where joined by 'therefore' (64:13, 73:9, 51:50).
 - id: QA326
-  node: Q12
+  node: Q34
   name: Incomparable and ungenerated
   claim: God is one, sought by all, neither born nor begetting, with nothing like him.
   premises:

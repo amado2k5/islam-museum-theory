@@ -394,10 +394,24 @@
   statement: The unmatched text, its coherence, its agreement with earlier scripture, and what was known of him
     and his lack of self-interest show that he did not invent it.
   routes:
-  - by: from the evidence
+  - by: from the evidence, judged by those who understand the text
     needs:
     - Q08
     - Q01
+    - Q33
+    readings:
+    - argument
+    - ashari
+    - athari
+  - by: from the evidence, judged on the text as it has reached us
+    needs:
+    - Q08
+    - Q01
+    - Q33
+    - O08
+    readings:
+    - today
+    layer: others
   note: Rests on evidence only. It does not need the Maker, and by itself says only what the text is not.
 - id: Q24
   name: The Qur'an is from God, so he is His messenger
@@ -523,6 +537,42 @@
   statement: A person who turns back is forgiven; despair is not allowed.
   routes:
   - by: reported; reason can hope for mercy but not count on it
+    needs:
+    - Q24
+- id: Q33
+  name: The text can be understood
+  kind: premise
+  warrant: experience
+  verses:
+  - '12:2'
+  - '14:4'
+  - '41:44'
+  - '3:7'
+  statement: The text came in the language of its first hearers, and its main sense can be known; some of it is
+    less clear than the rest.
+  note: Without this the text could be neither judged nor followed. How the less clear passages are read is disputed
+    (3:7).
+  routes:
+  - by: it was given in a known language to people who used it
+    needs:
+    - Q02
+    - Q08
+- id: Q34
+  name: God is unlike anything made
+  kind: conclusion
+  warrant: reason
+  verses:
+  - '42:11'
+  - '112:4'
+  - 20:110
+  statement: The Maker is not one of the things made, nor like them, and cannot be fully grasped by them.
+  note: Agreed as a statement. How it bears on the attributes named in the texts is a main point of difference between
+    Athari, Ash'ari and Maturidi scholars.
+  routes:
+  - by: the maker of all things is not one of them
+    needs:
+    - Q11
+  - by: reported
     needs:
     - Q24
 - id: Q40
