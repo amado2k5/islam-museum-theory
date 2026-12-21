@@ -2,11 +2,11 @@
 
 ## Comment cela a été fait
 
-1. **Le Coran a été lu en entier pour ses arguments.** Six lecteurs ont parcouru les 6,236 versets dans la traduction de Pickthall et
+1. **Le Coran a été lu en entier pour ses arguments.** Six lecteurs ont parcouru les 6 236 versets dans la traduction de Pickthall et
    noté chaque endroit où le texte donne une raison à une affirmation : 333 arguments, chacun avec ses prémisses, dites et sous-entendues.
    Quarante-quatre autres ont été ajoutés plus tard : pour des étapes trop peu soutenues, et à partir de deux livres arabes sur les arguments du Coran. Avec 66
    tirés des hadiths, cela fait 443.
-2. **Hadiths.** Les fiches de passages du musée et les Quarante de al-Nawawi ont donné la première couche. Les six livres et le Muwatta (35,982
+2. **Hadiths.** Les fiches de passages du musée et les Quarante de al-Nawawi ont donné la première couche. Les six livres et le Muwatta (35 982
    récits avec texte) ont ensuite été fouillés par programme, et les rédacteurs ont lu les chapitres qui touchent à leurs étapes.
 3. **Étapes et voies.** Les arguments qui avaient la même conclusion sont devenus une seule étape. Chaque étape a reçu ses voies : ce que
    liste une voie est nécessaire ensemble, et une voie suffit.

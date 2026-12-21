@@ -4,7 +4,7 @@
 
 <header id="top">
   <a class="brand" href="/about/" aria-label="{{about_this}}">@@MARK@@<span>{{brand}}</span></a>
-  <nav aria-label="{{main}}"><button id="list" type="button">{{all_steps}}</button><a href="/theory/">{{read}}</a><a href="/questions/">{{questions}}</a><a href="/paper/">{{paper}}</a><a href="/about/">{{about}}</a>@@LANGS@@{{home}}</nav>
+  <nav aria-label="{{main}}"><button id="list" type="button">{{all_steps}}</button><a href="/theory/">{{read}}</a><a href="/films/">{{watch_films}}</a><a href="/questions/">{{questions}}</a><a href="/paper/">{{paper}}</a><a href="/about/">{{about}}</a>@@LANGS@@{{home}}</nav>
 </header>
 
 <div id="opening"><div class="mark">@@MARK@@</div><h1>{{brand}}</h1><p>{{tagline}}</p></div>
@@ -35,7 +35,7 @@
   <p class="small">{{made}} <span class="key"><i class="q"></i>{{quran}} <i class="h"></i>{{hadith}} <i class="o"></i>{{later}}</span></p>
 </div>
 
-<dialog id="index" aria-label="{{all_steps}}"><div class="inner"><div class="find"><input id="find" type="search" placeholder="{{find}}" aria-label="{{find}}"><button id="index-x" type="button" aria-label="{{close}}">×</button></div>@@INDEX@@</div></dialog>
+<dialog id="index" aria-label="{{all_steps}}"><div class="inner"><div class="find"><input id="find" type="search" placeholder="{{find}}" aria-label="{{find}}"><button id="index-x" type="button" aria-label="{{close}}">×</button></div><nav class="more" aria-label="{{main}}"><a href="/theory/">{{read}}</a><a href="/films/">{{watch_films}}</a><a href="/questions/">{{questions}}</a><a href="/paper/">{{paper}}</a><a href="/about/">{{about}}</a></nav>@@INDEX@@</div></dialog>
 <p id="live" class="sr" aria-live="polite"></p>
 <noscript><style>canvas,#bar,#opening,#words,#list{display:none!important}body{overflow:auto!important}.plain{position:static;max-width:46rem;margin:6rem auto;padding:1rem}</style><div class="plain"><h1>{{name}}</h1><p>{{no_script}}<a href="/theory/">{{read}}</a> · <a href="/steps/">{{all_steps}}</a> · <a href="/about/">{{about}}</a></p></div></noscript>
 <script id="data" type="application/json">@@DATA@@</script>

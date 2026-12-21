@@ -9,6 +9,7 @@ nav:
 - Harita
 - Kuram
 - Tüm adımlar
+- "Filmler"
 - Zor sorular
 - Makale
 - Hakkında
@@ -163,3 +164,11 @@ film:
   open: Bir ispat değil. Her çizgi açıktır.
   lose: '{n} adım daha tüm yollarını yitirir'
   none: Başka hiçbir şey kımıldamaz
+films:
+  nav: "Filmler"
+  title: "İki film"
+  line: "Bu İslâm haritasının ne olduğunu ve neden önemli olduğunu anlatan kısa bir film ve 81 adımın tamamını dolaşan uzun bir film."
+  play: "Oynat"
+  note: "Filmler YouTube'dan gelir. Oynat'a basana kadar oradan hiçbir şey yüklenmez."
+  text: "Filmin metni"
+  chapters: "Bölümler"

@@ -9,6 +9,7 @@ nav:
 - La carte
 - La théorie
 - Toutes les étapes
+- "Films"
 - Questions difficiles
 - Livre blanc
 - À propos
@@ -164,3 +165,11 @@ film:
   open: Pas une preuve. Chaque ligne est ouverte.
   lose: '{n} autres perdent toute voie'
   none: Rien d'autre ne bouge
+films:
+  nav: "Films"
+  title: "Les deux films"
+  line: "Un film court sur ce qu'est cette carte de l'islam et pourquoi elle compte, et un long qui parcourt les 81 étapes."
+  play: "Lire"
+  note: "Les films viennent de YouTube. Rien n'en est chargé tant que vous n'appuyez pas sur lecture."
+  text: "Le texte du film"
+  chapters: "Chapitres"

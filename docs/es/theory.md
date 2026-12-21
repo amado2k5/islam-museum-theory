@@ -257,7 +257,7 @@ de lo que una persona ya concede, sobre todo de si hay un Hacedor que pudiera ha
 - **No es el único dibujo posible.** Otra persona podría cortar los pasos de otro modo o mover una flecha. Este se redibujó
   varias veces cuando las fuentes, o un crítico, mostraron que estaba mal. Todo paso, vía y argumento está abierto a inspección
   para que esto pueda continuar.
-- **No es completa en sus fuentes.** Los 6,236 versículos fueron leídos en busca de sus argumentos por modelos de IA, en la traducción inglesa de
+- **No es completa en sus fuentes.** Los 6236 versículos fueron leídos en busca de sus argumentos por modelos de IA, en la traducción inglesa de
   Pickthall, con los clave comprobados frente a los comentarios árabes. Una lectura del árabe hallaría argumentos que esta
   pasó por alto. Del hadiz, se leyeron muchos de los capítulos que atañen a los pasos y el
   resto se buscó con programas. Las escuelas están representadas por las obras citadas y no por todos sus libros. La página

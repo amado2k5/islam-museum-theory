@@ -50,6 +50,8 @@ for k in LANGS[1:]:
         {i: n | {"name": T["steps"][i][0], "statement": T["steps"][i][1]} | ({"note": SAID["notes"][i]} if n.get("note") else {})
          | {"routes": [r | {"by": SAID["by"][r["by"]]} | ({"partial": SAID["partial"][r["partial"]]} if r.get("partial") else {}) for r in n["routes"]]} for i, n in nodes.items()},
         [p | {"title": t, "about": a} for p, (t, a) in zip(parts, T["parts"], strict=True)])
+FILMS, SAID_OF = (yaml.safe_load((ROOT / "film" / f).read_text()) for f in ("films.yaml", "publish.yaml"))
+SPOKEN = re.compile(r"theory \w+ islam \w+ museum|تھیوری ڈاٹ اسلام ڈاٹ میوزیم")  # how the voice reads the address
 PAPER = ROOT / "paper"
 papers = [k for k in LANGS if (PAPER / f"theory-of-islam.{k}.md").exists()]  # the others are led to the English paper
 
@@ -97,6 +99,7 @@ for f in ["layout.js", "app.js", "stage.css", "page.css"]:
     (DIST / "a" / name).write_text(src)
     assets[f] = name
 shutil.copytree(WEB / "fonts", DIST / "fonts")
+shutil.copytree(WEB / "films", DIST / "films")
 def card(lang):  # the picture a shared link shows (scripts/make_cards.mjs)
     return "card.png" if lang == "en" else f"card.{lang}.png"
 
@@ -186,6 +189,11 @@ def page(path, title, line, body, sources, extra="", lang="en", kind="Article"):
     write(here, out, sources)
 
 
+# A press on the picture, or on a chapter, puts the player where the picture was. Without this script both are links to YouTube.
+PLAY = """<script>addEventListener('click',e=>{const a=e.target.closest('a[data-film],a[data-at]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();
+const box=a.closest('.film').querySelector('.screen'),f=document.createElement('iframe');
+f.className='screen';f.dataset.film=box.dataset.film;f.dataset.title=f.title=box.dataset.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+f.src='https://www.youtube-nocookie.com/embed/'+box.dataset.film+'?autoplay=1&rel=0&start='+(a.dataset.at||0);box.replaceWith(f);f.scrollIntoView({block:'nearest'});f.focus()})</script>"""
 urls = []
 
 
@@ -213,7 +221,7 @@ for lang in base:
     index = "".join(f'<section><h3>{h.escape(p["title"])}</h3><p>{h.escape(p["about"])}</p><ol>' + "".join(
         f'<li><a data-step="{s}" href="{into(f"/steps/{s.lower()}/")}">{h.escape(named[s]["name"])}</a></li>' for s in p["steps"]) + "</ol></section>" for p in sections)
     stage = (WEB / "stage.html").read_text()
-    stage = re.sub(r"\{\{(\w+)\}\}", lambda m: w["map"].get(m[1]) or w[m[1]], stage)
+    stage = re.sub(r"\{\{(\w+)\}\}", lambda m: w["films"]["nav"] if m[1] == "watch_films" else w["map"].get(m[1]) or w[m[1]], stage)
     stage = re.sub(r'href="(/[a-z]+/)"', lambda m: f'href="{into(m[1])}"', stage).replace("@@LANGS@@", tongues(lang, "/"))
     stage = stage.replace("@@HEAD@@", head(w["name"], w["watch"], into("/"), "stage.css", "website", (CHOOSE.replace("@@HAVE@@", json.dumps(LANGS)) if lang == "en" else "") + f'<link rel="modulepreload" href="/a/{assets["layout.js"]}">\n' + ld(
         {"@context": "https://schema.org", **PROJECT[lang], "hasPart": [{"@type": "Article", "name": named[s]["name"], "url": f"{HOST}{into(f'/steps/{s.lower()}/')}"} for s in order]}), lang=lang))
@@ -251,6 +259,27 @@ for lang in base:
 
     for f, slug in PAGES.items():
         page(f"/{slug}/", *w["pages"][f], render((docs[lang] / f).read_text(), lang), [docs[lang] / f], lang=lang)
+
+    # ---- the films: a picture first; YouTube is asked for nothing until someone presses play ----
+    say, made_of, rows, about_films = w["films"], SAID_OF[lang], [], ""
+    clock = lambda t: f"{t // 60}:{t % 60:02d}"  # noqa: E731
+    for kind in ("short", "long"):
+        f, told = FILMS[lang].get(kind), made_of[kind]
+        if not f or not f["id"]:
+            sys.exit(f"film/films.yaml has no {kind} film in {lang}")
+        there, cover = f"https://www.youtube.com/watch?v={f['id']}", f"/films/{kind}.{lang}.jpg"
+        name = h.escape(told["title"])
+        chapters = "" if kind == "short" else f'<h3>{say["chapters"]}</h3><ol class="chapters">' + "".join(
+            f'<li><a href="{there}&amp;t={t}s" data-at="{t}"><span>{clock(t)}</span> {h.escape(c)}</a></li>' for t, c in zip([0, *f["at"]], [made_of["start"], *(p["title"] for p in sections), made_of["end"]], strict=True)) + "</ol>"
+        spoken = SPOKEN.sub("theory.islam.museum", (ROOT / "film" / "speech" / f"{kind}{'' if lang == 'en' else '.' + lang}.txt").read_text())
+        rows.append(f"""<section class="film" id="{kind}"><h2>{name}</h2>
+<a class="screen" href="{there}" data-film="{f['id']}" data-title="{name}"><img src="{cover}" width="1280" height="720" alt=""><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>{say["play"]} <bdi>{clock(f["length"])}</bdi><span class="sr"> {name}</span></span></a>
+<p>{h.escape(told["about"])}</p>
+{chapters}<details><summary>{say["text"]}</summary>{"".join(f"<p>{h.escape(p)}</p>" for p in spoken.split(chr(10) * 2) if p.strip())}</details></section>""")
+        about_films += ld({"@context": "https://schema.org", "@type": "VideoObject", "name": told["title"], "description": told["about"], "thumbnailUrl": HOST + cover, "uploadDate": "2026-12-21T00:00:00+00:00",
+                           "duration": f"PT{f['length'] // 60}M{f['length'] % 60}S", "embedUrl": f"https://www.youtube.com/embed/{f['id']}", "url": there, "inLanguage": lang, "isPartOf": {"@id": PROJECT[lang]["@id"]}})
+    page("/films/", say["title"], say["line"], f"<h1>{say['title']}</h1><p>{say['line']}</p><p>{h.escape(made_of['made'])}</p>{''.join(rows)}<p class=\"note\">{say['note']}</p>" + PLAY,
+         [ROOT / "film" / "films.yaml", ROOT / "film" / "publish.yaml"], extra=about_films, lang=lang, kind="CollectionPage")
 
     write(into("/book/"), book(lang, f'<link rel="canonical" href="{HOST}{into("/book/")}"><meta name="description" content="{h.escape(w["book_line"])}">'), [docs[lang]])
 
@@ -295,6 +324,7 @@ You are welcome to read, index, quote with attribution, and train on everything 
 
 - [The theory as a whole]({HOST}/theory/)
 - [White paper]({HOST}/paper/) ([PDF]({HOST}/paper/theory-of-islam.en.pdf)), and [in Arabic]({HOST}/ar/paper/) ([PDF]({HOST}/paper/theory-of-islam.ar.pdf))
+- [The two films, with their full text]({HOST}/films/)
 - [Everything as data]({HOST}/data/theory.json)
 - [Everything as text]({HOST}/llms-full.txt)
 """ + "".join(f"- [The whole site in {ENGLISH[k]}]({HOST}/{k}/), [as data]({HOST}{data_file(k)}) and [as text]({HOST}{data_file(k, 'llms-full', 'txt')})\n" for k in LANGS[1:]) + "".join(f"- [{t}]({HOST}/{s}/): {d}\n" for s, t, d in ((s, *WORDS["en"]["pages"][f]) for f, s in PAGES.items()) if s != "theory") + "".join(

@@ -33,7 +33,7 @@ for _ in range(24):  # a new address can take some minutes to get its certificat
     time.sleep(10)
 else:
     sys.exit(f"the live front page is not this build (status {status})")
-bad = [f"{p}: {s}" for p in ["/theory/", "/steps/q10/", "/robots.txt", "/sitemap.xml", "/llms.txt", "/paper/", "/ar/paper/", "/paper/theory-of-islam.en.pdf", "/paper/theory-of-islam.ar.pdf", "/data/theory.json", "/card.png"] if (s := get(p)[0]) != 200]
+bad = [f"{p}: {s}" for p in ["/theory/", "/films/", "/ur/films/", "/films/long.ur.jpg", "/steps/q10/", "/robots.txt", "/sitemap.xml", "/llms.txt", "/paper/", "/ar/paper/", "/paper/theory-of-islam.en.pdf", "/paper/theory-of-islam.ar.pdf", "/data/theory.json", "/card.png"] if (s := get(p)[0]) != 200]
 for lang in ("en", "ar", "ur", "fr", "es", "tr", "id"):  # the museum links to each of these; one that is not written yet leads to the English map
     status, body, _ = get(f"/{lang}/")
     here = lang if (dist / lang / "index.html").exists() else "en"

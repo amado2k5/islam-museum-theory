@@ -1,0 +1,23 @@
+# The films as they stand on YouTube: the id, the length in seconds, and in the long one the second where each part begins (the last is the closing).
+# The times come from film/build/<name>/timing.json, which is not in git. Titles and descriptions: film/publish.yaml. Covers: web/films/.
+en:
+  short: {id: "WhyOD5i-pOw", length: 273}
+  long: {id: "5TW2_w6d0Do", length: 1491, at: [50, 265, 463, 590, 752, 860, 973, 1044, 1225, 1374, 1409]}
+ar:
+  short: {id: "yPEuR55FyGs", length: 309}
+  long: {id: "n45GRrVhomA", length: 1562, at: [53, 292, 505, 632, 799, 912, 1032, 1108, 1283, 1438, 1471]}
+fr:
+  short: {id: "Stu8cs4BFJY", length: 236}
+  long: {id: "nSJGSeGS4L4", length: 1287, at: [43, 233, 399, 509, 648, 740, 839, 901, 1058, 1185, 1214]}
+es:
+  short: {id: "YjPC0EiAg_Y", length: 270}
+  long: {id: "nIfBzrJXNcU", length: 1465, at: [46, 262, 453, 581, 745, 851, 967, 1037, 1211, 1356, 1386]}
+tr:
+  short: {id: "-xmte1BjrCs", length: 263}
+  long: {id: "B4PaOUiKB3U", length: 1423, at: [46, 259, 447, 569, 725, 827, 934, 1002, 1169, 1309, 1340]}
+id:
+  short: {id: "NCYtYM3SCHo", length: 314}
+  long: {id: "2oBd9OVV-ow", length: 1538, at: [54, 278, 485, 624, 796, 910, 1027, 1098, 1278, 1425, 1455]}
+ur:
+  short: {id: "54KNWa9rS1c", length: 283}
+  long: {id: "ABdq4U8blWw", length: 1529, at: [51, 280, 476, 606, 778, 893, 1010, 1078, 1263, 1416, 1447]}

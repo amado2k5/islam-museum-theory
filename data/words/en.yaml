@@ -9,6 +9,7 @@ nav:
 - The map
 - The theory
 - All steps
+- "Films"
 - Hard questions
 - Paper
 - About
@@ -163,3 +164,11 @@ film:
   open: Not a proof. Every line is open.
   lose: '{n} others lose every route'
   none: Nothing else moves
+films:
+  nav: "Films"
+  title: "The two films"
+  line: "A short film on what this map of Islam is and why it matters, and a long one that walks through all 81 steps."
+  play: "Play"
+  note: "The films come from YouTube. Nothing is loaded from there until you press play."
+  text: "The words of the film"
+  chapters: "Chapters"

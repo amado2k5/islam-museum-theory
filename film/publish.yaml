@@ -14,8 +14,8 @@ ar:
   end: الخريطة كلها
   more: "استكشف الخريطة، واقرأ كل فصل، واطّلع على المصادر:"
 fr:
-  short: {title: "La théorie de l'islam : 81 idées et ce sur quoi chacune repose", about: "Sur quoi repose chaque partie de l'islam ? Ce court film montre la religion comme une carte de quatre-vingt-une idées reliées : deux troncs, le Créateur et le texte, qui se rejoignent en une seule charnière. Il montre qui l'a tenté avant, d'al-Halimi en 1012 à aujourd'hui, et ce qui tombe si l'on retire une idée."}
-  long: {title: "La théorie de l'islam, du début à la fin", about: "Toute la carte, une idée après l'autre : quatre-vingt-une idées reliées, en dix parties, de celles qui ne reposent sur rien à celle qui repose sur presque tout, et ce sur quoi repose chacune."}
+  short: {title: "La théorie de l'islam : 81 idées et ce sur quoi chacune repose", about: "Sur quoi repose chaque partie de l'islam ? Ce court film montre la religion comme une carte de quatre-vingt-une idées reliées : deux troncs, le Créateur et le texte, qui se rejoignent en une seule charnière. Il montre qui l'a tenté avant, d'al-Halimi en 1012 à aujourd'hui, et ce qui tombe si l'on retire une idée."}
+  long: {title: "La théorie de l'islam, du début à la fin", about: "Toute la carte, une idée après l'autre : quatre-vingt-une idées reliées, en dix parties, de celles qui ne reposent sur rien à celle qui repose sur presque tout, et ce sur quoi repose chacune."}
   made: "Ceci est une description, pas un sermon. Elle ne dit pas si l'islam est vrai et ne donne aucun avis religieux. Le texte et la voix ont été réalisés avec l'IA, à partir du Coran, du hadith et des livres des savants. Aucun savant ne l'a relue."
   start: Ouverture
   end: L'ensemble

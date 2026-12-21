@@ -6,8 +6,8 @@ Inventario del 20 de diciembre de 2026. Los archivos de origen se quedan donde e
 
 | Datos | Tamaño | Dónde | Cómo se usan |
 |---|---|---|---|
-| Corán, árabe (Tanzil) con traducciones | 6,236 versículos | islam.museum `data/passage/quran-*` | Todo leído, en inglés (Pickthall). El árabe aún no se usa para leer. |
-| Hadiz, seis libros y el Muwatta de Malik, árabe | 36,390 entradas numeradas en los archivos (no todas tienen texto) | microSD `hadithapi/` | Buscados en la capa del hadiz; leído cerca del 5 %. |
+| Corán, árabe (Tanzil) con traducciones | 6236 versículos | islam.museum `data/passage/quran-*` | Todo leído, en inglés (Pickthall). El árabe aún no se usa para leer. |
+| Hadiz, seis libros y el Muwatta de Malik, árabe | 36 390 entradas numeradas en los archivos (no todas tienen texto) | microSD `hadithapi/` | Buscados en la capa del hadiz; leído cerca del 5 %. |
 | Registros de pasajes de hadiz y los Cuarenta | unos 254 registros y 42 relatos | islam.museum | La primera capa del hadiz. |
 | Comentarios al Corán, OCR | más de 20 obras | microSD `islam-museum-harvest/books/tafsir/` | Usados para contrastar las lecturas clave. |
 | Obras de credo, OCR (al-Tahawiyya y su comentario, al-Ibana, Dar' al-ta'arud, Kitab al-Iman y otras) | 20 carpetas | microSD `islam-museum-harvest/books/aqeedah/` | Usadas para comparar ordenaciones. |

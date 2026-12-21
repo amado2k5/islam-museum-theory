@@ -6,8 +6,8 @@ Inventaire du 20 décembre 2026. Les fichiers sources restent où ils sont ; a
 
 | Données | Taille | Où | Usage |
 |---|---|---|---|
-| Coran, arabe (Tanzil) avec traductions | 6,236 versets | islam.museum `data/passage/quran-*` | Tout lu, en anglais (Pickthall). L'arabe n'a pas encore servi à la lecture. |
-| Hadiths, six livres et le Muwatta de Malik, arabe | 36,390 entrées numérotées dans les fichiers (toutes n'ont pas de texte) | microSD `hadithapi/` | Recherchées pour la couche des hadiths ; environ 5 % lus. |
+| Coran, arabe (Tanzil) avec traductions | 6 236 versets | islam.museum `data/passage/quran-*` | Tout lu, en anglais (Pickthall). L'arabe n'a pas encore servi à la lecture. |
+| Hadiths, six livres et le Muwatta de Malik, arabe | 36 390 entrées numérotées dans les fichiers (toutes n'ont pas de texte) | microSD `hadithapi/` | Recherchées pour la couche des hadiths ; environ 5 % lus. |
 | Fiches de passages de hadiths et les Quarante | environ 254 fiches et 42 récits | islam.museum | La première couche des hadiths. |
 | Commentaires du Coran, OCR | plus de 20 ouvrages | microSD `islam-museum-harvest/books/tafsir/` | Utilisés pour éprouver les lectures clés. |
 | Ouvrages de credo, OCR (al-Tahawiyya et son commentaire, al-Ibana, Dar' al-ta'arud, Kitab al-Iman et d'autres) | 20 dossiers | microSD `islam-museum-harvest/books/aqeedah/` | Utilisés pour comparer les ordres. |

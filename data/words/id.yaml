@@ -9,6 +9,7 @@ nav:
 - Peta
 - Teorinya
 - Semua langkah
+- "Film"
 - Pertanyaan sulit
 - Makalah
 - Tentang
@@ -162,3 +163,11 @@ film:
   open: Bukan bukti. Setiap garis terbuka untuk diuji.
   lose: '{n} langkah lain kehilangan semua jalur'
   none: Tidak ada yang bergeser
+films:
+  nav: "Film"
+  title: "Dua film"
+  line: "Film pendek tentang apa peta Islam ini dan mengapa penting, dan film panjang yang menelusuri ke-81 langkahnya."
+  play: "Putar"
+  note: "Film-film ini berasal dari YouTube. Tidak ada yang dimuat dari sana sampai Anda menekan putar."
+  text: "Teks film"
+  chapters: "Bab"

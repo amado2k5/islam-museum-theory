@@ -256,7 +256,7 @@ de ce qu'une personne accorde déjà, surtout de savoir s'il y a un Créateur qu
 - **Ce n'est pas le seul dessin possible.** Quelqu'un d'autre pourrait découper les étapes autrement ou déplacer une flèche. Celui-ci a été redessiné
   plusieurs fois quand les sources, ou un critique, ont montré qu'il était faux. Chaque étape, voie et argument est ouvert à l'examen
   afin que cela puisse continuer.
-- **Ce n'est pas complet dans ses sources.** Les 6,236 versets ont tous été lus pour leurs arguments par des modèles d'IA, dans la traduction anglaise de
+- **Ce n'est pas complet dans ses sources.** Les 6 236 versets ont tous été lus pour leurs arguments par des modèles d'IA, dans la traduction anglaise de
   Pickthall, les versets clés étant confrontés aux commentaires arabes. Une lecture de l'arabe trouverait des arguments que celle-ci
   a manqués. Pour les hadiths, beaucoup des chapitres qui touchent aux étapes ont été lus et le
   reste fouillé par programme. Les écoles sont représentées par les œuvres citées et non par tous leurs livres. La page

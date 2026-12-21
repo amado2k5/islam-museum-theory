@@ -29,7 +29,7 @@ KEEP = """<script>addEventListener('click',e=>{const a=e.target.closest('a[data-
 
 PAGES = {"about.md": "about", "theory.md": "theory", "challenges.md": "questions", "gaps.md": "objections", "prior-work.md": "before", "method.md": "method",
          "experiments.md": "experiments", "independent-check.md": "independent-check", "data.md": "sources"}  # source file: address
-NAV = ["/", "/theory/", "/steps/", "/questions/", "/paper/", "/about/"]
+NAV = ["/", "/theory/", "/steps/", "/films/", "/questions/", "/paper/", "/about/"]
 FOOT = ["/before/", "/method/", "/objections/", "/experiments/", "/sources/", "/independent-check/", "/paper/", "/book/", "=/data/", REPO]
 
 

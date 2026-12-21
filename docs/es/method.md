@@ -2,11 +2,11 @@
 
 ## Cómo se hizo
 
-1. **El Corán se leyó entero en busca de sus argumentos.** Seis lectores recorrieron los 6,236 versículos en la traducción de Pickthall y
+1. **El Corán se leyó entero en busca de sus argumentos.** Seis lectores recorrieron los 6236 versículos en la traducción de Pickthall y
    registraron cada lugar donde el texto da una razón para una afirmación: 333 argumentos, cada uno con sus premisas, enunciadas y supuestas.
    Más tarde se añadieron otros cuarenta y cuatro: para pasos que tenían demasiado poco detrás, y de dos libros árabes sobre los argumentos del Corán. Con 66
    del hadiz suman 443.
-2. **Hadiz.** Los registros de pasajes del museo y los Cuarenta de al-Nawawi dieron la primera capa. Luego se buscó con programas en los seis libros y el Muwatta (35,982
+2. **Hadiz.** Los registros de pasajes del museo y los Cuarenta de al-Nawawi dieron la primera capa. Luego se buscó con programas en los seis libros y el Muwatta (35 982
    relatos con texto), y los autores leyeron los capítulos que atañen a sus pasos.
 3. **Pasos y vías.** Los argumentos con la misma conclusión pasaron a ser un solo paso. A cada paso se le dieron sus vías: lo que una vía enumera
    se necesita en conjunto, y una vía basta.

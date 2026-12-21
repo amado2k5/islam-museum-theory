@@ -37,7 +37,8 @@ for f in files:
     if re.search("[٠-٩۰-۹]", a):
         said.append("write numbers as 0-9")
     for what, rx in [("step reference", r"(?<![A-Za-z0-9])[QHO]\d\d(?![A-Za-z0-9])"), ("link", r"\]\(([^)\s]+)\)"), ("number", r"(?<![QHO\d])\d+")]:
-        x, y = count(rx, e), count(rx, a.translate(DIGITS))
+        # 6,236 in English is 6 236 in French, 6.236 in Turkish and 6236 in Spanish
+        x, y = (count(rx, re.sub(r"(?<=\d)[,.\u00a0\u202f](?=\d{3}(?!\d))", "", t) if what == "number" else t) for t in (e, a.translate(DIGITS)))
         if what == "number":
             x -= collections.Counter(centuries(a)) & (x - y)
         if x != y:
