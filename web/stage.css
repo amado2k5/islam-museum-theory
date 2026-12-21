@@ -114,7 +114,7 @@ select option{color:#111;background:#fff}
 :root:is(:lang(ar),:lang(ur)){--serif:"Noto Naskh Arabic","Source Serif 4",serif;--sans:"Noto Naskh Arabic",Inter,sans-serif}
 html:is(:lang(ar),:lang(ur)),body:is(:lang(ar),:lang(ur)){line-height:1.8;font-size:16px}
 :is(.brand,.brand b,#opening h1,#opening h1 b):is(:lang(ar),:lang(ur)){font-family:Amiri,serif;font-style:normal;letter-spacing:0}
-.brand:is(:lang(ar),:lang(ur)){font-size:1.5rem}#opening h1:is(:lang(ar),:lang(ur)){line-height:1.3}
+.brand:is(:lang(ar),:lang(ur)){font-size:1.5rem}#opening h1:is(:lang(ar),:lang(ur)){line-height:1.3}#opening h1:lang(ur){line-height:1.75;padding-bottom:.12em}
 :is(#w-t,#d-body h2,#index h3):is(:lang(ar),:lang(ur)){font-family:Amiri,serif;font-weight:700;letter-spacing:0;line-height:1.4}
 #w-b:is(:lang(ar),:lang(ur)){line-height:1.8}.claim:is(:lang(ar),:lang(ur)),.route p:is(:lang(ar),:lang(ur)){line-height:1.85}
 #bar:is(:lang(ar),:lang(ur)){direction:ltr}:is(.pick,.small,#left):is(:lang(ar),:lang(ur)){direction:rtl}

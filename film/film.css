@@ -29,4 +29,4 @@
 #w-t:is(:lang(ar),:lang(ur)){font-size:64px!important;line-height:1.35!important}#w-b:is(:lang(ar),:lang(ur)){font-size:32px!important;line-height:1.75!important}#w-r:is(:lang(ar),:lang(ur)){font-size:22px!important}
 /* A shade behind the words, so that no label of the map runs under them when the picture is close. */
 #f-line::before{content:"";position:absolute;z-index:-1;inset-block:-700px;inset-inline:-96px -190px;background:linear-gradient(to right,#0a2431f2 0 72%,#0a243100)}#f-line:is(:lang(ar),:lang(ur))::before{background:linear-gradient(to left,#0a2431f2 0 72%,#0a243100)}
-#f-site{inset-inline-end:96px;bottom:66px;font:500 21px/1 Inter;color:#d3dfe2;direction:ltr}
+#f-site{inset-inline-end:80px;bottom:54px;padding:12px 16px;border-radius:8px;background:#0a2431eb;font:500 21px/1 Inter;color:#e4ecee}

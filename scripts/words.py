@@ -7,7 +7,7 @@ import sys
 import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-LANGS = ["en", "ar", "fr", "es", "tr", "id"]
+LANGS = ["en", "ar", "fr", "es", "tr", "id", "ur"]
 RTL = {"ar", "ur"}
 REPO = "https://github.com/amado2k5/islam-museum-theory"
 MUSEUM = {"en": "English", "ar": "العربية", "ur": "اردو", "fr": "Français", "es": "Español", "tr": "Türkçe", "id": "Bahasa Indonesia"}  # the museum's seven; /<lang>/ answers for each

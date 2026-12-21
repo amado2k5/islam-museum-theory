@@ -1,0 +1,50 @@
+# What each film is published with. The address goes in every title and description (founder's instruction, 20 December 2026).
+en:
+  short: {title: "The Theory of Islam: 81 ideas, and what each one rests on", about: "What does each part of Islam stand on? This short film shows the religion as a map of eighty-one connected ideas: two trunks, the Maker and the text, that meet at one hinge. It shows who tried before, from al-Halimi in 1012 to today, and what falls if one idea is taken away."}
+  long: {title: "The Theory of Islam, from beginning to end", about: "The whole map, one idea after another: eighty-one connected ideas in ten parts, from the ideas that rest on nothing to the one that rests on almost everything, and what each of them rests on."}
+  made: "This is a description, not a sermon. It does not say whether Islam is true, and it gives no religious rulings. The text and the voice were made with AI, from the Qur'an, the hadith and the books of scholars. No scholar has reviewed it."
+  start: Opening
+  end: The whole
+  more: "Explore the map, read every chapter and see the sources:"
+ar:
+  short: {title: "نظرية الإسلام: 81 فكرة، وعلامَ تقوم كل واحدة", about: "علامَ يقوم كل جزء من أجزاء الإسلام؟ يعرض هذا الفيلم القصير الدين في خريطة من إحدى وثمانين فكرة مترابطة: جذعان، الصانع والنص، يلتقيان عند مفصل واحد. ويبيّن من حاول ذلك من قبل، من الحليمي سنة 1012 إلى اليوم، وماذا يسقط إذا رُفعت فكرة واحدة."}
+  long: {title: "نظرية الإسلام من أولها إلى آخرها", about: "الخريطة كلها، فكرة بعد فكرة: إحدى وثمانون فكرة مترابطة في عشرة أجزاء، من الأفكار التي لا تقوم على شيء، إلى الفكرة التي تقوم على كل شيء تقريبًا، وعلامَ تقوم كل واحدة منها."}
+  made: "هذا وصف، وليس موعظة. وهو لا يقول هل الإسلام حق أم لا، ولا يصدر أحكامًا شرعية. النص والصوت من إعداد الذكاء الاصطناعي، من القرآن والحديث وكتب العلماء، ولم يراجعه عالم."
+  start: المقدمة
+  end: الخريطة كلها
+  more: "استكشف الخريطة، واقرأ كل فصل، واطّلع على المصادر:"
+fr:
+  short: {title: "La théorie de l'islam : 81 idées et ce sur quoi chacune repose", about: "Sur quoi repose chaque partie de l'islam ? Ce court film montre la religion comme une carte de quatre-vingt-une idées reliées : deux troncs, le Créateur et le texte, qui se rejoignent en une seule charnière. Il montre qui l'a tenté avant, d'al-Halimi en 1012 à aujourd'hui, et ce qui tombe si l'on retire une idée."}
+  long: {title: "La théorie de l'islam, du début à la fin", about: "Toute la carte, une idée après l'autre : quatre-vingt-une idées reliées, en dix parties, de celles qui ne reposent sur rien à celle qui repose sur presque tout, et ce sur quoi repose chacune."}
+  made: "Ceci est une description, pas un sermon. Elle ne dit pas si l'islam est vrai et ne donne aucun avis religieux. Le texte et la voix ont été réalisés avec l'IA, à partir du Coran, du hadith et des livres des savants. Aucun savant ne l'a relue."
+  start: Ouverture
+  end: L'ensemble
+  more: "Explorez la carte, lisez chaque chapitre et voyez les sources :"
+es:
+  short: {title: "La teoría del islam: 81 ideas y en qué se apoya cada una", about: "¿En qué se apoya cada parte del islam? Este corto muestra la religión como un mapa de ochenta y una ideas conectadas: dos troncos, el Hacedor y el texto, que se encuentran en una sola bisagra. Muestra quién lo intentó antes, de al-Halimi en 1012 hasta hoy, y qué cae si se quita una idea."}
+  long: {title: "La teoría del islam, de principio a fin", about: "Todo el mapa, una idea tras otra: ochenta y una ideas conectadas en diez partes, desde las que no se apoyan en nada hasta la que se apoya en casi todo, y en qué se apoya cada una."}
+  made: "Esto es una descripción, no un sermón. No dice si el islam es verdadero y no da dictámenes religiosos. El texto y la voz se hicieron con IA, a partir del Corán, del hadiz y de los libros de los eruditos. Ningún erudito lo ha revisado."
+  start: Apertura
+  end: El conjunto
+  more: "Explora el mapa, lee cada capítulo y mira las fuentes:"
+tr:
+  short: {title: "İslâm Kuramı: 81 düşünce ve her birinin neye dayandığı", about: "İslâm'ın her parçası neye dayanır? Bu kısa film, dini birbirine bağlı seksen bir düşüncelik bir harita olarak gösterir: iki gövde, Yaratıcı ve metin, tek bir menteşede buluşur. 1012'de Halîmî'den bugüne bunu daha önce kimlerin denediğini ve bir düşünce kaldırılırsa nelerin düştüğünü gösterir."}
+  long: {title: "Baştan sona İslâm Kuramı", about: "Haritanın tamamı, düşünce düşünce: on bölümde, birbirine bağlı seksen bir düşünce. Hiçbir şeye dayanmayanlardan neredeyse her şeye dayanana kadar, her birinin neye dayandığı."}
+  made: "Bu bir tasvirdir, vaaz değildir. İslâm'ın doğru olup olmadığını söylemez ve dinî hüküm vermez. Metin ve ses, Kur'an'dan, hadislerden ve âlimlerin kitaplarından yapay zekâ ile hazırlandı. Hiçbir âlim gözden geçirmedi."
+  start: Açılış
+  end: Bütün
+  more: "Haritayı keşfedin, her bölümü okuyun ve kaynakları görün:"
+id:
+  short: {title: "Teori Islam: 81 gagasan dan apa tumpuan masing-masing", about: "Di atas apa setiap bagian Islam bertumpu? Film pendek ini menampilkan agama ini sebagai peta delapan puluh satu gagasan yang saling terhubung: dua batang, Sang Pencipta dan teks, yang bertemu di satu engsel. Film ini menunjukkan siapa yang pernah mencobanya, dari al-Halimi pada 1012 hingga hari ini, dan apa yang runtuh bila satu gagasan diambil."}
+  long: {title: "Teori Islam, dari awal sampai akhir", about: "Seluruh peta, gagasan demi gagasan: delapan puluh satu gagasan yang saling terhubung dalam sepuluh bagian, dari yang tidak bertumpu pada apa pun sampai yang bertumpu pada hampir semuanya, dan apa tumpuan masing-masing."}
+  made: "Ini adalah uraian, bukan khotbah. Film ini tidak mengatakan apakah Islam benar dan tidak memberi fatwa. Teks dan suaranya dibuat dengan AI, dari Al-Qur'an, hadis, dan kitab-kitab ulama. Belum ada ulama yang meninjaunya."
+  start: Pembuka
+  end: Keseluruhan
+  more: "Jelajahi petanya, baca setiap bab, dan lihat sumbernya:"
+ur:
+  short: {title: "اسلام کا نظریہ: 81 خیالات اور ہر ایک کس پر قائم ہے", about: "اسلام کا ہر حصہ کس پر قائم ہے؟ یہ مختصر فلم دین کو اکیاسی باہم جڑے ہوئے خیالات کے نقشے کی صورت میں دکھاتی ہے: دو تنے، خالق اور نص، جو ایک محور پر ملتے ہیں۔ یہ دکھاتی ہے کہ 1012 میں حلیمی سے آج تک یہ کوشش کس کس نے کی، اور ایک خیال ہٹا دیا جائے تو کیا کچھ گر جاتا ہے۔"}
+  long: {title: "اسلام کا نظریہ، شروع سے آخر تک", about: "پورا نقشہ، ایک کے بعد ایک خیال: دس حصوں میں اکیاسی باہم جڑے ہوئے خیالات، ان سے جو کسی پر قائم نہیں، اس تک جو تقریباً ہر چیز پر قائم ہے، اور یہ کہ ہر ایک کس پر قائم ہے۔"}
+  made: "یہ ایک بیان ہے، وعظ نہیں۔ یہ نہیں کہتا کہ اسلام سچا ہے یا نہیں، اور کوئی شرعی حکم نہیں دیتا۔ متن اور آواز قرآن، حدیث اور علما کی کتابوں سے مصنوعی ذہانت کی مدد سے تیار کیے گئے ہیں۔ کسی عالم نے اس پر نظرِ ثانی نہیں کی۔"
+  start: آغاز
+  end: پورا نقشہ
+  more: "نقشہ دیکھیں، ہر باب پڑھیں اور مآخذ دیکھیں:"
