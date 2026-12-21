@@ -11,8 +11,15 @@ LANGS = ("ar", "ur", "fr", "es", "tr", "id")
 asked = sys.argv[1:] or [k for k in LANGS if (ROOT / "docs" / k).exists()]
 files = [f for a in asked for f in (sorted((ROOT / "docs" / a).rglob("*.md")) if a in LANGS else [pathlib.Path(a).resolve()])]
 LEAST = {"ar": .66, "ur": .9, "fr": .9, "es": .85, "tr": .62, "id": .8}  # words a translation needs for each English word, at the least
-HONORIFIC = re.compile("ﷺ|ﷻ|صلى الله عليه|عليه السلام|عليهم السلام|رضي الله عن|رحمه الله|رحمہ اللہ|صلی اللہ علیہ|علیہ السلام|علیہم السلام|رضی اللہ عن|سبحانه وتعالى|عز وجل|عزوجل|[﴿﴾]|\\b(?:saw|swt|s\\.a\\.w|a\\.s\\.|r\\.a\\.|sallallahu|shallallahu|aleyhisselam|aleyhisselâm|hazretleri|que la paix soit|la paz sea con|paix et bénédiction|paz y bendici)", re.I)
+HONORIFIC = re.compile("ﷺ|ﷻ|صلى الله عليه|عليه السلام|عليهم السلام|رضي الله عن|رحمه الله|رحمہ اللہ|صلی اللہ علیہ|علیہ السلام|علیہم السلام|رضی اللہ عن|سبحانه وتعالى|عز وجل|عزوجل|[﴿﴾]|\\b(?:saw\\b|swt\\b|s\\.a\\.w|a\\.s\\.|r\\.a\\.|sallallahu|shallallahu|aleyhisselam|aleyhisselâm|hazretleri|que la paix soit|la paz sea con|paix et bénédiction|paz y bendici)", re.I)
 DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
+
+
+def centuries(text):
+    """The numbers of the centuries written as IX in French and Spanish, where English has "9th" or "ninth"."""
+    for numeral in re.findall(r"\b[Ss]iglos? ([IVX]+)\b|\b([IVX]+)er? siècle", text):
+        value = [{"I": 1, "V": 5, "X": 10}[c] for c in "".join(numeral)]
+        yield str(sum(-v if v < max(value[i:]) else v for i, v in enumerate(value)))
 
 
 def count(rx, s):
@@ -31,6 +38,8 @@ for f in files:
         said.append("write numbers as 0-9")
     for what, rx in [("step reference", r"(?<![A-Za-z0-9])[QHO]\d\d(?![A-Za-z0-9])"), ("link", r"\]\(([^)\s]+)\)"), ("number", r"(?<![QHO\d])\d+")]:
         x, y = count(rx, e), count(rx, a.translate(DIGITS))
+        if what == "number":
+            x -= collections.Counter(centuries(a)) & (x - y)
         if x != y:
             said.append(f"{what}: missing {dict(x - y)}, extra {dict(y - x)}")
     for what, rx in [("heading", r"(?m)^#+ "), ("list item", r"(?m)^\s*(?:[-*]|\d+\.) "), ("table row", r"(?m)^\|"), ("paragraph", r"\n\s*\n")]:

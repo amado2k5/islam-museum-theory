@@ -16,7 +16,7 @@ a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .skip{position:absolute;inset-inline-start:-99rem}.skip:focus{inset-inline-start:1rem;top:1rem;background:var(--card);padding:.5rem 1rem}
 .top{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.4rem;padding:.7rem max(1.2rem,calc(50vw - 36rem));background:#0a2533;color:#f9f8f6;font-family:var(--sans);font-size:.95rem}
-.top a{color:inherit;text-decoration:none}.top nav{display:flex;flex-wrap:wrap;gap:0 1.2rem;margin-inline-start:auto}.top nav a{padding:.6rem 0}.top nav a:hover,.top [aria-current]{color:#e3bd68}
+.top a{color:inherit;text-decoration:none}.top nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.2rem;margin-inline-start:auto}.top nav a{padding:.6rem 0}.top nav a:hover,.top [aria-current]{color:#e3bd68}
 .brand{display:flex;align-items:center;gap:.55rem;font:italic 400 1.12rem/1 var(--serif)}.brand b{font-style:normal;font-weight:600}.brand svg{width:34px;height:34px}
 main{max-width:43rem;margin:0 auto;padding:2.6rem 1.2rem 4rem}
 h1,h2,h3{line-height:1.2;text-wrap:balance;letter-spacing:-.012em}
@@ -53,3 +53,5 @@ main img{display:block;width:100%;height:auto;border-radius:10px;margin:1.8rem 0
 .langs{position:relative;display:inline-block}.langs summary{list-style:none;cursor:pointer}.langs summary::-webkit-details-marker{display:none}.langs summary::after{content:"";display:inline-block;width:.42em;height:.42em;border:solid;border-width:0 1.5px 1.5px 0;transform:rotate(45deg) translateY(-.15em);margin-inline-start:.5em}
 .langs div{position:absolute;top:100%;inset-inline-end:0;background:#0a2533;border:1px solid rgba(230,213,184,.35);border-radius:8px;padding:.4rem;min-width:11rem;z-index:5}.langs div a{display:block;padding:.45rem .7rem}.langs [aria-current]{color:#e3bd68}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.langs .code{display:none}
+@media (max-width:700px){.top nav{position:relative}.langs{position:static}.langs div{inset-inline:0 auto}}

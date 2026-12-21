@@ -1,7 +1,7 @@
 name: Load the theory into Neo4j
 
 # Rebuilds the theory's own AuraDB instance from data/. It refuses a database that holds anything else.
-# Runs by hand, after a deploy, and every second day, because Aura pauses a free instance that nobody writes to for three days.
+# Runs by hand, after a deploy, and every day, because Aura pauses a free instance that nobody writes to for three days.
 # Without the secrets it says so and does nothing.
 #
 # Secrets, named as in islam.museum's own sync but holding this instance's values, from the credentials file Aura gives when the instance is
@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
   workflow_call:
   schedule:
-    - cron: "17 5 */2 * *"
+    - cron: "17 5 * * *"
 
 permissions:
   contents: read

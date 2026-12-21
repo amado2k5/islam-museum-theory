@@ -17,7 +17,7 @@ shapes carried over. Arabic has its own guide, `data/ar/GUIDE.md`; every other l
 
 ## Keep exactly
 
-- Every number as digits 0-9 and in the same form: verses `52:35-36`, hadith `Bukhari 3276`, volumes `1/183-187`, dates `(d. 1111)`. Only the small word before it is translated (p., vol., d., no.). A number written
+- Every number as digits 0-9 and in the same form: verses `52:35-36`, hadith `Bukhari 3276`, volumes `1/183-187`, dates `(d. 1111)`. Centuries take the language's own form (siglo IX, IXe siècle). Only the small word before it is translated (p., vol., d., no.). A number written
   as a word stays a word, and digits stay digits. A decimal keeps the English point.
 - Every step id (`Q10`, `H05`) wherever the English has one, with the step's name from `data/<lang>/steps.yaml` word for word.
 - Every markdown link with its address unchanged, bold, italics, lists, tables and headings, line for line.

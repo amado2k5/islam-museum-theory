@@ -1,0 +1,88 @@
+# El cortometraje: qué es la Teoría del Islam, por qué importa y quiénes lo intentaron antes. Español, unos cuatro minutos.
+# Cada entrada es un tramo de habla (say) y lo que hace la imagen mientras se dice (see).
+- see: opening
+  say: |
+    Unos dos mil millones de personas siguen el islam. Casi todos hemos conocido trozos de él: una oración, un ayuno, una palabra en las noticias. Pocos hemos visto cómo encajan esos trozos.
+- see: grow
+  show: "81 ideas, y en qué se apoya cada una"
+  say: |
+    Esto es un mapa de eso. Cada punto es una idea. Cada línea dice que esta idea se apoya en aquella. Abajo están las ideas que no se apoyan en ninguna otra. Arriba, las que necesitan lo que hay debajo. En total son ochenta y una.
+- see: whole
+  show: "¿En qué se apoya?"
+  say: |
+    Así puedes hacer una pregunta sencilla sobre cualquier parte del islam. ¿En qué se apoya? Y si desapareciera, ¿qué otras cosas perderían su sostén?
+- see: whole
+  show: "Dos troncos"
+  say: |
+    Es natural pensar que una religión cuelga de una sola idea. Pero si sigues el orden en que una persona podría llegar a conocerla, el islam no cuelga de una. Se sostiene sobre dos troncos.
+- see: Q10
+  show: "El primer tronco: el Hacedor"
+  say: |
+    El primer tronco empieza por el mundo. Está aquí. Está ordenado. Podría haber sido de otro modo. Entonces, ¿de qué depende? Este hilo de pensamiento lleva a un Hacedor.
+- see: Q08
+  show: "El segundo tronco: el texto"
+  say: |
+    El segundo empieza por un hombre y un texto. En Arabia, en el siglo siete, Muhammad recitó el Corán. Dijo que Dios lo había enviado con él, y desafió a quienes lo negaban a traer algo parecido. Es una afirmación sobre la historia.
+- see: Q24
+  show: "La bisagra"
+  say: |
+    Ninguno de los dos troncos se puede derivar del otro. Se encuentran en un solo punto, y lo llamamos la bisagra. Si hay un Hacedor que puede hablar a las personas, y si este texto no vino de nadie más, entonces este hombre fue enviado.
+- see: crown
+  show: "El mensaje, y la vida que pide"
+  say: |
+    Todo lo que dice el mensaje, y todo lo que pide, crece desde ahí. La oración. La caridad. La justicia. El perdón. Una vida por venir.
+- see: history-1012
+  show: "1012 | Al-Halimi | Artículos de creencia, sacados de una sola frase"
+  say: |
+    Las personas llevan mil años intentando ver este conjunto. Al-Halimi, que murió en el año mil doce, sacó artículos de creencia de una sola frase, el testimonio de fe.
+- see: history-1111
+  show: "1111 | Al-Ghazali | Lo que debe saberse antes de poder fiarse de un mensaje"
+  say: |
+    Al-Ghazali, que murió en mil ciento once, preguntó qué cosas deben conocerse por la razón antes de poder fiarse de un mensaje.
+- see: history-1236
+  show: "1236 | Ibn al-Hanbali | Los propios argumentos del Corán, puestos en orden"
+  say: |
+    Ibn al-Hanbali, de Damasco, que murió en mil doscientos treinta y seis, reunió los propios argumentos del Corán y los puso en orden.
+- see: history-1355
+  show: "1355 | Al-Iji | El mensaje no puede probar aquello de lo que depende"
+  say: |
+    Al-Iji, que murió en mil trescientos cincuenta y cinco, formuló la regla con precisión. Aquello de lo que depende el mensaje no puede probarse con el mensaje.
+- see: history-1490
+  show: "1490 | Al-Sanusi | A cada creencia, su prueba"
+  say: |
+    Al-Sanusi, de Tremecén, que murió en mil cuatrocientos noventa, dio a cada creencia su prueba, y mostró cómo una se apoya en otra.
+- see: history-2004
+  show: "2004 | Rosalind Ward Gwynne | Cómo argumenta el Corán"
+  say: |
+    Y en dos mil cuatro, Rosalind Ward Gwynne publicó un estudio sobre cómo argumenta el Corán, y llevó sus argumentos hasta el pacto entre Dios y las personas.
+- see: history-2026
+  show: "2026 | islam.museum | Un mapa del conjunto"
+  say: |
+    Cada uno de ellos dibujó una parte. Nosotros buscamos un mapa anterior del conjunto, desde la primera idea hasta la vida diaria, con las escuelas lado a lado, que cualquiera pueda abrir y poner a prueba. No encontramos ninguno.
+- see: whole
+  show: "6,236 versículos leídos por sus razones"
+  say: |
+    Así que islam.museum, un museo del islam libre y abierto, hizo uno. Modelos de IA leyeron, en traducción, los seis mil doscientos treinta y seis versículos, buscando las razones que dan. Rastrearon las principales colecciones de hadiz y leyeron los libros de eruditos de varias escuelas. Y un programa comprueba que ninguna idea se use para probarse a sí misma.
+- see: fall-Q10
+  show: "Quita al Hacedor"
+  say: |
+    Y puedes ponerlo a prueba. Quita al Hacedor, y {Q10} ideas más pierden todos sus caminos en el mapa.
+- see: fall-O09
+  show: "Quita la prueba desde un comienzo"
+  say: |
+    Ahora quita uno de los argumentos más famosos a favor de ese Hacedor, el de que el mundo tuvo un comienzo. No se mueve nada más. Quedan otros caminos.
+- see: Q09
+  show: "¿Cómo sabemos que Dios no engaña?"
+  say: |
+    También puedes ver dónde se separan las escuelas. A menudo se reduce a una pregunta: ¿cómo sabemos que Dios no engaña?
+- see: whole
+  show: "No es una prueba. Es un mapa. Ningún erudito lo ha revisado todavía."
+  say: |
+    Ahora, lo que esto no es. No prueba que el islam sea verdadero, ni que sea falso. Muestra qué se apoya en qué. Ningún erudito lo ha revisado todavía. Tendrá errores, y cada línea está abierta para que puedan encontrarse.
+- see: whole
+  show: "El mismo lugar, en el mismo mapa"
+  say: |
+    ¿Por qué importa? Si crees, puedes ver en qué se apoya tu creencia. Si dudas, puedes ver exactamente dónde. Y dos personas que no están de acuerdo pueden señalar el mismo lugar, en el mismo mapa.
+- see: end
+  say: |
+    La Teoría del Islam. Míralo crecer, y detente donde quieras, en theory punto islam punto museum.

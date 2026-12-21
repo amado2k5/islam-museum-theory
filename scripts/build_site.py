@@ -120,7 +120,7 @@ def tongues(lang, path):
     """The same page in the other languages: a link when there is one, a small menu when there are more."""
     there = [k for k in LANGS if path != "/paper/" or k in papers]
     links = "".join(f'<a href="{at(k, path)}" lang="{k}" data-lang="{k}"{" aria-current=true" if k == lang else ""}>{MUSEUM[k]}</a>' for k in there if len(there) > 2 or k != lang)
-    return links if len(there) < 3 else f'<details class="langs"><summary><span class="sr">{WORDS[lang]["languages"]}: </span>{MUSEUM[lang]}</summary><div>{links}</div></details>'
+    return links if len(there) < 3 else f'<details class="langs"><summary><span class="sr">{WORDS[lang]["languages"]}: </span><span class="full">{MUSEUM[lang]}</span><span class="code" aria-hidden="true">{lang.upper()}</span></summary><div>{links}</div></details>'
 
 
 def head(title, line, path, css, kind="article", extra="", lang="en"):

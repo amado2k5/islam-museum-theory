@@ -1,0 +1,200 @@
+# El largometraje: toda la teoría, del primer paso al último. Una entrada por cada parte y cada paso, en el orden de data/parts.yaml.
+open: |
+  Esta es la Teoría del islam. Expone la religión como ochenta y una ideas conectadas. Las recorreremos todas, una por una, desde las ideas que no se apoyan en nada hasta la que se apoya en casi todo.
+  Cuando decimos que una idea se apoya en otra, nos referimos al orden del llegar a saber. ¿Qué tendrías que saber primero, antes de poder saber esto?
+  Esto es una descripción, no un sermón. No dice si el islam es verdadero. Dice cuáles son las partes y en qué se apoya cada una. Lo hicieron modelos de IA, a partir del Corán, del hadiz y de los libros de los eruditos, y ningún erudito lo ha revisado.
+  Empecemos por el terreno.
+parts:
+  - Primera parte. El terreno. Antes de que nadie pueda sopesar una afirmación sobre Dios o sobre un mensajero, ciertas cosas tienen que estar ya en su sitio. Casi todas estas trece ideas podría sopesarlas cualquiera, de cualquier fe o de ninguna.
+  - Segunda parte. El primer tronco, el Hacedor. Aquí el argumento parte del mundo y pregunta de qué depende.
+  - Tercera parte. Lo que se sigue del Hacedor. Si hay tal Hacedor, ¿qué cabe esperar? Sabiduría, justicia, un deber de gratitud, un ajuste de cuentas y alguna clase de guía.
+  - Cuarta parte. El segundo tronco, el texto. Ahora dejamos todo eso aparte y volvemos a empezar desde otro lugar. Un hombre, un libro y una afirmación.
+  - Quinta parte. La bisagra. Es el lugar más estrecho del mapa, donde se encuentran los dos troncos.
+  - Sexta parte. Lo que dice el mensaje. Una vez aceptado que lo que él entregó es verdadero, muchas cosas pueden conocerse de un modo nuevo, porque se relatan.
+  - Séptima parte. Lo que pide el mensaje. La creencia se convierte en práctica.
+  - Octava parte. El ejemplo del mensajero. ¿Cómo nos llegan los relatos sobre él, qué añaden, y cómo se encuentra la ley con casos que ningún texto nombra?
+  - Novena parte. El corazón y la vida. Cómo está construida la religión, su lado interior y la conducta de cada día.
+  - Décima parte. La meta. Queda un paso.
+steps:
+  Q02: |
+    Las personas pueden percibir y comprender. Oímos, vemos y damos sentido a lo que encontramos. Cada una de las otras ideas de este mapa necesita esta. Y también cualquier idea sobre cualquier cosa, y por sí sola no nos dice nada sobre el islam.
+  Q01: |
+    Las afirmaciones necesitan una garantía. Si se afirma algo y nada lo respalda, nadie ha recibido una razón para aceptarlo. El Corán dice a menudo a sus opositores que presenten su prueba. Y no acepta como respuesta que nuestros padres lo creyeran.
+  O01: |
+    Tres vías de conocimiento. Los teólogos se preguntaron cómo llega a conocerse algo, y nombraron tres maneras. Los sentidos sanos, el relato veraz y la razón. Los pasos siguientes se apoyarán en cada una de ellas.
+  O03: |
+    Formas de inferencia válida. Al-Ghazali miró cómo argumenta el Corán y halló en sus versículos cinco pautas de razonamiento sólido. Las llamó balanzas, porque pesan una afirmación.
+  Q03: |
+    Hay un mundo ordenado y que provee. Cae la lluvia, crecen las semillas, la noche sigue al día y los seres vivos encuentran alimento. El Corán lo señala una y otra vez. Hasta aquí es solo algo que cualquiera puede ver.
+  Q52: |
+    El mundo podría haber sido de otro modo. Nada en él parece tener que ser como es. Las cosas cambian, varían, vienen y van. El propio mundo podría no haber estado aquí.
+  Q04: |
+    Nada surge de la nada ni se hace a sí mismo. El Corán lo plantea como una pregunta. Si habrán sido creados de la nada. O si se habrán creado a sí mismos.
+  Q45: |
+    La dependencia llega a un final. Una cosa depende de otra, y esa de otra. ¿Puede la línea retroceder para siempre? Este paso dice que no. Tiene que terminar en algo que no depende de nada. Algunos filósofos lo discuten, y sostiene muchísimo.
+  Q05: |
+    Las personas distinguen el bien del daño. Antes de que nadie dé una orden, reconocemos la equidad, la gratitud y la injusticia. Hasta dónde llega este conocimiento es una de las disputas más antiguas entre los teólogos musulmanes.
+  Q49: |
+    Lo malo es malo para cualquier agente. Si algo es de verdad malo, ¿lo sería incluso para Dios? La escuela mutazilí dijo que sí, y a su manera también al-Maturidi. Las escuelas asharí y atarí no lo aceptan. Aquí es donde las escuelas se separan por primera vez.
+  Q51: |
+    Las personas descubren que eligen. Conoces la diferencia entre una mano que tiembla y una mano que levantas. Lo sentimos desde dentro, sea cual sea la teoría que tengamos sobre ello.
+  Q07: |
+    El bien y la injusticia no se pagan por completo en esta vida. Algunos que hacen daño prosperan, y algunos que fueron agraviados mueren sin respuesta. Sea cual sea la retribución de aquí, claramente no es completa.
+  Q06: |
+    En el peligro, las personas se vuelven a un solo Señor. El Corán describe a unos viajeros en una tormenta en el mar, que olvidan a todos los demás dioses e invocan a Uno. Lo lee como algo nacido en nosotros, que la angustia deja al descubierto.
+
+  O10: |
+    Un pasado sin fin es imposible. Si el pasado no tuvo comienzo, un número interminable de días habría tenido que acabar antes de que pudiera llegar hoy. Los teólogos sostuvieron que eso no puede ocurrir. No todos quedaron convencidos.
+  O09: |
+    La prueba del origen en el tiempo. El mundo nunca está libre de cosas que comienzan. Si el pasado no es interminable, el mundo también comenzó. Y lo que comienza tiene una causa. Esta fue la prueba favorita de los teólogos.
+  O04: |
+    La prueba de la posibilidad. Todo lo que podría ser de otro modo necesita una razón de ser como es. Toma todas esas cosas juntas. Siguen necesitando una razón, y no puede ser una cosa más de la misma clase.
+  Q10: |
+    Hay un Hacedor. Esta es la primera gran articulación del mapa. Hay varios caminos hacia ello: desde un mundo ordenado, desde su comienzo, desde su ser solo posible y desde el propio volverse del corazón. Si un camino falla, otros pueden seguir en pie.
+  Q13: |
+    El Hacedor tiene el saber y el poder para hacer este mundo. Quien lo hizo tuvo el poder que hacía falta y sabía lo que estaba haciendo.
+  Q42: |
+    Dios no necesita nada. El Hacedor no fue hecho, y por eso no depende de nada más. Todo lo demás depende de Él. Es un paso discreto, y sorprendentemente muchos otros se apoyan en él.
+  Q50: |
+    El Hacedor lo sabe todo y lo puede todo. Poder suficiente para este mundo es una cosa. Poder sin límite es más. El argumento es que un límite tiene que ponerlo alguien, y aquí no hay nadie que lo ponga.
+  Q46: |
+    Dios no tiene ningún defecto. Ser defectuoso es carecer de algo. Quien no necesita nada, no carece de nada.
+  Q39: |
+    El Hacedor tiene voluntad y puede dirigirse a las personas. El mundo podría haber sido de otro modo, así que se eligió este. Y un Hacedor que elige y tiene el poder podría dar a conocer esa voluntad a un ser humano. Recuerda este paso. Hará falta en la bisagra.
+  Q11: |
+    El Hacedor es uno. El Corán argumenta que, si hubiera otros dioses junto a Él, el cielo y la tierra se habrían arruinado. Es el centro de toda la religión. Y sin embargo, en el orden del conocer, algunos teólogos sostuvieron que también puede aprenderse más tarde, del propio mensaje.
+  Q12: |
+    Nada más es divino. Los ídolos no hacen nada, no oyen nada y no pueden ayudarse a sí mismos. Por eso el Corán pregunta por qué alguien los adoraría. Dios no tiene socio ni hijo.
+  Q34: |
+    Dios no se parece a nada de lo hecho. El hacedor de todas las cosas no es una de esas cosas. Cómo entender las palabras que la escritura usa de Dios, como su mano o su trono, ha dividido a las escuelas desde entonces.
+
+  Q14: |
+    El Hacedor es sabio, y nada carece de propósito. Solo actúa sin sentido quien tiene una necesidad o quien ignora. La creación, dice el Corán, no se hizo por juego.
+  Q15: |
+    El Hacedor es justo y misericordioso. Quien sabe lo que está mal y no necesita nada no tiene motivo para hacerlo. Esa es la manera de decirlo de una escuela. Otras parten de la sabiduría de Dios o de que Él posee todas las cosas.
+  Q16: |
+    Solo al Hacedor se le deben culto y gracias. Damos gracias a quienes son buenos con nosotros. Entonces, ¿qué se le debe a quien nos dio la vida y todo aquello de lo que vivimos?
+  Q17: |
+    Cada persona es responsable de lo que elige. Nadie carga con la carga de otro. Y nadie puede echar la culpa al destino, a sus padres ni a sus jefes.
+  Q19: |
+    Resucitar a los muertos es posible. El Corán no empieza diciendo que ocurrirá. Responde a quienes dicen que no puede ser. Mira la tierra muerta después de la lluvia. Quien dio comienzo a la vida puede darle comienzo otra vez.
+  Q20: |
+    Se requiere un ajuste de cuentas. Las cuentas no se saldan en esta vida. Si el Hacedor es justo, y las personas responden de lo que hacen, tiene que haber un momento en que se salden.
+  Q18: |
+    Nadie es juzgado sin aviso. Sería injusto condenar a quienes no tuvieron manera de saber. Así que, antes de un juicio, cabe esperar alguna manera de saber.
+  Q22: |
+    Dios guía mediante mensajeros humanos. Una advertencia tiene que oírse y entenderse, y un ejemplo tiene que poder seguirse. Un ser humano puede traer las dos cosas. El primer tronco ha llegado ahora tan lejos como puede. Puede esperar un mensajero. No puede nombrar a ninguno.
+
+  Q08: |
+    Recitó este texto, afirmó que venía de Dios y desafió a otros a igualarlo. Muhammad es un hombre conocido por la historia. Este paso dice solo lo que recitó, lo que dijo sobre ello y lo que pidió a quienes lo negaban. La mayoría de los historiadores aceptan las líneas principales.
+  Q36: |
+    Lo que su pueblo sabía de él. Había vivido entre ellos unos cuarenta años antes de recitar nada de esto. No sabían de ninguna escritura que hubiera leído o escrito. Y no les pidió ningún pago.
+  O02: |
+    Un relato transmitido por demasiados como para haberse puesto de acuerdo es conocimiento. Quizá nunca has estado en La Meca, pero sabes que existe. Cuando muchísimas personas, que no podrían haberse puesto de acuerdo en una mentira, relatan lo mismo, hacemos bien en aceptarlo.
+  O08: |
+    El texto que tenemos es el texto que él recitó. Se aprendió de memoria y se transmitió por comunidades enteras, y se conservan manuscritos muy antiguos. Hay lecturas variantes reconocidas. En lo esencial, es el mismo libro.
+  Q33: |
+    El texto puede entenderse. Vino en la lengua de sus primeros oyentes. Una parte es difícil, y él mismo lo dice. Pero su sentido principal puede conocerse, y por eso puede juzgarse.
+  Q23: |
+    Muhammad no lo compuso. Esto se apoya en lo que se sabía de él y en el propio texto. La evidencia va con más fuerza en contra de una mentira que en contra de un error honrado.
+  Q47: |
+    El desafío fue conocido y no obtuvo respuesta. Sus opositores tenían todos los motivos para responder. Las propias fuentes musulmanas registran algunos intentos. Pero no conocemos ninguno que se aceptara ampliamente como su igual. Un historiador dirá, con razón, que esto es difícil de probar.
+  Q37: |
+    Ningún ser humano pudo componerlo. Si quienes mejor podían y más querían igualarlo no lo lograron, dice el argumento, entonces está más allá del poder humano. Los críticos responden que nadie ha acordado cómo se mediría tal cosa.
+  Q38: |
+    Ningún otro agente oculto lo produjo. Aunque ningún ser humano lo hiciera, ¿podría haberlo hecho algo más, invisible? La propia respuesta del Corán es que su mensaje actúa contra los demonios. Este es el paso más débil del mapa. Y todo camino hacia la bisagra que hemos dibujado pasa por él.
+
+  Q09: |
+    El Hacedor no engaña. Es fácil pasarlo por alto. Un mensaje podría venir de Dios y aun así no ser verdadero, a menos que Dios no engañe. Todas las escuelas coinciden en que no engaña, y dan razones bastante distintas. De esta sola pregunta cuelga muchísimo.
+  Q44: |
+    Un signo confirmatorio muestra que un reclamante fue enviado. Supón que un hombre está de pie ante un rey y una multitud. Dice a la multitud: soy el mensajero de este rey para vosotros. Y dice al rey: si digo la verdad, ponte en pie. El rey se pone en pie. No ha dicho nada, pero ha respondido. Así explicaron los teólogos un signo.
+  Q24: |
+    Fue enviado y el texto es de Dios. Aquí se encuentran los dos troncos. Hay un Hacedor que puede dirigirse a las personas. Hay un texto que no viene de ninguna fuente creada, y aparece junto con la afirmación de un hombre de haber sido enviado. Así que el Hacedor lo ha confirmado. Algunos lo llaman cierto. Otros dirían que es la mejor explicación, y su fuerza depende de lo que ya aceptes.
+  Q48: |
+    Transmitió el mensaje tal como lo recibió. No añadió nada, no ocultó nada y no confundió nada. Se argumenta desde su honradez conocida y desde el cuidado de quien lo envió.
+  Q43: |
+    Lo que entregó es verdadero. Fue enviado por quien no engaña, y transmitió lo que se le dio. A partir de aquí, algo puede conocerse porque el mensaje lo dice. Todo lo que queda por venir pasa por este punto.
+
+  Q25: |
+    Una sola religión a través de todos los profetas. El mensaje dice que no es nuevo. Noé, Abraham, Moisés y Jesús fueron enviados con la misma llamada, a someterse al Dios único.
+  Q35: |
+    Dios y las personas están ligados por un pacto. Dios ha prometido, y las personas lo han reconocido como su Señor. Una estudiosa moderna halló que esta es la raíz de todos los argumentos del Corán.
+  Q26: |
+    Creer en lo invisible. Los ángeles, las escrituras, los mensajeros y el Último Día. Nadie podría llegar a ellos mirando el mundo. Se creen porque se relatan.
+  Q41: |
+    Todo es conocido y medido de antemano. Dios conoce todas las cosas antes de que ocurran. Cómo puede encajar eso con la elección humana es una de las cuestiones más debatidas del pensamiento islámico.
+  Q21: |
+    Hay un Último Día. La razón había dicho que era posible y que la justicia lo reclamaba. Ahora el mensaje dice que vendrá, y que se verá incluso el peso de un átomo de bien o de daño.
+  Q30: |
+    La vida es una prueba. La riqueza no prueba el favor de Dios, ni la dificultad su ira. Ambas son maneras en que se pone a prueba a las personas.
+  Q31: |
+    La historia muestra el patrón. El Corán envía a sus oyentes a mirar las ruinas que encuentran en sus viajes. Las ruinas pueden verse. Lo que derribó a aquellos pueblos solo se conoce por el relato.
+  Q32: |
+    El perdón sigue abierto. Quien se vuelve es acogido. El Corán prohíbe desesperar de la misericordia de Dios.
+
+  Q27: |
+    Los mandatos son sabios y sirven a las personas. Las normas suelen venir con razones. El ayuno, para que seas consciente. La represalia justa, porque protege la vida. Y a nadie se le pide más de lo que puede soportar.
+  Q53: |
+    Una norma posterior puede sustituir a una anterior. El Corán dice que una norma puede dar paso a otra. Los primeros musulmanes rezaron hacia Jerusalén y luego se les dijo que se volvieran hacia La Meca. Cuántos cambios así hubo es muy discutido.
+  Q28: |
+    Los actos de culto. La oración, la limosna, el ayuno y la peregrinación. La razón podía decir que el culto se debe. No podía decir cómo. La forma se aprende del mensaje.
+  Q29: |
+    Justicia y cuidado entre las personas. Trato honesto, cuidado del pobre y del huérfano, deberes dentro de la familia, contención incluso en el conflicto. Esto ocupa una gran parte de lo que pide el mensaje.
+
+  H15: |
+    Cómo se acepta un relato. Un relato sobre el Profeta es una afirmación, y las afirmaciones necesitan una garantía. Así que los eruditos preguntaban de cada uno: ¿quién te lo contó, y quién se lo contó a él? De esa pregunta nació toda una ciencia.
+  H01: |
+    La práctica del mensajero obliga y enseña el cómo. El Corán dice que se rece. No dice cuántas veces inclinarse. Eso la gente lo aprendió viéndolo a él, y luego unos de otros.
+  H04: |
+    Reglas para tratar la duda. Atenerse a lo cierto y dejar lo dudoso. En una disputa, quien hace la afirmación aporta la prueba. Los primeros pasos del mapa vuelven aquí como reglas para vivir.
+  H05: |
+    Ningún rito nuevo más allá del revelado. Si la forma del culto se conoce solo por la revelación, nadie puede añadirle nada por su propia autoridad. Los eruditos difieren en dónde cae esa línea.
+  H06: |
+    Límites de la obligación. Un error, un olvido o una coacción no se cuentan contra la persona. Hay un mínimo que basta. Y donde la ley calla, hay margen.
+  H14: |
+    La misión y lo que deja. Es el último de los profetas. ¿Qué dejó a la comunidad a lo que aferrarse? Los musulmanes suníes y chiíes han leído de manera distinta los relatos sobre esto.
+  H17: |
+    El conocimiento se busca y se transmite. Aprender es un deber que la comunidad comparte, y ocultar el conocimiento se reprueba. Si este paso fallara, con el tiempo fallaría todo lo que se apoya en relatos.
+  H18: |
+    Comunidad y autoridad, con límites. Mantenerse unidos y obedecer a quienes están al mando, pero solo en lo recto. Quién debe ejercer esa autoridad es la diferencia central entre el islam suní y el chií.
+  O06: |
+    El acuerdo de la comunidad zanja una norma. Si todos sus eruditos coinciden en un asunto, la mayoría de los juristas suníes lo dan por zanjado. Discutieron largamente cómo podría conocerse tal acuerdo y qué le da su fuerza.
+  O11: |
+    Una norma se extiende a un caso semejante. Los textos son limitados y los sucesos no. Así que los juristas preguntaron por qué se dio una norma y la llevaron a casos nuevos que comparten la razón. Algunas escuelas lo rechazaron por completo.
+  O05: |
+    Cinco necesidades que protege la ley. La religión, la vida, la razón, el linaje y la riqueza. Ningún versículo las enumera. Los eruditos las sacaron mirando todas las normas juntas y preguntando qué guardan.
+
+  H03: |
+    Tres niveles y cinco apoyos. Un visitante pregunta al Profeta por la práctica, por la fe y por la excelencia, que es adorar a Dios como si lo vieras. La práctica se apoya en cinco cosas: el testimonio de fe, la oración, la limosna, el ayuno y la peregrinación.
+  H02: |
+    El estado interior gobierna el acto. Los actos se pesan por sus intenciones. El mismo acto puede ser culto, o un espectáculo montado para los demás.
+  H09: |
+    El testigo interior. Las personas nacen con una disposición sana. Lo malo es lo que deja el corazón inquieto, y lo que no querrías que otros vieran. El volverse del corazón, desde el comienzo mismo del mapa, se oye de nuevo aquí.
+  H16: |
+    Amor a Dios y al Mensajero. Los relatos dicen que la fe no está completa hasta que se los ama por encima de todo lo demás. Así que el mapa contiene más que creencia y deber.
+  H10: |
+    Las normas sociales en detalle. Querer para otros lo que quieres para ti. No hacer daño. Vidas y bienes protegidos. Y cuando se hace mal, cada persona hace lo que puede por repararlo.
+  H11: |
+    El culto en detalle y lo que produce. Un relato compara las cinco oraciones con un río a tu puerta en el que te lavas cinco veces al día. Y el culto pide un sustento honrado.
+  H12: |
+    Más sobre Dios. Los relatos añaden a lo que la razón podía alcanzar. Dios es hermoso y ama la belleza. Se ha prohibido a Sí mismo la injusticia.
+  H08: |
+    El decreto está escrito y el esfuerzo sigue siendo necesario. Le preguntaron: si todo está escrito, ¿para qué actuar? Les dijo que actuaran, porque a cada uno se le facilita aquello para lo que fue creado.
+  H07: |
+    La misericordia pesa más que la cuenta. Una buena obra se multiplica y una mala se cuenta una vez. Nadie entra en el paraíso solo por sus obras.
+  H13: |
+    Más sobre lo invisible y el final. La intercesión, ver a Dios y los signos previos a la Hora. Las escuelas leen estos relatos de maneras distintas.
+
+  Q40: |
+    La meta. Cree. Adora solo a Dios. Obra bien con los demás. Vuélvete cuando te equivoques. Y llega, en la propia imagen del Corán, como un alma en paz que regresa a su Señor. Aquí termina la cadena. Reúne la creencia, el culto, la justicia y el perdón, y a través de ellos casi todo lo que hemos recorrido.
+close:
+  - |
+    Ahora mira el conjunto. Dos troncos y una bisagra. Lo que puede saberse de un Hacedor, y lo que puede saberse de un hombre y un texto, se encuentran en un punto, y todo lo que el mensaje dice y pide crece desde ahí.
+  - |
+    Quita al Hacedor, y {Q10} de los demás pasos pierden todas las vías dibujadas aquí. Quita el hecho de que él recitó este texto e hizo esta afirmación, y {Q08} las pierden. Ningún tronco puede derivarse del otro.
+  - |
+    Y el mapa muestra dónde es más débil. Que la dependencia llega a un final. Que el desafío nunca se superó. Que ningún otro agente oculto actuó. Quien quiera cuestionar el islam, o defenderlo, puede ahora ver dónde recae el peso.
+  - |
+    Esto no es una prueba. No es la manera en que la mayoría llega a creer. Y seguramente no está libre de errores. Cada paso, cada línea y cada fuente está abierta. Si encuentras un error, dínoslo.
+  - |
+    La Teoría del islam es un proyecto de islam.museum. Explórala por tu cuenta en theory punto islam punto museum. Gracias por mirar.
